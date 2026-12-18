@@ -121,6 +121,36 @@
    "when": "17 Dec",
    "why": "A small deal, but typical of mid-sized European companies buying a US sales footprint.",
    "context": "Aytu BioPharma is a small US company selling ADHD medicines and Exxua (gepirone), an antidepressant approved by the FDA in 2023 that works on the serotonin 5-HT1A receptor. It is marketed as having fewer sexual side effects than common SSRIs.\nRosemont is a UK maker of liquid medicines owned by the private equity firm Inflexion. Buying a company with a US sales team is a common way for a European firm to enter the US market, the world's largest by drug sales."
+  },
+  {
+   "id": "cdisc-360i",
+   "priority": 2,
+   "tags": [
+    "biometrics",
+    "ai"
+   ],
+   "title": "CDISC 360i wraps phase 2 and sets out a 2027 roadmap for end-to-end study automation",
+   "summary": "CDISC used a 2 December webinar, led by nine of its staff, to present the milestones and lessons from phase 2 of 360i, its programme to digitise study design and make trial metadata flow automatically from protocol to analysis. It also set out the gaps phase 3 must close, its priorities, and a 2027 timeline with openings for industry volunteers.",
+   "why": "360i is the effort most likely to change day-to-day statistical programming, by generating SDTM and ADaM specs and parts of the outputs from machine-readable protocols instead of hand-written specs. The phase 3 volunteer call is a chance for biometrics teams to shape it.",
+   "context": "CDISC (Clinical Data Interchange Standards Consortium) is the non-profit that sets the data standards regulators such as the FDA and Japan's PMDA require for submissions: SDTM for collected data, ADaM for analysis datasets, and Define-XML to describe them.\n\n360i stands for a '360-degree, implementation' view of the trial: the idea is that once a study is designed in a structured, machine-readable form (using standards such as USDM, the Unified Study Definitions Model), everything downstream, from data collection forms to datasets, specs and tables, can be generated and kept in sync automatically. Today much of that is manual programming and re-typing between documents.",
+   "source": "CDISC",
+   "url": "https://www.cdisc.org/events/webinar/cdisc-360i-phase-2-outcomes-and-road-phase-3",
+   "when": "2 Dec"
+  },
+  {
+   "id": "sas-to-r",
+   "priority": 3,
+   "tags": [
+    "biometrics",
+    "regulatory"
+   ],
+   "title": "SAS-to-R migration: FDA has now reviewed R pilots for tables, Shiny apps, datasets and containers",
+   "summary": "A Jumping Rivers guide recaps the R Consortium's FDA pilots: tables and figures (answered March 2022), a Shiny app (September 2023), ADaM datasets (August 2024), and WebAssembly and container delivery (both answered May 2026). A Dataset-JSON pilot was resubmitted in January 2026. The guide argues the code rewrite is the lowest-risk part of a migration, and that parallel SAS and R running is the budget line teams cut most often and should protect.",
+   "why": "For a biometrics department, the question is no longer whether FDA will accept R but how to migrate safely: macro inventories, package validation and dual running are where timelines slip.",
+   "context": "SAS has been the default language for clinical statistical programming for decades, partly because regulators were used to it. R is free and open source, and pharma companies have built shared packages for it under the 'pharmaverse' umbrella (for example admiral for ADaM datasets).\n\nThe R Consortium's Submissions Working Group runs pilot submissions through the FDA's real eCTD gateway to prove that reviewers can receive, run and reproduce R-based work. Subtle differences between the languages, such as how missing values sort (SAS treats them as lower than any number; R has a single NA) or how dates are stored, are a classic source of mismatches when outputs are double-programmed in both.",
+   "source": "Jumping Rivers via R-bloggers",
+   "url": "https://www.r-bloggers.com/2026/11/sas-to-r-why-r-and-where-your-migration-budget-should-go/",
+   "when": "4 Nov"
   }
  ],
  "take": "A good ASH week for Roche's lymphoma franchise, a first-ever Sjögren's drug for Novartis, and a reality check on how little money pharma is making from AI so far."

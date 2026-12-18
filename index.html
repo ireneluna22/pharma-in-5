@@ -109,7 +109,7 @@ details.ctx p{padding:0 14px 6px;margin:0 0 8px;font-size:15px}
 </main>
 <script>
 {
-const TAGS={ai:["AI","#c8371e"],roche:["Roche","#1f5fbf"],oncology:["Oncology","#7a4bb0"],regulatory:["Regulatory","#2f8f6b"],deals:["Deals","#d98a1c"],policy:["Policy & pricing","#555"],manufacturing:["Manufacturing","#8a6a4a"],clinical:["Clinical data","#3a9bb5"]};
+const TAGS={ai:["AI","#c8371e"],roche:["Roche","#1f5fbf"],oncology:["Oncology","#7a4bb0"],regulatory:["Regulatory","#2f8f6b"],deals:["Deals","#d98a1c"],policy:["Policy & pricing","#555"],manufacturing:["Manufacturing","#8a6a4a"],clinical:["Clinical data","#3a9bb5"],biometrics:["Biometrics & programming","#b0397a"]};
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
@@ -138,12 +138,13 @@ function render(){
   $("bar").innerHTML=ent.map(([k,n])=>`<i style="width:${n/all.length*100}%;background:${TAGS[k][1]}"></i>`).join("");
   $("legend").innerHTML=ent.map(([k,n])=>`<span><b style="background:${TAGS[k][1]}"></b>${esc(TAGS[k][0])} ${n}</span>`).join("");
   if(!s.length){$("list").innerHTML=`<div class="empty">Nothing tagged this way today.</div>`;return}
-  const must=s.filter(x=>(x.priority||2)===1),rest=s.filter(x=>(x.priority||2)!==1);
+  const isBio=x=>(x.tags||[]).includes("biometrics");
+  const must=s.filter(x=>(x.priority||2)===1&&!isBio(x)),bio=s.filter(isBio),rest=s.filter(x=>(x.priority||2)!==1&&!isBio(x));
   const card=x=>{const id=d.date+"|"+x.id,url=/^https:\/\//.test(x.url||"")?x.url:"";return `<article id="s-${esc(x.id)}" class="${readSet.has(id)?"read":""}">
 <div><h2>${esc(x.title)}</h2><p>${esc(x.summary)}</p>${x.why?`<p class="why"><strong>Why it matters:</strong> ${esc(x.why)}</p>`:""}${x.context?`<details class="ctx"><summary>Background: what is this?</summary>${String(x.context).split(/\n+/).filter(Boolean).map(t=>`<p>${esc(t)}</p>`).join("")}</details>`:""}</div>
 <div class="chk"><label><input type="checkbox" data-r="${esc(id)}" ${readSet.has(id)?"checked":""}> Read</label></div>
 <div class="foot">${(x.tags||[]).filter(t=>TAGS[t]).map(t=>`<span class="tag">${esc(TAGS[t][0])}</span>`).join("")}<span>${esc(x.when||"")}</span>${url?`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(x.source||"Source")} &nearr;</a>`:esc(x.source||"")}</div></article>`};
-  $("list").innerHTML=(must.length?`<div class="sec">Must know</div>`+must.map(card).join(""):"")+(rest.length?`<div class="sec">${must.length?"Also worth knowing":"Today's stories"}</div>`+rest.map(card).join(""):"");
+  $("list").innerHTML=(must.length?`<div class="sec">Must know</div>`+must.map(card).join(""):"")+(bio.length?`<div class="sec">Biometrics &amp; statistical programming</div>`+bio.map(card).join(""):"")+(rest.length?`<div class="sec">${must.length||bio.length?"Also worth knowing":"Today's stories"}</div>`+rest.map(card).join(""):"");
 }
 function today(){const n=new Date();return `${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,"0")}-${String(n.getDate()).padStart(2,"0")}`}
 $("controls").addEventListener("click",async e=>{
