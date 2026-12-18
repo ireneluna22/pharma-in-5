@@ -1,5 +1,5 @@
 // Pharma in 5 service worker: app shell cached, briefings network-first with offline fallback.
-const V = "p5-v1";
+const V = "p5-v2";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png", "favicon.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -19,7 +19,7 @@ self.addEventListener("fetch", e => {
   }
   // everything same-origin: network first, so new briefings and app updates show at once
   e.respondWith(
-    fetch(e.request).then(res => {
+    fetch(new Request(e.request.url, { cache: "no-cache", credentials: "same-origin" })).then(res => {
       if (res.ok) { const cp = res.clone(); caches.open(V).then(c => c.put(e.request, cp)); }
       return res;
     }).catch(() => caches.match(e.request, { ignoreSearch: true }).then(r => r || caches.match("index.html")))
