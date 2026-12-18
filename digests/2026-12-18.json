@@ -1,0 +1,119 @@
+{
+ "coverage": "Friday edition, covers the week of 14 to 18 December",
+ "date": "2026-12-18",
+ "generatedAt": "2026-12-18T22:00:00Z",
+ "stories": [
+  {
+   "id": "celestimo",
+   "priority": 1,
+   "source": "Roche",
+   "summary": "Roche's phase III CELESTIMO trial (404 patients) cut the risk of progression or death by 30% versus rituximab plus lenalidomide. At three years 64% were progression-free versus 54.7%, and complete responses were 88.2% versus 64%. Overall survival is still too immature to read. Data went to ASH as a late-breaker and to The Lancet, and Roche will file globally.",
+   "tags": [
+    "roche",
+    "oncology",
+    "clinical"
+   ],
+   "title": "Lunsumio plus lenalidomide beats rituximab combo in relapsed follicular lymphoma",
+   "url": "https://www.roche.com/media/releases/med-cor-2026-12-15",
+   "when": "15 Dec",
+   "why": "This is the confirmatory study for Lunsumio's accelerated US and conditional EU approvals, and it moves the bispecific into an earlier line of therapy."
+  },
+  {
+   "id": "khondaya",
+   "priority": 1,
+   "source": "Fierce Pharma",
+   "summary": "Sjögren's affects over 500,000 diagnosed people in the US and had no approved targeted therapy. The label is narrower than the trials, which enrolled moderate-to-severe patients; the effect was modest overall (1 to 1.3 ESSDAI points versus placebo) and larger in severe patients (2.8 points). Jefferies says consensus implies about $1 billion in sales.",
+   "tags": [
+    "regulatory"
+   ],
+   "title": "FDA approves Novartis' ianalumab (Khondaya), the first targeted Sjögren's drug, but only for severe disease",
+   "url": "https://www.fiercepharma.com/pharma/novartis-wins-first-fda-approval-sjogrens-khondaya-catch",
+   "when": "15 Dec",
+   "why": "It shows FDA writing labels to where the benefit is clearest, a precedent for any immunology filing with a mixed-severity population. Amgen's dazodalibep is the next competitor."
+  },
+  {
+   "id": "ai-roi",
+   "priority": 1,
+   "source": "PharmTech",
+   "summary": "Despite rising AI spend, fewer than one in five life sciences organizations see AI in their revenue, according to Kolter AI's year-in-review in PharmTech. A separate panel graded 2026 predictions: regulators engaged with AI and an AI-discovered drug reached phase 3, but AI agents and phase 2 success lagged expectations.",
+   "tags": [
+    "ai"
+   ],
+   "title": "Only 18% of life sciences companies report revenue gains from AI",
+   "url": "https://www.pharmtech.com/view/pharmtech-weekly-roundup-december-18-2026-ai-accountability-tariff-driven-onshoring-and-new-peptide-approvals",
+   "when": "18 Dec",
+   "why": "Expect 2027 to be about proving value and documenting how AI decisions are made, the 'year of the rule book', rather than new pilots."
+  },
+  {
+   "id": "polarix",
+   "priority": 2,
+   "source": "Roche",
+   "summary": "At seven years, 77.8% of patients on Polivy-R-CHP were alive versus 74.4% on R-CHOP, a favourable but not significant trend (HR 0.87). Need for later therapy fell by about 40%, and the benefit looked larger in ABC-like DLBCL (HR 0.49). Over 100,000 patients have now been treated with the regimen.",
+   "tags": [
+    "roche",
+    "oncology",
+    "clinical"
+   ],
+   "title": "Seven-year POLARIX data back Polivy-R-CHP as first-line DLBCL standard",
+   "url": "https://www.roche.com/media/releases/med-cor-2026-12-12",
+   "when": "12 Dec",
+   "why": "Supports Roche's DLBCL franchise as SKYGLO tests adding Columvi on top, after an earlier FDA rejection of Columvi plus GemOx in relapsed disease."
+  },
+  {
+   "id": "palantir-fis",
+   "priority": 2,
+   "source": "PharmTech",
+   "summary": "The deal puts AI into regulated active ingredient manufacturing in the EU. Experts quoted by PharmTech say it could push US regulators toward clearer AI rules for manufacturing, and Takeda's Gourav Pandey argues AI process-control models belong inside the quality system, with quality teams owning drift detection.",
+   "tags": [
+    "ai",
+    "manufacturing"
+   ],
+   "title": "Palantir signs five-year AI deal with Italian API maker FIS",
+   "url": "https://www.pharmtech.com/view/pharmtech-weekly-roundup-december-18-2026-ai-accountability-tariff-driven-onshoring-and-new-peptide-approvals",
+   "when": "This week",
+   "why": "AI in GMP manufacturing is moving from pilots to multi-year contracts, so quality and Annex 11 supplier checks will need to cover AI vendors."
+  },
+  {
+   "id": "mfn",
+   "priority": 2,
+   "source": "Pharmaceutical Executive",
+   "summary": "After the November midterms Democrats control both chambers and are pushing companies that signed most-favored-nation pricing deals to disclose the terms. Companies with deals were promised tariff exemptions; the future of MFN in 2027 is unclear. New US plants take about four years to qualify, so most will start after zero-tariff relief ends in January 2029.",
+   "tags": [
+    "policy"
+   ],
+   "title": "Drug pricing deals face a Democratic Congress in 2027",
+   "url": "https://www.pharmexec.com/view/deals-made-questions-unanswered",
+   "when": "December",
+   "why": "Roche and peers with MFN agreements may face pressure to make terms public, and onshoring timelines run past the current tariff relief."
+  },
+  {
+   "id": "isomorphic",
+   "priority": 3,
+   "source": "Fierce Biotech",
+   "summary": "Isomorphic will find small-molecule candidates for an undisclosed oncology target with Merck, for an upfront payment, milestones and royalties. It now partners with four of the top eight drugmakers by revenue (Lilly, J&J, Novartis, Merck).",
+   "tags": [
+    "ai",
+    "deals",
+    "oncology"
+   ],
+   "title": "Background: Isomorphic Labs adds Merck after a $5 billion raise",
+   "url": "https://www.fiercebiotech.com/biotech/isomorphic-labs-adds-merck-ai-drug-discovery-roster-days-after-5b-raise",
+   "when": "19 Nov",
+   "why": "AI-first discovery players are consolidating big-pharma partners; worth tracking which large companies are not yet in that group."
+  },
+  {
+   "id": "aytu",
+   "priority": 3,
+   "source": "BioSpace",
+   "summary": "UK specialty pharma Rosemont, backed by Inflexion, closed its all-cash purchase of Aytu at $2.70 a share, adding a US commercial platform with ADHD drugs and the depression drug Exxua.",
+   "tags": [
+    "deals"
+   ],
+   "title": "Rosemont completes takeover of Aytu BioPharma",
+   "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion",
+   "when": "17 Dec",
+   "why": "A small deal, but typical of mid-sized European companies buying a US sales footprint."
+  }
+ ],
+ "take": "A good ASH week for Roche's lymphoma franchise, a first-ever Sjögren's drug for Novartis, and a reality check on how little money pharma is making from AI so far."
+}

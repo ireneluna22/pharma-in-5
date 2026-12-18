@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pharma in 5</title>
+<meta name="description" content="A five-minute daily briefing on what happened in pharma.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#e7e4df" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171513" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pharma in 5">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#fff,#211e1b);--ink:light-dark(#141210,#efebe6);--mute:light-dark(#5e5852,#a8a098);--line:light-dark(#d3cec7,#37322d);--acc:light-dark(#c8371e,#ff6a4d);--chip:light-dark(#f4f2ef,#2a2622)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right)) 0 max(20px,env(safe-area-inset-left))}
+header{padding-top:max(28px,env(safe-area-inset-top))!important}
+main{padding-bottom:max(40px,env(safe-area-inset-bottom))!important}
+.install{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:14px 0 0;font-size:15px}
+.install[hidden]{display:none}
+.install b{color:var(--acc)}
+.install button{min-height:40px}
+ol{padding-left:20px;margin:6px 0}
+header{padding:28px 0 18px;border-bottom:2px solid var(--ink)}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:baseline;justify-content:space-between}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.05;margin:0;font-weight:800;letter-spacing:-.02em}
+h1 span{color:var(--acc)}
+.date{font-size:17px;color:var(--mute)}
+.nav{display:flex;gap:8px;align-items:center}
+button{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:0 14px;cursor:pointer}
+button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button[disabled]{opacity:.4;cursor:default}
+.take{font-size:clamp(20px,3vw,26px);line-height:1.3;font-weight:700;margin:22px 0 6px;max-width:30ch;max-width:none}
+.meta{color:var(--mute);font-size:14px}
+.bar{display:flex;height:14px;border-radius:7px;overflow:hidden;margin:18px 0 8px;background:var(--line)}
+.bar i{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--mute)}
+.legend b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:0}
+.controls{position:sticky;top:0;z-index:2;background:var(--bg);padding:14px 0;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{border-radius:22px;background:var(--chip)}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.listen{margin-left:auto;background:var(--acc);color:#fff;border-color:var(--acc);font-weight:700}
+main{padding:8px 0 40px}
+.sec{font-size:14px;font-weight:700;color:var(--acc);margin:26px 0 8px}
+article{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:0 0 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px}
+article.read{opacity:.55}
+article.speaking{outline:3px solid var(--acc)}
+article h2{font-size:20px;line-height:1.25;margin:0 0 6px;grid-column:1}
+article p{margin:0 0 8px;max-width:70ch}
+.why{border-left:3px solid var(--acc);padding-left:12px;color:var(--ink)}
+.why strong{color:var(--acc)}
+.foot{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:13px;color:var(--mute)}
+.tag{background:var(--chip);border-radius:4px;padding:2px 8px}
+.chk{grid-column:2;grid-row:1;display:flex;align-items:flex-start}
+.chk label{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mute);cursor:pointer;min-height:44px}
+.chk input{width:20px;height:20px;accent-color:var(--acc)}
+.empty{padding:40px 0;color:var(--mute);font-size:17px}
+details{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 20px;margin-top:28px}
+summary{cursor:pointer;font-weight:700;min-height:28px}
+textarea{width:100%;font:16px/1.5 inherit;font-family:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;min-height:90px;margin:8px 0}
+.small{font-size:13px;color:var(--mute)}
+@media(max-width:600px){article{grid-template-columns:minmax(0,1fr)}.chk{grid-column:1;grid-row:auto}.controls{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-inline:max(20px,env(safe-area-inset-left))}.controls::-webkit-scrollbar{display:none}.controls button{flex:none}.listen{margin-left:0;order:-1}}
+.controls{padding-inline:max(20px,env(safe-area-inset-left))}
+@media(prefers-reduced-motion:no-preference){article{transition:opacity .2s}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="top">
+    <h1>Pharma <span>in 5</span></h1>
+    <div class="nav">
+      <button id="prev" aria-label="Previous day">&larr; Earlier</button>
+      <button id="next" aria-label="Next day">Later &rarr;</button>
+    </div>
+  </div>
+  <div class="date" id="date">Loading today's briefing&hellip;</div>
+  <div class="take" id="take"></div>
+  <div class="meta" id="meta"></div>
+  <div class="bar" id="bar" aria-hidden="true"></div>
+  <div class="legend" id="legend"></div>
+  <div class="install" id="install" hidden></div>
+</header>
+<div class="wrap controls" id="controls" role="toolbar" aria-label="Focus"></div>
+<main class="wrap">
+  <div id="list"><div class="empty" id="empty">Loading&hellip;</div></div>
+  <details id="help">
+    <summary>Add Pharma in 5 to your home screen</summary>
+    <p class="small"><strong>iPhone or iPad:</strong></p>
+    <ol class="small"><li>Open this page in Safari.</li><li>Tap the Share button (the square with an arrow).</li><li>Tap <em>Add to Home Screen</em>, then <em>Add</em>.</li></ol>
+    <p class="small"><strong>Android:</strong></p>
+    <ol class="small"><li>Open this page in Chrome.</li><li>Tap the &#8942; menu, then <em>Add to home screen</em> or <em>Install app</em>.</li></ol>
+    <p class="small">A new briefing arrives every weekday morning. Briefings you've opened stay readable offline.</p>
+  </details>
+</main>
+<script>
+{
+const TAGS={ai:["AI","#c8371e"],roche:["Roche","#1f5fbf"],oncology:["Oncology","#7a4bb0"],regulatory:["Regulatory","#2f8f6b"],deals:["Deals","#d98a1c"],policy:["Policy & pricing","#555"],manufacturing:["Manufacturing","#8a6a4a"],clinical:["Clinical data","#3a9bb5"]};
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+let digests=[],idx=0,focus=store.get("p5focus","all"),readSet=new Set(store.get("p5read",[])),tts=null,db=null;
+const fmtDate=d=>{const [y,m,day]=d.split("-").map(Number);return new Date(y,m-1,day).toLocaleDateString(undefined,{weekday:"long",day:"numeric",month:"long",year:"numeric"})};
+const words=s=>String(s||"").split(/\s+/).filter(Boolean).length;
+function stories(){const d=digests[idx];if(!d)return[];const s=[...(d.stories||[])].sort((a,b)=>(a.priority||2)-(b.priority||2));return focus==="all"?s:s.filter(x=>(x.tags||[]).includes(focus))}
+function chips(){
+  const d=digests[idx],present=new Set((d?.stories||[]).flatMap(s=>s.tags||[]));
+  const list=[["all","Everything"],...Object.entries(TAGS).filter(([k])=>present.has(k)).map(([k,v])=>[k,v[0]])];
+  if(focus!=="all"&&!present.has(focus))focus="all";
+  $("controls").innerHTML=list.map(([k,l])=>`<button class="chip" data-f="${k}" aria-pressed="${k===focus}">${esc(l)}</button>`).join("")+`<button class="listen" id="listen" hidden>Listen</button>`;
+  if(tts)$("listen").hidden=false;
+}
+function render(){
+  const d=digests[idx];
+  $("prev").disabled=idx>=digests.length-1;$("next").disabled=idx<=0;
+  chips();
+  if(!d){$("date").textContent=fmtDate(today());$("take").textContent="";$("meta").textContent="";$("bar").innerHTML="";$("legend").innerHTML="";$("list").innerHTML=`<div class="empty">No briefing yet. The first one arrives with the next morning run.</div>`;return}
+  $("date").textContent=fmtDate(d.date)+(d.date===today()?" · today":"");
+  $("take").textContent=d.take||"";
+  const s=stories(),w=s.reduce((n,x)=>n+words(x.title)+words(x.summary)+words(x.why),0);
+  $("meta").textContent=`${s.length} stories · about ${Math.max(1,Math.round(w/200))} min read`+(d.coverage?` · ${d.coverage}`:"");
+  const all=d.stories||[],cnt={};all.forEach(x=>{const t=(x.tags||[])[0];if(t)cnt[t]=(cnt[t]||0)+1});
+  const ent=Object.entries(cnt).filter(([k])=>TAGS[k]);
+  $("bar").innerHTML=ent.map(([k,n])=>`<i style="width:${n/all.length*100}%;background:${TAGS[k][1]}"></i>`).join("");
+  $("legend").innerHTML=ent.map(([k,n])=>`<span><b style="background:${TAGS[k][1]}"></b>${esc(TAGS[k][0])} ${n}</span>`).join("");
+  if(!s.length){$("list").innerHTML=`<div class="empty">Nothing tagged this way today.</div>`;return}
+  const must=s.filter(x=>(x.priority||2)===1),rest=s.filter(x=>(x.priority||2)!==1);
+  const card=x=>{const id=d.date+"|"+x.id,url=/^https:\/\//.test(x.url||"")?x.url:"";return `<article id="s-${esc(x.id)}" class="${readSet.has(id)?"read":""}">
+<div><h2>${esc(x.title)}</h2><p>${esc(x.summary)}</p>${x.why?`<p class="why"><strong>Why it matters:</strong> ${esc(x.why)}</p>`:""}</div>
+<div class="chk"><label><input type="checkbox" data-r="${esc(id)}" ${readSet.has(id)?"checked":""}> Read</label></div>
+<div class="foot">${(x.tags||[]).filter(t=>TAGS[t]).map(t=>`<span class="tag">${esc(TAGS[t][0])}</span>`).join("")}<span>${esc(x.when||"")}</span>${url?`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(x.source||"Source")} &nearr;</a>`:esc(x.source||"")}</div></article>`};
+  $("list").innerHTML=(must.length?`<div class="sec">Must know</div>`+must.map(card).join(""):"")+(rest.length?`<div class="sec">${must.length?"Also worth knowing":"Today's stories"}</div>`+rest.map(card).join(""):"");
+}
+function today(){const n=new Date();return `${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,"0")}-${String(n.getDate()).padStart(2,"0")}`}
+$("controls").addEventListener("click",async e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.f){focus=b.dataset.f;store.set("p5focus",focus);render();return}
+  if(b.id==="listen")listen();
+});
+$("list").addEventListener("change",e=>{const id=e.target.dataset.r;if(!id)return;e.target.checked?readSet.add(id):readSet.delete(id);store.set("p5read",[...readSet].slice(-400));e.target.closest("article").classList.toggle("read",e.target.checked)});
+$("prev").onclick=()=>{if(idx<digests.length-1){idx++;render()}};
+$("next").onclick=()=>{if(idx>0){idx--;render()}};
+let speaking=false;
+async function listen(){
+  const b=$("listen"),ss=window.speechSynthesis;
+  if(speaking){speaking=false;ss.cancel();b.textContent="Listen";document.querySelectorAll("article.speaking").forEach(a=>a.classList.remove("speaking"));return}
+  const d=digests[idx],s=stories();if(!d||!s.length)return;
+  const lines=[{text:`${focus==="all"?"Your pharma briefing":TAGS[focus][0]+" briefing"} for ${fmtDate(d.date)}. ${d.take||""}`,id:"intro"},...s.map(x=>({text:`${x.title}. ${x.summary} ${x.why?"Why it matters: "+x.why:""}`,id:x.id}))];
+  const voices=ss.getVoices().filter(v=>/^en/i.test(v.lang));
+  const voice=voices.find(v=>/natural|premium|enhanced|samantha|daniel|google uk|google us/i.test(v.name))||voices[0];
+  speaking=true;b.textContent="Stop";ss.cancel();
+  lines.forEach((l,i)=>{const u=new SpeechSynthesisUtterance(l.text);u.lang="en-GB";if(voice)u.voice=voice;u.rate=1.02;
+    u.onstart=()=>{document.querySelectorAll("article.speaking").forEach(a=>a.classList.remove("speaking"));const el=document.getElementById("s-"+l.id);if(el){el.classList.add("speaking");el.scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}};
+    if(i===lines.length-1)u.onend=u.onerror=()=>{speaking=false;b.textContent="Listen";document.querySelectorAll("article.speaking").forEach(a=>a.classList.remove("speaking"))};
+    ss.speak(u)});
+}
+if("speechSynthesis" in window){tts=true}
+render();
+async function getJSON(u){const r=await fetch(u,{cache:"no-cache"});if(!r.ok)throw new Error(r.status);return r.json()}
+let loading=false;
+async function load(){
+  if(loading)return;loading=true;
+  try{
+    const ix=await getJSON("digests/index.json");
+    const dates=[...new Set((ix.dates||[]).filter(x=>/^\d{4}-\d{2}-\d{2}$/.test(x)))].sort().reverse().slice(0,60);
+    const got=await Promise.all(dates.map(dt=>getJSON(`digests/${dt}.json`).catch(()=>null)));
+    const cur=digests[idx]?.date;
+    digests=got.filter(x=>x&&x.date);
+    const j=digests.findIndex(x=>x.date===cur);idx=j>=0&&cur!==digests[0]?.date?j:0;render();
+    store.set("p5cache",digests.slice(0,10));
+  }catch(e){
+    if(!digests.length){digests=store.get("p5cache",[]);if(digests.length)render();else $("list").innerHTML=`<div class="empty">Couldn't load briefings. Check your connection.</div>`}
+  }finally{loading=false}
+}
+{const c=store.get("p5cache",[]);if(c.length){digests=c;render()}}
+load();
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")load()});
+// install help
+const standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+const ios=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+let deferred=null;
+const banner=$("install");
+function showBanner(html){if(standalone||store.get("p5noinstall",false))return;banner.innerHTML=html+` <button id="dismiss" aria-label="Hide this tip">Not now</button>`;banner.hidden=false}
+banner.addEventListener("click",async e=>{const b=e.target.closest("button");if(!b)return;if(b.id==="dismiss"){store.set("p5noinstall",true);banner.hidden=true}if(b.id==="doInstall"&&deferred){deferred.prompt();await deferred.userChoice.catch(()=>{});deferred=null;banner.hidden=true}});
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferred=e;showBanner(`<span><b>Get the app:</b> add Pharma in 5 to your home screen.</span><button id="doInstall">Install</button>`)});
+if(ios&&!standalone)showBanner(`<span><b>Get the app:</b> tap Share, then <em>Add to Home Screen</em>.</span>`);
+if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
+}
+</script>
+</body>
+</html>
