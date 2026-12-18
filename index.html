@@ -68,6 +68,12 @@ details{background:var(--panel);border:1px solid var(--line);border-radius:10px;
 summary{cursor:pointer;font-weight:700;min-height:28px}
 textarea{width:100%;font:16px/1.5 inherit;font-family:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;min-height:90px;margin:8px 0}
 .small{font-size:13px;color:var(--mute)}
+details.ctx{background:var(--chip);border:0;border-radius:8px;padding:0;margin:4px 0 10px;max-width:70ch}
+details.ctx summary{list-style:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;font-size:15px;color:var(--acc)}
+details.ctx summary::-webkit-details-marker{display:none}
+details.ctx summary::before{content:"+";font-weight:800;font-size:18px;width:14px}
+details.ctx[open] summary::before{content:"\2212"}
+details.ctx p{padding:0 14px 6px;margin:0 0 8px;font-size:15px}
 @media(max-width:600px){article{grid-template-columns:minmax(0,1fr)}.chk{grid-column:1;grid-row:auto}.controls{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-inline:max(20px,env(safe-area-inset-left))}.controls::-webkit-scrollbar{display:none}.controls button{flex:none}.listen{margin-left:0;order:-1}}
 .controls{padding-inline:max(20px,env(safe-area-inset-left))}
 @media(prefers-reduced-motion:no-preference){article{transition:opacity .2s}}
@@ -134,7 +140,7 @@ function render(){
   if(!s.length){$("list").innerHTML=`<div class="empty">Nothing tagged this way today.</div>`;return}
   const must=s.filter(x=>(x.priority||2)===1),rest=s.filter(x=>(x.priority||2)!==1);
   const card=x=>{const id=d.date+"|"+x.id,url=/^https:\/\//.test(x.url||"")?x.url:"";return `<article id="s-${esc(x.id)}" class="${readSet.has(id)?"read":""}">
-<div><h2>${esc(x.title)}</h2><p>${esc(x.summary)}</p>${x.why?`<p class="why"><strong>Why it matters:</strong> ${esc(x.why)}</p>`:""}</div>
+<div><h2>${esc(x.title)}</h2><p>${esc(x.summary)}</p>${x.why?`<p class="why"><strong>Why it matters:</strong> ${esc(x.why)}</p>`:""}${x.context?`<details class="ctx"><summary>Background: what is this?</summary>${String(x.context).split(/\n+/).filter(Boolean).map(t=>`<p>${esc(t)}</p>`).join("")}</details>`:""}</div>
 <div class="chk"><label><input type="checkbox" data-r="${esc(id)}" ${readSet.has(id)?"checked":""}> Read</label></div>
 <div class="foot">${(x.tags||[]).filter(t=>TAGS[t]).map(t=>`<span class="tag">${esc(TAGS[t][0])}</span>`).join("")}<span>${esc(x.when||"")}</span>${url?`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(x.source||"Source")} &nearr;</a>`:esc(x.source||"")}</div></article>`};
   $("list").innerHTML=(must.length?`<div class="sec">Must know</div>`+must.map(card).join(""):"")+(rest.length?`<div class="sec">${must.length?"Also worth knowing":"Today's stories"}</div>`+rest.map(card).join(""):"");

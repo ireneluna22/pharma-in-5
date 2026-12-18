@@ -16,7 +16,8 @@
    "title": "Lunsumio plus lenalidomide beats rituximab combo in relapsed follicular lymphoma",
    "url": "https://www.roche.com/media/releases/med-cor-2026-12-15",
    "when": "15 Dec",
-   "why": "This is the confirmatory study for Lunsumio's accelerated US and conditional EU approvals, and it moves the bispecific into an earlier line of therapy."
+   "why": "This is the confirmatory study for Lunsumio's accelerated US and conditional EU approvals, and it moves the bispecific into an earlier line of therapy.",
+   "context": "Follicular lymphoma is a slow-growing blood cancer of B cells (a type of white blood cell). Most patients respond to first treatment but relapse repeatedly over many years, so each new line of therapy matters.\nLunsumio (mosunetuzumab) is a bispecific antibody: one arm grabs CD20 on the lymphoma cell, the other grabs CD3 on a T cell, pulling the patient's own immune cells onto the cancer. Lenalidomide is an oral immune-modulating drug. The comparator, rituximab plus lenalidomide ('R2'), is today's common standard after relapse.\nWhy the numbers matter: a 30% lower risk of progression is a meaningful win against an established standard, and it could move Lunsumio from late-line use into earlier relapse, a much bigger market for Roche."
   },
   {
    "id": "khondaya",
@@ -29,7 +30,8 @@
    "title": "FDA approves Novartis' ianalumab (Khondaya), the first targeted Sjögren's drug, but only for severe disease",
    "url": "https://www.fiercepharma.com/pharma/novartis-wins-first-fda-approval-sjogrens-khondaya-catch",
    "when": "15 Dec",
-   "why": "It shows FDA writing labels to where the benefit is clearest, a precedent for any immunology filing with a mixed-severity population. Amgen's dazodalibep is the next competitor."
+   "why": "It shows FDA writing labels to where the benefit is clearest, a precedent for any immunology filing with a mixed-severity population. Amgen's dazodalibep is the next competitor.",
+   "context": "Sjögren's disease is a chronic autoimmune disease where the immune system attacks the glands that make tears and saliva, causing severe dry eyes and dry mouth, plus fatigue and joint pain. In some people it also damages organs such as the lungs, kidneys and nerves. It mostly affects women, and until now treatment only eased symptoms (eye drops, saliva substitutes, general immunosuppressants).\nIanalumab is an antibody that targets BAFF-R, a receptor B cells need to survive. Blocking it depletes the B cells that drive the autoimmune attack. That makes it the first drug aimed at the disease mechanism rather than the symptoms.\nESSDAI is the standard score for how active the disease is across organs. A 1 to 1.3 point gap versus placebo is small, which is why the FDA limited the label to severe patients, where the gap was larger."
   },
   {
    "id": "ai-roi",
@@ -42,7 +44,8 @@
    "title": "Only 18% of life sciences companies report revenue gains from AI",
    "url": "https://www.pharmtech.com/view/pharmtech-weekly-roundup-december-18-2026-ai-accountability-tariff-driven-onshoring-and-new-peptide-approvals",
    "when": "18 Dec",
-   "why": "Expect 2027 to be about proving value and documenting how AI decisions are made, the 'year of the rule book', rather than new pilots."
+   "why": "Expect 2027 to be about proving value and documenting how AI decisions are made, the 'year of the rule book', rather than new pilots.",
+   "context": "Pharma has spent heavily on AI across drug discovery, clinical trials, manufacturing and sales. 'Revenue gains' means AI showing up in actual sales, not just cost savings or pilots.\nThe gap between spending and payoff is common for new technology: drug discovery gains take years to reach the market, since a drug takes around a decade from discovery to approval. 'An AI-discovered drug reaching phase 3' matters because phase 3 is the last and most expensive stage of testing before approval, and no AI-discovered drug has yet been approved."
   },
   {
    "id": "polarix",
@@ -57,7 +60,8 @@
    "title": "Seven-year POLARIX data back Polivy-R-CHP as first-line DLBCL standard",
    "url": "https://www.roche.com/media/releases/med-cor-2026-12-12",
    "when": "12 Dec",
-   "why": "Supports Roche's DLBCL franchise as SKYGLO tests adding Columvi on top, after an earlier FDA rejection of Columvi plus GemOx in relapsed disease."
+   "why": "Supports Roche's DLBCL franchise as SKYGLO tests adding Columvi on top, after an earlier FDA rejection of Columvi plus GemOx in relapsed disease.",
+   "context": "Diffuse large B-cell lymphoma (DLBCL) is the most common aggressive lymphoma. For about 20 years the first-line standard was R-CHOP, a mix of the antibody rituximab and four chemotherapy drugs, which cures roughly 6 in 10 patients.\nPolivy (polatuzumab vedotin) is an antibody-drug conjugate: an antibody that finds CD79b on lymphoma cells and delivers a toxic payload straight into them. In Polivy-R-CHP it replaces vincristine, one of the CHOP drugs.\n'ABC-like' is a DLBCL subtype defined by the cell of origin, with a worse prognosis on R-CHOP, so a bigger benefit there is clinically important. Long-term follow-up like this matters because first-line lymphoma treatment aims at cure."
   },
   {
    "id": "palantir-fis",
@@ -71,7 +75,8 @@
    "title": "Palantir signs five-year AI deal with Italian API maker FIS",
    "url": "https://www.pharmtech.com/view/pharmtech-weekly-roundup-december-18-2026-ai-accountability-tariff-driven-onshoring-and-new-peptide-approvals",
    "when": "This week",
-   "why": "AI in GMP manufacturing is moving from pilots to multi-year contracts, so quality and Annex 11 supplier checks will need to cover AI vendors."
+   "why": "AI in GMP manufacturing is moving from pilots to multi-year contracts, so quality and Annex 11 supplier checks will need to cover AI vendors.",
+   "context": "FIS (Fabbrica Italiana Sintetici) is a large Italian contract manufacturer that makes active pharmaceutical ingredients (APIs), the chemically active part of a medicine, for drugmakers. Palantir is a US data and AI software company known for government and defence work.\nDrug manufacturing is tightly regulated under GMP (good manufacturing practice): any system that controls the process must be validated and kept under quality oversight. 'Model drift' is when an AI model's predictions slowly get worse as real conditions change, which is a quality risk in a regulated plant. That's why who owns monitoring is an open question."
   },
   {
    "id": "mfn",
@@ -84,7 +89,8 @@
    "title": "Drug pricing deals face a Democratic Congress in 2027",
    "url": "https://www.pharmexec.com/view/deals-made-questions-unanswered",
    "when": "December",
-   "why": "Roche and peers with MFN agreements may face pressure to make terms public, and onshoring timelines run past the current tariff relief."
+   "why": "Roche and peers with MFN agreements may face pressure to make terms public, and onshoring timelines run past the current tariff relief.",
+   "context": "'Most-favored-nation' (MFN) pricing means a drug's US price is tied to the lowest price paid in other wealthy countries. In 2025 the Trump administration pushed drugmakers to sign MFN deals, offering relief from new pharmaceutical tariffs in return, along with pledges to build US factories.\nA Democratic Congress can hold hearings and demand documents, so the confidential terms of those deals may come out. The four-year point matters because companies building US plants to avoid tariffs may not have them running before the exemption ends."
   },
   {
    "id": "isomorphic",
@@ -99,7 +105,8 @@
    "title": "Background: Isomorphic Labs adds Merck after a $5 billion raise",
    "url": "https://www.fiercebiotech.com/biotech/isomorphic-labs-adds-merck-ai-drug-discovery-roster-days-after-5b-raise",
    "when": "19 Nov",
-   "why": "AI-first discovery players are consolidating big-pharma partners; worth tracking which large companies are not yet in that group."
+   "why": "AI-first discovery players are consolidating big-pharma partners; worth tracking which large companies are not yet in that group.",
+   "context": "Isomorphic Labs is Alphabet's AI drug discovery company, spun out of Google DeepMind in 2021 and led by Demis Hassabis. It builds on AlphaFold, the AI system that predicts the 3D shapes of proteins and won a share of the 2024 Nobel Prize in Chemistry.\nSmall molecules are classic pill-type drugs, as opposed to antibodies. Deals with upfront payments, milestones and royalties are the standard way pharma tests a new discovery partner: a modest payment now, with much larger sums only if drugs succeed."
   },
   {
    "id": "aytu",
@@ -112,7 +119,8 @@
    "title": "Rosemont completes takeover of Aytu BioPharma",
    "url": "https://www.biospace.com/press-releases/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion",
    "when": "17 Dec",
-   "why": "A small deal, but typical of mid-sized European companies buying a US sales footprint."
+   "why": "A small deal, but typical of mid-sized European companies buying a US sales footprint.",
+   "context": "Aytu BioPharma is a small US company selling ADHD medicines and Exxua (gepirone), an antidepressant approved by the FDA in 2023 that works on the serotonin 5-HT1A receptor. It is marketed as having fewer sexual side effects than common SSRIs.\nRosemont is a UK maker of liquid medicines owned by the private equity firm Inflexion. Buying a company with a US sales team is a common way for a European firm to enter the US market, the world's largest by drug sales."
   }
  ],
  "take": "A good ASH week for Roche's lymphoma franchise, a first-ever Sjögren's drug for Novartis, and a reality check on how little money pharma is making from AI so far."
