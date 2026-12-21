@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-21T05:48:02Z",
+ "coverage": "Covers 18 to 21 December, plus key 15 to 17 December news not in the last digest",
+ "take": "The FDA proposed its biggest overhaul of trial rules since 1987, Novo won approval for the first GLP-1 plus amylin obesity shot, and AI labs moved further into drug discovery while Merck validated the TL1A class Roche is betting on.",
+ "stories": [
+  {
+   "id": "fda-trialblazer-rule",
+   "priority": 1,
+   "tags": [
+    "regulatory",
+    "clinical"
+   ],
+   "title": "FDA proposes the first big rewrite of US clinical trial rules since 1987",
+   "summary": "On 18 Dec the FDA proposed revising the IND and IRB regulations (21 CFR Parts 312 and 56) under its Operation TrialBlazer initiative. Sponsors would have to run risk-proportionate quality management, oversight duties for novel designs would be clarified, requirements would be updated for digital health technologies and new data sources, some paperwork such as the signed Form FDA 1572 would go, and the rules would be aligned with international GCP. Comments are due 21 March 2027. The FDA also named nine sponsor and institution pairs, chosen from over 100 applicants, for an expedited IND pilot that reviews IND sections on a rolling basis.",
+   "why": "This would bake ICH E6(R3)-style risk-based quality management into US law, which changes how monitoring, data verification and trial data flows are planned, including on the biometrics side. Roche and other big sponsors will want to comment before March.",
+   "context": "An IND (Investigational New Drug application) is the filing a company must have in place with the FDA before testing a new drug in people in the US. The rules governing what sponsors and investigators must do under an IND date largely from 1987, before electronic data capture, wearables or decentralised trials existed.\n\nRisk-based quality management means focusing checks on the data and processes that matter most for patient safety and the reliability of results, rather than verifying every data point equally. It is the core idea of ICH E6(R3), the international Good Clinical Practice guideline finalised by the ICH, the body that harmonises drug rules across the US, Europe, Japan and others.\n\nA proposed rule is not yet law: the FDA must review public comments and publish a final rule, which usually takes a year or more.",
+   "source": "HHS press release",
+   "url": "https://www.hhs.gov/press-room/fda-proposes-first-major-clinical-trial-regulatory-overhaul-in-40-years-operation-trialblazer.html",
+   "when": "18 Dec"
+  },
+  {
+   "id": "glemway-approval",
+   "priority": 1,
+   "tags": [
+    "regulatory",
+    "clinical"
+   ],
+   "title": "FDA approves Novo Nordisk's Glemway (CagriSema), the first GLP-1 plus amylin obesity shot",
+   "summary": "The FDA approved Glemway, a once-weekly injection combining semaglutide and cagrilintide (up to 2.4 mg each), for adults with obesity or with overweight and at least one weight-related condition. In the 68-week REDEFINE 1 trial of 3,417 adults, mean weight loss was 22.7% versus 2.3% on placebo, and 23.1% of patients lost at least 30% of their body weight. Novo expects US availability in early January 2027 through pharmacies, telehealth and its NovoCare channel. Price was not disclosed.",
+   "why": "Amylin combinations are the next battleground in obesity, and Roche is in that race with CT-388 and the amylin analogue petrelintide partnered with Zealand. Glemway sets the efficacy and launch bar Roche's programmes will be compared against.",
+   "context": "Obesity drugs of the GLP-1 class, such as semaglutide (Wegovy) and tirzepatide (Zepbound), mimic gut hormones released after eating. They slow stomach emptying and act on the brain to reduce appetite, and have become some of the best-selling medicines in the world.\n\nAmylin is a different hormone released by the pancreas together with insulin; it also signals fullness. Cagrilintide is a long-acting lab-made version of amylin. Combining it with semaglutide hits two satiety pathways at once, which is why CagriSema produces more weight loss than semaglutide alone, which gave around 15% in its main trial.\n\nThe 30% figure matters because weight loss of that size approaches what is typically seen after bariatric surgery.",
+   "source": "Novo Nordisk",
+   "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/FDA-approves-Novos-Glemway-CagriSema-the-first-dual-GLP-1-and-amylin-peptide-combination-treatment-for-weight-loss.html",
+   "when": "17 Dec"
+  },
+  {
+   "id": "anthropic-conjectures-lilly-edison",
+   "priority": 1,
+   "tags": [
+    "ai",
+    "deals"
+   ],
+   "title": "Anthropic releases AI-generated drug 'conjectures' with $100M in funding; Lilly signs with Edison Scientific",
+   "summary": "Anthropic published an open database of hundreds of AI-generated molecular candidates, produced by Claude agents searching public genomic and protein data and then cross-checked by other agents against the literature, and offered up to $100 million in funding to researchers who test them. The candidates have not been confirmed experimentally. The same day, Eli Lilly announced a partnership with Edison Scientific to build and deploy AI scientific agents, based on its Kosmos model, in its discovery research; terms were not disclosed.",
+   "why": "General-purpose AI labs are moving directly into hypothesis generation for drug discovery, and Lilly keeps stacking AI partnerships (Nvidia, Insilico, now Edison). This sets the pace that Roche's own lab-in-the-loop strategy with Genentech is measured against.",
+   "context": "Drug discovery usually starts with a hypothesis: a protein or gene (the target) that, if blocked or activated, should treat a disease. Picking the wrong target is the main reason drugs fail in late trials, so better hypotheses are valuable.\n\nAI agents are AI systems that carry out multi-step tasks on their own, such as searching databases, running analyses and checking their work against published papers, rather than just answering a single question.\n\nAnthropic is the US company that makes the Claude AI models. Edison Scientific is a start-up spun out of the non-profit FutureHouse that builds AI agents for scientific research. Lilly, the maker of Mounjaro and Zepbound, is currently the world's most valuable drugmaker and one of the most active pharma investors in AI.",
+   "source": "Fierce Biotech",
+   "url": "https://www.fiercebiotech.com/research/anthropic-lilly-doubling-down-ai-powered-scientific-discovery",
+   "when": "18 Dec"
+  },
+  {
+   "id": "merck-tulisokibart-uc",
+   "priority": 1,
+   "tags": [
+    "clinical",
+    "roche"
+   ],
+   "title": "Merck's TL1A antibody tulisokibart wins Phase 3 in ulcerative colitis, a first for the class",
+   "summary": "In ATLAS-UC Study 1, 12-week clinical remission was 24.9% and 21.2% on the two IV induction doses versus 8.1% on placebo, and 52-week remission was 22.2% to 24.1% versus 7.5% (p<0.001). Serious adverse events by week 52 were 6.4% to 10.1% on drug versus 12.4% on placebo. Merck plans to file; separately, a Phase 2 rheumatoid arthritis study missed. An RBC analyst noted that Skyrizi and Tremfya reached above 40% remission at 52 weeks in their own trials, while cautioning on cross-trial comparisons.",
+   "why": "This is the first late-stage readout for anti-TL1A, the class Roche bought into with afimkibart, now in the AMETRINE Phase 3 programme. Positive class validation helps Roche, but Merck will reach the market first and the modest absolute remission rates raise the bar on differentiation.",
+   "context": "Ulcerative colitis is a chronic inflammatory bowel disease in which the lining of the colon becomes inflamed and ulcerated, causing bloody diarrhoea, urgency and fatigue. It usually starts in young adults. Treatment ranges from anti-inflammatories and steroids to injectable antibodies (such as anti-TNF, anti-IL-23 drugs Skyrizi and Tremfya) and oral pills, but many patients do not respond or lose response.\n\nTL1A is an immune signalling protein that drives both inflammation and scarring (fibrosis) in the gut. Tulisokibart is a monoclonal antibody that blocks it. Merck got it through its 10.8 billion dollar purchase of Prometheus Biosciences in 2023; Roche got afimkibart by buying Telavant from Roivant the same year.\n\nClinical remission is measured with the Modified Mayo Score, which combines stool frequency, rectal bleeding and an endoscopy score.",
+   "source": "BioPharma Dive",
+   "url": "https://biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349",
+   "when": "15 Dec"
+  },
+  {
+   "id": "grail-galleri-approval",
+   "priority": 2,
+   "tags": [
+    "oncology",
+    "regulatory"
+   ],
+   "title": "FDA approves Grail's Galleri, the first multi-cancer early detection blood test",
+   "summary": "Galleri is approved for adults aged 50 and over who are not being evaluated for suspected cancer, as an add-on to standard screening. The FDA reported a 0.15% false positive rate, a 77% positive predictive value and 94.3% accuracy in predicting where the cancer signal comes from; in PATHFINDER 2, 49% of detected cancers were stage I or II. Grail cut the list price from 949 to 799 dollars and must run a post-approval study, as the benefit of repeat screening is not yet established.",
+   "why": "A first-of-its-kind approval for liquid-biopsy screening is directly relevant to Roche Diagnostics and to oncology drugmakers, since earlier detection shifts patients toward earlier-stage, potentially curative treatment.",
+   "context": "Most cancers have no recommended screening test; routine screening exists mainly for breast, cervical, colorectal and (for smokers) lung cancer. Many cancers are therefore found late, when they are harder to treat.\n\nGalleri looks for fragments of tumour DNA circulating in the blood and reads chemical tags on that DNA (methylation patterns) to detect a cancer signal and guess which organ it comes from. Grail, the US company behind it, was spun out of sequencing firm Illumina.\n\nPositive predictive value (PPV) is the share of people with a positive result who actually have cancer; 77% means roughly three in four. The false positive rate is the share of cancer-free people wrongly flagged. Both matter because a positive test triggers scans and biopsies.",
+   "source": "Fierce Healthcare",
+   "url": "https://www.fiercehealthcare.com/medtech/grails-galleri-gains-fda-approval-first-multi-cancer-detection-test",
+   "when": "15 Dec"
+  },
+  {
+   "id": "astrazeneca-rhythm",
+   "priority": 2,
+   "tags": [
+    "deals"
+   ],
+   "title": "AstraZeneca to buy rare-obesity specialist Rhythm for up to 11.2 billion dollars",
+   "summary": "AstraZeneca will pay 128 dollars per share in cash (about 10.1 billion dollars, a 48% premium) plus a contingent value right worth up to 14 dollars per share on regulatory milestones (about 1.1 billion dollars). Rhythm sells Imcivree (setmelanotide), approved for acquired hypothalamic obesity, Bardet-Biedl syndrome and certain genetic deficiencies, with 223.5 million dollars in sales through Q3 2026, and is testing bivamelagon and RM-718 in Prader-Willi syndrome. Closing is expected in the first half of 2027.",
+   "why": "Another big obesity-adjacent bet by a Roche peer, this time in rare, genetically driven obesity where GLP-1 drugs work less well. It also shows AstraZeneca paying up for approved, growing rare-disease assets.",
+   "context": "Most obesity is driven by a mix of genes, diet and lifestyle. A small group of patients has rare obesity caused by a broken signalling pathway in the brain that controls hunger, the melanocortin-4 receptor (MC4R) pathway. They often have extreme, constant hunger from early childhood.\n\nBardet-Biedl syndrome is an inherited disorder that also affects vision and kidneys. Hypothalamic obesity often follows damage to the hypothalamus, for example from a brain tumour or its treatment.\n\nImcivree is a daily injection that activates MC4R, restoring the fullness signal. A contingent value right (CVR) is an extra payment shareholders receive only if agreed milestones are met.",
+   "source": "AstraZeneca",
+   "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-acquire-rhythm-pharmaceuticals.html",
+   "when": "15 Dec"
+  },
+  {
+   "id": "roche-ptau217-ce-mark",
+   "priority": 2,
+   "tags": [
+    "roche",
+    "regulatory"
+   ],
+   "title": "Roche's Elecsys pTau217 Alzheimer's blood test gets CE mark for the UK and Ireland",
+   "summary": "Roche received CE marking on 17 Dec for its Elecsys pTau217 blood test to support Alzheimer's diagnosis in people with memory problems in the UK and Ireland. It indicates whether underlying Alzheimer's pathology is highly likely or unlikely, is meant for primary and secondary care, and runs on Roche analysers already installed in hospitals there.",
+   "why": "Blood tests are the bottleneck-breaker for Alzheimer's treatment uptake, and Roche wants to own both the diagnostic and, with trontinemab in Phase 3, the therapy.",
+   "context": "Alzheimer's disease is the most common cause of dementia. It is marked by sticky amyloid plaques and tangles of a protein called tau in the brain. Confirming it has usually needed a PET brain scan or a lumbar puncture to sample spinal fluid, both costly or invasive and in short supply.\n\nPhosphorylated tau 217 (pTau217) is a form of tau whose blood level rises closely with amyloid build-up, making it one of the most accurate blood markers for Alzheimer's.\n\nThis matters because the new antibody drugs that clear amyloid, such as Leqembi and Kisunla, require confirmed amyloid pathology before treatment. A CE mark means the product meets EU-standard safety and performance requirements and can be marketed.",
+   "source": "ad-hoc-news (dpa-AFX)",
+   "url": "https://ad-hoc-news.de/boerse/news/corporate-news/roche-holding-aktie-roche-erhaelt-ce-kennzeichnung-fuer-bluttest/70686725",
+   "when": "17 Dec"
+  },
+  {
+   "id": "hansa-imlifidase-crl",
+   "priority": 2,
+   "tags": [
+    "manufacturing",
+    "regulatory"
+   ],
+   "title": "FDA rejects Hansa's imlifidase over manufacturing problems at a contract maker",
+   "summary": "Hansa Biopharma received a complete response letter on 18 Dec for imlifidase in highly sensitised kidney transplant patients. The FDA cited CGMP deficiencies at a contract manufacturer and raised no clinical safety or efficacy concerns. Hansa will request a Type A meeting and says its cash lasts into 2028.",
+   "why": "Another approval held up purely by a CDMO inspection, a recurring theme this year that makes supplier quality a launch-critical risk for every sponsor that outsources manufacturing.",
+   "context": "Some kidney transplant candidates are highly sensitised: their immune system already carries antibodies against most potential donors, often after pregnancies, transfusions or earlier transplants. They can wait years for a compatible kidney.\n\nImlifidase is an enzyme, originally from Streptococcus bacteria, that rapidly cuts up IgG antibodies, clearing them for long enough to allow a transplant. It is already conditionally approved in the EU as Idefirix.\n\nA complete response letter (CRL) is the FDA's way of saying an application cannot be approved in its current form. CGMP (current Good Manufacturing Practice) rules govern how drugs are made; a CDMO or contract manufacturer is an outside firm that makes the drug for the sponsor.",
+   "source": "FinScans",
+   "url": "https://finscans.com/news/2026/12/18/hansa-biopharma-receives-fda-complete-response-letter-for",
+   "when": "18 Dec"
+  },
+  {
+   "id": "insilico-cure-claims",
+   "priority": 3,
+   "tags": [
+    "ai"
+   ],
+   "title": "Insilico's co-founder pushes back on claims AI will soon cure chronic diseases",
+   "summary": "Insilico Medicine president Alex Aliper said fewer than 10% of roughly 2,000 FDA-approved medicines actually cure a disease and that he does not expect cures for all diseases within 10 years, responding to Anthropic CEO Dario Amodei's prediction. Insilico has nominated 35 candidates, 30 cleared for human testing, and says it takes 13 months from programme start to candidate versus an industry average of 4.5 years. Its lead drug, rentosertib for idiopathic pulmonary fibrosis, dosed its first Phase 3 patient in China in September.",
+   "why": "A useful reality check from one of the most advanced AI-first drug developers: AI is compressing discovery timelines, but clinical development and biology remain the slow, expensive parts.",
+   "context": "Insilico Medicine is a Hong Kong and US based company that uses AI both to pick disease targets and to design drug molecules. It is often cited as the leading test case for whether AI-discovered drugs work in patients.\n\nIdiopathic pulmonary fibrosis is a progressive scarring of the lungs, mainly in older adults, that causes worsening breathlessness; median survival after diagnosis is a few years. Current drugs, such as Roche's Esbriet (pirfenidone), only slow the decline.\n\nCandidate nomination is the point where a company picks the single molecule it will take into formal safety studies ahead of human trials.",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/20/insilico-medicine-ai-drug-discovery-cure-claims/",
+   "when": "20 Dec"
+  },
+  {
+   "id": "fda-bayesian-qa",
+   "priority": 2,
+   "tags": [
+    "biometrics",
+    "regulatory"
+   ],
+   "title": "FDA spells out what it expects from Bayesian trials that borrow external data",
+   "summary": "A 17 Dec write-up of FDA's webinar on its January 2026 draft guidance on Bayesian methodology reports that if FDA and a sponsor agree on a Bayesian primary analysis, including one borrowing external data, a parallel frequentist analysis is not necessarily required and the agreed Bayesian analysis gets the most weight. FDA still wants sensitivity analyses varying the weight on external data, said Bayesian methods are not limited to rare or paediatric diseases, and is open to prespecified sample size adaptations when prior and trial data conflict. CDER's Bayesian demonstration programme had accepted two submissions.",
+   "why": "For statisticians this is the clearest signal yet that a Bayesian primary analysis can stand on its own, but sponsors in common diseases will need to justify borrowing, plan prior-data conflict handling and build simulation-heavy designs early.",
+   "context": "Classical (frequentist) trial statistics judge a drug only on the data from the current trial, typically using a p-value below 0.05. Bayesian statistics instead start from a prior, a formal summary of what is already known, and update it with the new trial data to give the probability that the drug works.\n\nBorrowing means using external data, such as earlier trials, adult data for a paediatric study, or real-world data, to inform the prior. It can shrink the trial needed, but if the external data do not match the new population (prior-data conflict) it can bias results, which is why FDA wants sensitivity analyses.\n\nThe guidance stems from a commitment in PDUFA VII, the deal under which industry pays FDA review fees.",
+   "source": "FDAweb",
+   "url": "https://www.fdaweb.com/fda-clarifies-expectations-for-bayesian-trial-designs-use-of-external-data/",
+   "when": "17 Dec"
+  }
+ ]
+}
