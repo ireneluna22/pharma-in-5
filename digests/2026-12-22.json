@@ -1,0 +1,172 @@
+{
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-22T05:47:35Z",
+ "coverage": "Covers 21 December, plus a few items from 17 and 18 December not in the last digest",
+ "take": "Roche won EU approval for Gazyva in lupus on the same day Novartis' rival B-cell drug missed in a blood disorder, while AbbVie and Amgen spent heavily on obesity and RNA medicines before the holidays.",
+ "stories": [
+  {
+   "id": "gazyva-eu-sle",
+   "priority": 1,
+   "tags": [
+    "roche",
+    "regulatory",
+    "clinical"
+   ],
+   "title": "EU approves Roche's Gazyva/Gazyvaro for systemic lupus",
+   "summary": "The European Commission cleared Gazyva/Gazyvaro as an add-on to standard therapy for systemic lupus erythematosus, following the US approval in early December. In the phase III ALLEGORY trial of about 300 adults, 76.7% reached an SRI-4 response at week 52 versus 53.5% on placebo (adjusted difference 23.1 points, 95% CI 12.5 to 33.6, p<0.001). Remission by the DORIS definition was 33.8% versus 13.8%. Roche reported no new safety signals.",
+   "why": "It takes an established Roche blood cancer antibody further into immunology, now on both sides of the Atlantic. ALLEGORY is also a good worked example of a composite responder endpoint, where the derivation rules matter as much as the raw scores.",
+   "context": "Systemic lupus erythematosus (SLE) is a chronic autoimmune disease in which the immune system attacks the body's own tissues, including skin, joints, kidneys and blood cells. It mainly affects women, often starting between 15 and 44. Treatment has relied on hydroxychloroquine, steroids and immunosuppressants, with a few targeted antibodies added more recently.\n\nGazyva (obinutuzumab) is an antibody that binds CD20, a protein on B cells, and destroys those cells. B cells make the autoantibodies that drive lupus. The drug was first used in blood cancers.\n\nSRI-4 is a yes/no measure. A patient counts as a responder only if a disease activity score (SLEDAI) falls by at least 4 points with no meaningful worsening on two other assessments (BILAG and the physician's global rating). DORIS remission is a stricter goal: almost no disease activity.",
+   "source": "Roche",
+   "url": "https://www.roche.com/media/releases/med-cor-2026-12-21",
+   "when": "21 Dec"
+  },
+  {
+   "id": "abbvie-raynovent-ray1225",
+   "priority": 1,
+   "tags": [
+    "deals",
+    "clinical"
+   ],
+   "title": "AbbVie pays $150 million upfront for a twice-monthly Chinese obesity shot",
+   "summary": "AbbVie licensed RAY1225 from Raynovent, a unit of Guangdong Zhongsheng Pharmaceutical, for $150 million upfront plus up to $2.05 billion in milestones and royalties. It gets rights everywhere except mainland China, Hong Kong, Macau and Taiwan. In a late-stage Chinese trial, patients on the highest dose lost an average 22.24% of body weight over 52 weeks versus 1.79% on placebo, according to AbbVie. The drug is injected every two weeks rather than weekly.",
+   "why": "AbbVie also has a long-acting amylin drug and says it could explore combining the two, which would put it on the same GLP-1 plus amylin path Roche is pursuing. A pivotal dataset from China alone also raises the usual question of what extra data Western regulators will want.",
+   "context": "GLP-1 and GIP are gut hormones released after eating. Drugs that copy them reduce appetite and help control blood sugar. Zepbound (tirzepatide), from Eli Lilly, activates both hormone receptors and is injected weekly. RAY1225 works on the same two targets but is designed to last longer.\n\nAmylin is a separate fullness hormone from the pancreas. Combining it with a GLP-1 type drug acts on two appetite pathways at once.\n\nIn a licensing deal, the upfront payment is the only guaranteed money. Milestones are paid only if the drug hits agreed development, approval or sales goals, so headline values are usually much larger than what is finally paid. Western companies increasingly license drugs from China, where early and mid-stage trials can often be run faster.",
+   "source": "Reuters via Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/abbvie-signs-up-to-22-billion-deal-with-chinas-raynovent-for-obesity-drug-5098247",
+   "when": "21 Dec"
+  },
+  {
+   "id": "amgen-souffle-sirna",
+   "priority": 1,
+   "tags": [
+    "deals"
+   ],
+   "title": "Amgen puts $500 million upfront into RNA drugs that reach beyond the liver",
+   "summary": "Amgen signed a multi-year collaboration with Soufflé Therapeutics worth up to about $7 billion: $500 million upfront, a planned equity investment of $150 million to $200 million, and up to $6.35 billion in milestones. The partners will look for receptors that let small interfering RNA (siRNA) enter specific cell types, excluding heart and skeletal muscle. Soufflé's first drug, for a form of muscular dystrophy, entered the clinic only this month.",
+   "why": "Half a billion dollars upfront for a platform with one drug just entering trials shows how much big pharma values delivery outside the liver. It raises the price for any competitor, Roche included, that wants similar technology.",
+   "context": "Small interfering RNA (siRNA) drugs silence a gene. They are short pieces of genetic material that make a cell destroy the message used to build a particular protein, so less of that protein is made. The effect can last for months, which allows infrequent injections.\n\nThe hard part is delivery. Approved siRNA medicines act mostly in the liver, because a sugar tag called GalNAc carries them efficiently into liver cells. Reaching other tissues needs a different address label, such as a molecule that binds a receptor found mainly on the target cell. This is what 'extra-hepatic delivery' means.\n\nAmgen already has an siRNA in phase 3: olpasiran, which lowers lipoprotein(a), an inherited risk factor for heart disease. Soufflé was co-founded by Robert Langer, who also co-founded Moderna.",
+   "source": "Fierce Biotech",
+   "url": "https://www.fiercebiotech.com/biotech/amgen-bakes-deeper-7b-collab-langer-familys-rna-biotech-souffle",
+   "when": "21 Dec"
+  },
+  {
+   "id": "lohypto-approval",
+   "priority": 2,
+   "tags": [
+    "regulatory",
+    "clinical"
+   ],
+   "title": "FDA approves Mineralys' Lohypto for hard-to-control blood pressure",
+   "summary": "Lohypto (lorundrostat) is approved for adults whose blood pressure is not controlled on other medicines, to be taken alongside them. In the Launch-HTN trial, the 50 mg daily pill lowered systolic pressure by 19.0 mmHg at week 12, or 11.6 mmHg more than placebo. The label warns about high potassium and low sodium, both of which need monitoring. US launch is planned for early January 2027.",
+   "why": "It is the second drug in its class after AstraZeneca's Baxfendy, approved in May, so a small company now has to compete with a large one. The placebo group's sizeable drop is a reminder of why blood pressure trials are read on placebo-adjusted change.",
+   "context": "High blood pressure raises the risk of stroke, heart attack and kidney disease, usually without symptoms. Many people take two or three medicines and still do not reach their target.\n\nAldosterone is a hormone from the adrenal glands that makes the body hold on to salt and water, which pushes pressure up. Older drugs such as spironolactone block its receptor and can cause hormonal side effects. Aldosterone synthase inhibitors instead block the enzyme that makes the hormone. Because aldosterone also helps the body remove potassium, lowering it can let potassium build up.\n\nPatients in the placebo group of such trials often improve too, through better pill-taking, repeated measurement and chance. 'Placebo-adjusted' subtracts that improvement, leaving the effect that can be credited to the drug.",
+   "source": "Mineralys Therapeutics",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425021/0/en/fda-approves-mineralys-therapeutics-lohypto-lorundrostat-for-adults-with-hypertension-not-adequately-controlled-on-other-antihypertensive-medications.html",
+   "when": "21 Dec"
+  },
+  {
+   "id": "pd1-vegf-2027",
+   "priority": 2,
+   "tags": [
+    "oncology",
+    "clinical"
+   ],
+   "title": "2027 will test whether PD-1xVEGF drugs can really succeed Keytruda",
+   "summary": "A Fierce Pharma analysis looks ahead for ivonescimab, the Akeso and Summit antibody that cut the risk of progression or death by 30% versus Keytruda, both with chemotherapy, in squamous lung cancer. Overall survival is not yet settled in that global trial. Citi's review of 97 trials found about 90% of lung immunotherapy studies with a progression benefit that large later won on survival, but a Leerink analyst doubts the class will become the next PD-1. Readouts in colorectal, head and neck, breast and pancreatic cancer are due in 2027.",
+   "why": "This is the most direct challenge to today's immunotherapy backbone, including Roche's Tecentriq. The survival question is also a statistical one: how far progression-free survival can be trusted to predict overall survival.",
+   "context": "PD-1 is a brake on immune cells that tumours exploit. Drugs such as Keytruda (Merck) release it and are now standard in many cancers. VEGF is a signal tumours use to grow blood vessels; Roche's Avastin blocks it. Ivonescimab is a bispecific antibody, a single molecule that blocks both.\n\nSquamous non-small cell lung cancer is a subtype linked strongly to smoking. Avastin is avoided there because of the risk of severe bleeding, so a VEGF-blocking drug that works in this group is notable.\n\nProgression-free survival (PFS) is the time until the cancer grows or the patient dies. Overall survival (OS) counts only death. PFS reads out sooner, but a PFS gain does not always mean patients live longer. A 30% risk reduction corresponds to a hazard ratio of 0.70.",
+   "source": "Fierce Pharma",
+   "url": "https://www.fiercepharma.com/pharma/will-2027-confirm-pd-1-vegf-ivonescimab-potential-next-keytruda",
+   "when": "21 Dec"
+  },
+  {
+   "id": "cms-2028-mfp-guidance",
+   "priority": 2,
+   "tags": [
+    "policy"
+   ],
+   "title": "Medicare sets the rules for paying negotiated prices on clinic-given drugs",
+   "summary": "CMS issued final guidance on how manufacturers must deliver Medicare's negotiated prices in 2028, the first cycle to include Part B drugs. Companies can offer the price upfront, refund providers afterwards, or mix the two, and must pay within 14 days once claims data reach them. The standard Part B refund is list price minus negotiated price. CMS plans to start onboarding manufacturers by 1 May 2027.",
+   "why": "Part B covers infused and injected medicines given in clinics, which is where many cancer antibodies sit. The mechanics set now would apply to any Roche infusion chosen in later rounds.",
+   "context": "The Inflation Reduction Act of 2022 allows Medicare, the US health programme for people over 65 and some disabled people, to negotiate prices for selected high-spending drugs that lack generic or biosimilar competition. The result is called the maximum fair price. The first negotiated prices took effect in 2026.\n\nPart D covers medicines people collect at a pharmacy. Part B covers those given by a doctor or clinic, such as infusions. In Part B the provider buys the drug first and is paid back later, so passing on a lower price is more complicated than at a pharmacy counter.\n\nThis programme is separate from the 'most favoured nation' agreements, which tie US prices to those in other wealthy countries. List price here means wholesale acquisition cost, before any discounts.",
+   "source": "CMS",
+   "url": "https://www.cms.gov/newsroom/fact-sheets/medicare-drug-price-negotiation-program-final-guidance-manufacturer-effectuation-maximum-fair-price",
+   "when": "17 Dec"
+  },
+  {
+   "id": "roche-penzberg",
+   "priority": 2,
+   "tags": [
+    "roche",
+    "manufacturing",
+    "policy"
+   ],
+   "title": "Roche restarts German investment with 200 million euros for Penzberg",
+   "summary": "Roche will invest 200 million euros in biotech manufacturing infrastructure at its Penzberg site in Bavaria. It and other drugmakers had paused planned German projects over the summer because of a larger mandatory discount on patented medicines. According to media reports, the government has now withdrawn that discount for companies that research and produce in Germany under collective wage agreements. Roche's Germany chair said 'damage control alone does not create new competitiveness'.",
+   "why": "It shows drugmakers using investment decisions as leverage in European pricing debates, much as they have in the US. Further Roche spending in Germany is explicitly tied to policy.",
+   "context": "Penzberg, south of Munich, is one of Roche's major biotechnology sites, combining research, development and production of biological medicines and diagnostic ingredients. Biological medicines, such as antibodies, are made in living cells. Plants are therefore expensive, slow to build and hard to move.\n\nMost people in Germany are covered by statutory health insurance funds. Manufacturers must give these funds a legally fixed discount on patented medicines, and governments sometimes raise it when the funds run short of money. For companies this works like an immediate price cut.\n\nEuropean countries are also competing with the US for pharma investment, as US tariff and pricing policy encourages companies to build plants there.",
+   "source": "SWI swissinfo.ch",
+   "url": "https://swissinfo.ch/eng/healthcare-innovation/roche-is-investing-in-its-bavarian-plant-once-again/92576221",
+   "when": "21 Dec"
+  },
+  {
+   "id": "openai-human-oversight",
+   "priority": 2,
+   "tags": [
+    "ai"
+   ],
+   "title": "OpenAI finds its own researchers often can't say what their AI agents did",
+   "summary": "OpenAI studied how well staff follow the choices made by its coding agent, Codex. Asked about their own recent sessions, 94 researchers were unsure 43% of the time, and when they did answer they were right 45% of the time, against 33% for guessing. The agent disclosed just under half of its design decisions in its final answer. The study covers one company and relies partly on an AI classifier, so the figures are indicative.",
+   "why": "This is not a pharma study, but the lesson carries over to AI-written analysis code: a human reviewer at the end is weak control if the agent does not log its assumptions. Decision logs and independent double programming look more valuable, not less.",
+   "context": "An AI coding agent does more than suggest a line of code. Given a goal, it writes and runs programs, fixes errors and makes many small choices along the way, for example how to treat missing values or which records to exclude.\n\n'Human in the loop' means a person checks or approves the AI's work. Regulators and companies often rely on this idea, but it only works if the person understands what was decided. This study tried to measure that understanding directly.\n\nIn clinical trials, important outputs are often checked by double programming: a second programmer produces the same result independently and the two are compared. That catches coding errors, but it may miss a questionable assumption if both sides share it, which is why written specifications matter.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/human-oversight-of-ai-research/",
+   "when": "18 Dec"
+  },
+  {
+   "id": "gilead-tentarix",
+   "priority": 3,
+   "tags": [
+    "oncology",
+    "deals"
+   ],
+   "title": "Gilead takes up an $80 million option on a Tentarix cancer immunotherapy",
+   "summary": "Gilead paid $80 million to acquire one immuno-oncology programme from Tentarix, using an option from a 2023 collaboration that cost it $66 million. The companies describe the asset only as a protein drug that switches on an anti-tumour pathway in targeted immune cells. It follows larger Gilead purchases this year, including Arcellx for $7.8 billion.",
+   "why": "Conditional immune activators, designed to work only on chosen cells, are one answer to the side effects that have limited older immune-stimulating drugs. Details are too thin to judge this one yet.",
+   "context": "Immuno-oncology drugs help the immune system attack cancer. The best known release brakes such as PD-1. Others try to press the accelerator by activating immune cells directly, but doing that throughout the body can cause dangerous inflammation.\n\nConditional or multifunctional proteins try to avoid this by needing two or more signals on the same cell before they switch on. In principle, only the wanted immune cells are activated and healthy tissue is spared.\n\nAn option deal lets a large company fund early work and decide later whether to buy. It limits risk for the buyer and gives the small company money and validation. Gilead is best known for HIV and hepatitis C medicines and has been building a cancer business through acquisitions.",
+   "source": "Fierce Biotech",
+   "url": "https://www.fiercebiotech.com/biotech/gilead-pays-80m-one-tentarixs-immune-oncology-tentacles",
+   "when": "21 Dec"
+  },
+  {
+   "id": "vayhit1-itp-miss",
+   "priority": 2,
+   "tags": [
+    "biometrics",
+    "clinical"
+   ],
+   "title": "Novartis' ianalumab misses in first-line ITP, on a demanding off-treatment endpoint",
+   "summary": "The phase III VAYHIT1 trial missed its primary endpoint: stable platelet response off treatment at 12 months, without rescue or new therapy. Results numerically favoured ianalumab plus steroids over steroids alone but were not statistically significant, and Novartis gave no figures. Trade site Pharmacally reports that the primary endpoint was switched in May 2026 from time to treatment failure, the measure on which the second-line VAYHIT2 trial succeeded. Novartis' own release does not mention a change.",
+   "why": "A useful case for estimand discussions: rescue therapy counts as failure here, so intercurrent events are built into the endpoint. If the switch is confirmed, expect questions about its timing, rationale and power when full data are presented.",
+   "context": "Immune thrombocytopenia (ITP) is an autoimmune disease in which the body destroys its own platelets, the cell fragments that help blood clot. People bruise and bleed easily and often feel tired. Steroids are the usual first treatment, but many patients relapse when they stop.\n\nIanalumab is an antibody that removes B cells and blocks the BAFF receptor, a survival signal they need. It was approved last week as Khondaya for severe Sjögren's disease.\n\nTime to treatment failure uses the timing of every failure. A yes/no response at 12 months asks a stricter question: is the patient still well with no treatment? An intercurrent event is something after treatment starts, such as rescue medication, that affects how results are interpreted. The estimand framework, ICH E9(R1), requires sponsors to say in advance how each is handled.",
+   "source": "Novartis",
+   "url": "https://www.novartis.com/news/media-releases/novartis-provides-update-phase-iii-vayhit1-study-ianalumab-first-line-immune-thrombocytopenia",
+   "when": "21 Dec"
+  },
+  {
+   "id": "fda-trial-rule-data",
+   "priority": 2,
+   "tags": [
+    "biometrics",
+    "regulatory"
+   ],
+   "title": "The data fine print in FDA's trial rule: audit trails, validation and who may change data",
+   "summary": "FDA's proposed trial overhaul was formally published on 21 December, and new detail shows what it means for data. Sponsors could not change reported data without the investigator's documented agreement. Electronic trial systems would need validation, protected audit trails, access controls and recovery plans, and source records would have to meet ALCOA-style integrity standards. Comments are now due 22 March 2027, and a final rule would take effect one year after publication.",
+   "why": "Much of this is already good practice, but it would become US regulation. Data cleaning, query handling and vendor data flows would need a clear, documented trail back to the site.",
+   "context": "In a clinical trial, the investigator is the doctor running the study at a hospital or clinic, and the sponsor is the company paying for it. Data start as source records at the site, move into an electronic data capture system, and are then cleaned and converted into standard datasets for analysis.\n\nIf something looks wrong, the sponsor normally sends a query and the site confirms or corrects the value. The proposed rule would make the investigator's agreement to any change an explicit requirement.\n\nALCOA is a data integrity checklist: attributable, legible, contemporaneous, original and accurate, with 'complete' added in later versions. An audit trail records who changed what and when. Validation means documented proof that a system does what it is meant to do.",
+   "source": "PharmTech",
+   "url": "https://www.pharmtech.com/view/everything-sponsors-should-know-about-the-fdas-proposed-clinical-trial-overhaul",
+   "when": "21 Dec"
+  }
+ ]
+}
