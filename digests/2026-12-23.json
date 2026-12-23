@@ -1,0 +1,184 @@
+{
+ "date": "2026-12-23",
+ "generatedAt": "2026-12-23T05:47:39Z",
+ "coverage": "Covers 22 December, plus a few items from earlier in December not in previous digests",
+ "take": "Cancer dominated the day: Gilead won approval for a new myeloma cell therapy and a personalised mRNA vaccine got a June FDA date, while AstraZeneca dropped a drug it once saw as a $5 billion seller.",
+ "stories": [
+  {
+   "id": "zenddmya-approval",
+   "priority": 1,
+   "tags": [
+    "oncology",
+    "regulatory"
+   ],
+   "title": "FDA approves Gilead's Zenddmya, a third BCMA CAR-T for multiple myeloma",
+   "summary": "The FDA granted accelerated approval to Zenddmya (anito-cel) for adults with multiple myeloma after at least three earlier lines of therapy. In the 113-patient iMMagine-1 trial, 95% responded and 61% had a complete or stringent complete response, with an estimated median response of 25.6 months. The label carries a boxed warning, including for cytokine release syndrome and neurotoxicity. A confirmatory trial is underway.",
+   "why": "It adds pressure on every other myeloma option, including off-the-shelf bispecific antibodies, a format Roche also uses in blood cancers. The approval rests on a trial without a control group, so response rate and duration carry the whole case until the randomised study reports.",
+   "context": "Multiple myeloma is a cancer of plasma cells, the immune cells that make antibodies. It mostly affects older adults and can cause bone pain, fractures, anaemia and kidney damage. Treatments work well at first, but the disease usually returns, so patients go through several lines of therapy.\n\nCAR-T therapy takes a patient's own T cells, reprogrammes them in a laboratory to recognise a marker on the cancer, and infuses them back once. Here the marker is BCMA, found on myeloma cells. Two such products already existed: Abecma and Carvykti. Gilead gained full control of this one by buying Arcellx for $7.8 billion.\n\nAccelerated approval lets a drug reach patients on an early measure, such as tumour response, that is reasonably likely to predict real benefit. The company must then confirm that benefit, or the approval can be withdrawn.",
+   "source": "FDA",
+   "url": "https://www.fda.gov/vaccines-blood-biologics/whats-new-biologics/cber-statement-fda-approval-zenddmya-relapsed-or-refractory-multiple-myeloma",
+   "when": "22 Dec"
+  },
+  {
+   "id": "intismeran-priority-review",
+   "priority": 1,
+   "tags": [
+    "oncology",
+    "regulatory",
+    "clinical"
+   ],
+   "title": "Moderna and Merck's personalised cancer vaccine gets FDA priority review",
+   "summary": "The FDA will decide by 28 June 2027 on intismeran plus Keytruda after surgery for stage IIB to IV melanoma. In a phase 3 trial of 1,137 patients, the combination cut the risk of recurrence or death by 42% versus Keytruda alone (HR 0.58, 95% CI 0.45 to 0.75). The curves did not separate in the first six months (HR 0.99); from then on the hazard ratio was 0.42. Survival data are immature.",
+   "why": "Roche and BioNTech stopped a colorectal trial of their own personalised vaccine in August, though their pancreatic study continues. For statisticians, this is a textbook delayed effect: one hazard ratio averages two very different periods, so prespecified sensitivity analyses matter.",
+   "context": "Melanoma is a serious skin cancer. When it is found before spreading widely, surgeons remove it, but it can come back. Adjuvant treatment means giving medicine after surgery to lower that risk. Keytruda, which releases a brake on immune cells, is already used this way.\n\nIntismeran is made separately for each patient. The tumour is sequenced to find its mutations, and an mRNA is built that encodes up to 34 of them, teaching the immune system what to attack. In this trial the first dose came a median of 64 days in, one possible reason why early results looked the same.\n\nA hazard ratio (HR) compares the rate of events between two groups; 0.58 means a 42% lower rate. It is easiest to interpret when the effect is constant over time. When it is not, statisticians speak of non-proportional hazards.",
+   "source": "CancerNetwork",
+   "url": "https://www.cancernetwork.com/view/fda-gives-priority-review-to-intismeran-autogene-combo-in-resected-melanoma",
+   "when": "22 Dec"
+  },
+  {
+   "id": "az-volrustomig",
+   "priority": 1,
+   "tags": [
+    "oncology",
+    "clinical"
+   ],
+   "title": "AstraZeneca scraps volrustomig, once tipped for $5 billion a year",
+   "summary": "AstraZeneca is ending all development of the PD-1/CTLA-4 bispecific, including phase 3 trials in head and neck cancer, cervical cancer and mesothelioma. A prespecified futility analysis in head and neck cancer informed the decision. A lung cancer trial against Keytruda had already been stopped this year. In July the company still projected peak sales above $5 billion.",
+   "why": "One less rival for Roche in immunotherapy, and a warning about next-generation checkpoint bispecifics. It also shows what an interim futility look is for: stopping early spares patients and money, and it depends on clean, timely interim data.",
+   "context": "Tumours can switch off immune cells by using natural brakes called checkpoints. Drugs that block the PD-1 checkpoint, such as Keytruda, transformed cancer care. Blocking a second checkpoint, CTLA-4, can strengthen the response but often causes more immune side effects.\n\nA bispecific antibody binds two targets with one molecule. Volrustomig was designed to block PD-1 and CTLA-4 together, hoping to gain the benefit of both with better tolerability.\n\nA futility analysis is a planned check partway through a trial. An independent group looks at the data collected so far and asks whether the trial still has a realistic chance of success. If not, it can recommend stopping. 'Prespecified' means the timing and rules were written down beforehand, which protects the trial from decisions driven by hindsight.",
+   "source": "Fierce Biotech",
+   "url": "https://www.fiercebiotech.com/biotech/astrazeneca-axes-volrustomig-capping-rapid-slide-5b-prospect-scrap",
+   "when": "22 Dec"
+  },
+  {
+   "id": "saphnelo-lavender",
+   "priority": 2,
+   "tags": [
+    "clinical"
+   ],
+   "title": "AstraZeneca's Saphnelo succeeds in lupus of the skin",
+   "summary": "The phase 3 LAVENDER trial met its main goal in 339 adults with cutaneous lupus who had not done well on antimalarials. More patients on Saphnelo than on placebo achieved at least a 70% improvement in skin disease activity at week 24, and key secondary goals were also met. AstraZeneca has not released response rates.",
+   "why": "Lupus is getting crowded just as Roche launches Gazyva in the systemic form. Judge this one when the numbers arrive, since a met endpoint says nothing yet about the size of the benefit.",
+   "context": "Cutaneous lupus is an autoimmune disease that causes red, scaly or scarring patches, often on sun-exposed skin. It can occur alone or alongside systemic lupus, which also affects joints, kidneys and other organs. Treatment relies on sun protection, steroid creams and antimalarial pills such as hydroxychloroquine. No targeted drug is approved for it.\n\nSaphnelo (anifrolumab) is an antibody that blocks the receptor for type I interferons, alarm signals that are overactive in lupus. It is already approved for systemic lupus.\n\nThe main measure was CLASI-70. CLASI is a score in which a doctor rates redness, scaling and other signs across the body; the 70 means at least a 70% drop from the starting score. Turning a score into a yes/no result is easy to explain, but discards some information.",
+   "source": "HCPLive",
+   "url": "https://www.hcplive.com/view/anifrolumab-meets-primary-end-point-phase-3-lavender-trial-cutaneous-lupus",
+   "when": "22 Dec"
+  },
+  {
+   "id": "bioage-nlrp3",
+   "priority": 2,
+   "tags": [
+    "clinical"
+   ],
+   "title": "BioAge's anti-inflammatory pill holds up in phase 2",
+   "summary": "In 156 people with obesity, inflammation and heart risk, BGE-102 lowered the inflammation marker hsCRP by a median of 71% to 78% over three months, versus about 10% on placebo. Another marker, IL-6, fell 58% to 63%. About half of treated patients reported a side effect, compared with 60% on placebo.",
+   "why": "NLRP3 is a race that includes Roche, Lilly, Novo and Novartis. These are biomarker results, not fewer heart attacks, so large outcome trials would still be needed to prove patient benefit.",
+   "context": "Low-grade inflammation contributes to clogged arteries and is common in people with obesity. Doctors can measure it with hsCRP, a blood protein made by the liver that rises when the body is inflamed. High levels are linked to greater heart risk.\n\nNLRP3 is part of an alarm system inside immune cells. When triggered, it releases inflammatory messengers, notably IL-1 beta, which in turn drive IL-6 and CRP. Blocking NLRP3 acts near the start of that chain, and it can be done with a pill rather than an injected antibody.\n\nA biomarker is a measurable sign of a biological process. It gives quick answers in small trials. A change in a marker does not guarantee that patients will live longer or have fewer heart attacks, which is why regulators usually ask for outcome data.",
+   "source": "Fierce Biotech",
+   "url": "https://www.fiercebiotech.com/biotech/bioage-answers-key-question-mid-stage-nlrp3-inhibitor-trial-win",
+   "when": "22 Dec"
+  },
+  {
+   "id": "china-licensing-stakes",
+   "priority": 2,
+   "tags": [
+    "policy",
+    "deals"
+   ],
+   "title": "Half of big pharma's larger licensing deals now come from China",
+   "summary": "Through the third quarter, 51% of big pharma in-licensing deals with at least $50 million upfront involved drugs from China, according to J.P. Morgan data. A US Treasury proposal would restrict some Chinese biotech investments and joint ventures. Law firm DLA Piper reads it as leaving ordinary licensing open, but investors are reported to be pausing some deals.",
+   "why": "China is now a main source of new drug candidates for Roche and its peers. More of these programmes also means more trial data generated in China that must be mapped, checked and defended for Western regulators.",
+   "context": "In-licensing means buying the rights to develop or sell a drug that another company discovered. The buyer usually pays some money upfront, then more if the drug succeeds. Chinese biotechs have become attractive partners because they can often move from laboratory to early trials quickly and at lower cost.\n\nThe proposal would implement the COINS Act, a US law that limits American investment in sensitive technologies in China and other 'countries of concern'. It was published in October, and public comments closed on 7 December. The final version could change.\n\nA 'NewCo' is a new company, often in the US, set up around drugs licensed from a Chinese firm, which may keep a stake. These structures sit closer to the line than simple licences, so they face more uncertainty.",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
+   "when": "22 Dec"
+  },
+  {
+   "id": "kladglo-approval",
+   "priority": 2,
+   "tags": [
+    "regulatory"
+   ],
+   "title": "FDA approves Viatris' Kladglo, another non-opioid option for acute pain",
+   "summary": "Kladglo is a faster-dissolving, twice-daily form of the long-used anti-inflammatory meloxicam, for moderate-to-severe acute pain. Two late-stage studies found it eased pain after surgery better than placebo and a standard opioid, according to Reuters. US launch is expected by early 2027, against Vertex's Journavx.",
+   "why": "It shows how reformulating an old molecule can still open a sizeable market; one analyst sees peak sales above $500 million.",
+   "context": "Acute pain is short-term pain, for example after an operation or injury. Opioids are effective but can cause addiction, drowsiness and dangerous slowing of breathing. That is why doctors and regulators want alternatives.\n\nMeloxicam is a non-steroidal anti-inflammatory drug (NSAID), the same broad family as ibuprofen. It reduces the production of prostaglandins, chemicals that cause pain and swelling. Ordinary meloxicam tablets are absorbed slowly, so they are mainly used for arthritis rather than sudden pain. NSAIDs as a group can cause stomach bleeding and raise heart risk.\n\nJournavx, approved in 2025, works differently: it blocks a sodium channel that pain nerves use to send signals. Viatris is a large maker of generic and established medicines, formed from Mylan and Pfizer's Upjohn unit.",
+   "source": "Reuters via Regional Media News",
+   "url": "https://www.regionalmedianews.com/news/national/health/us-fda-approves-viatris-fast-acting-non-opioid-pill-for-acute-pain/",
+   "when": "22 Dec"
+  },
+  {
+   "id": "formation-medivir",
+   "priority": 3,
+   "tags": [
+    "ai",
+    "deals"
+   ],
+   "title": "AI-driven Formation Bio licenses a bone drug for up to $397.5 million",
+   "summary": "Formation Bio is paying Sweden's Medivir $30 million upfront for MIV-711, aimed at rare bone diseases including osteogenesis imperfecta. In an earlier knee osteoarthritis trial the drug showed structural benefits but did not beat placebo on pain. Formation launched a $600 million fund in October to buy up to 15 programmes.",
+   "why": "Its bet is that AI pays off in running trials rather than finding molecules, which is close to biometrics territory. The report does not say how AI will be used on this drug.",
+   "context": "Osteogenesis imperfecta, or brittle bone disease, is a genetic condition in which bones break very easily, often from childhood. Treatment mostly means bone-strengthening medicines, surgery and physiotherapy.\n\nBone is constantly broken down and rebuilt. Cathepsin K is an enzyme that cells called osteoclasts use to break it down. MIV-711 blocks that enzyme, which should slow bone loss.\n\nFormation Bio is a US company that acquires drugs others have already discovered, then tries to develop them faster using software and AI for tasks such as trial planning, recruitment and paperwork. Each drug sits in its own subsidiary. This differs from AI discovery companies such as Isomorphic Labs, which design new molecules.",
+   "source": "Fierce Biotech",
+   "url": "https://www.fiercebiotech.com/biotech/formation-pays-378m-bone-disease-drug-medivir",
+   "when": "22 Dec"
+  },
+  {
+   "id": "senate-health-package",
+   "priority": 3,
+   "tags": [
+    "policy"
+   ],
+   "title": "US Congress passes a $12.5 billion health package touching PBMs and biosimilars",
+   "summary": "The Senate approved the bill on 20 December, sending it to President Trump. It bans pharmacy benefit managers from 'spread pricing' in Medicaid managed plans and includes steps to speed access to biosimilars. A proposed delay to the government's 340B rebate pilot was left out.",
+   "why": "Faster biosimilar entry matters to any company with ageing antibodies, Roche included. The bill does not settle the larger drug pricing fight expected in 2027.",
+   "context": "Pharmacy benefit managers (PBMs) are middlemen between insurers, pharmacies and drugmakers. They decide which medicines are covered and negotiate discounts. Spread pricing is when a PBM charges the health plan more for a drug than it pays the pharmacy and keeps the difference. Medicaid is the public health programme for people on low incomes.\n\nBiosimilars are near-copies of biological medicines such as antibodies. Because biologics are made in living cells, copies cannot be identical like ordinary generics, so they must be shown to be highly similar. They usually bring prices down.\n\n340B is a programme that requires drugmakers to sell medicines at a discount to certain hospitals and clinics. The pilot would pay the discount afterwards as a rebate instead of upfront.",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/senate-passes-healthcare-package-in-congress-final-hours/886415/",
+   "when": "20 Dec"
+  },
+  {
+   "id": "anthropic-verification",
+   "priority": 3,
+   "tags": [
+    "ai"
+   ],
+   "title": "What a physicist learned about checking AI-written scientific code",
+   "summary": "In a guest post for Anthropic, Berkeley physicist Ben Safdi describes using Claude to build a large simulation package. A separate AI reviewer caught 71 of 72 bugs planted on purpose. Yet in one validation every check passed while a number was 12% off, because three solution methods shared the same mistake.",
+   "why": "This is not a pharma study, but it speaks directly to double programming: agreement between two programs proves little if both inherit one wrong assumption. Seeding known errors is a practical way to test a QC process.",
+   "context": "Scientists increasingly ask AI systems to write long programs, such as simulations of physical equipment. The difficulty is knowing whether the result is right, especially when there is too much code for a person to read line by line.\n\nOne approach is adversarial review: a second AI that did not write the code is told to find faults in it. Another is to lock the tests before the code is written, so the code cannot be shaped to pass. Planting known bugs measures how good the reviewer really is.\n\nIn clinical trials the equivalent is quality control of datasets and tables, often by two programmers working separately from the same specification. The post is one team's experience, published by the company that makes the AI, not an independent evaluation.",
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+   "when": "22 Dec"
+  },
+  {
+   "id": "fda-data-standards-catalog",
+   "priority": 2,
+   "tags": [
+    "biometrics",
+    "regulatory"
+   ],
+   "title": "FDA posts version 11.1 of its Data Standards Catalog",
+   "summary": "FDA published Data Standards Catalog v11.1 this month. The catalog lists which data standards the agency supports or requires in submissions, and from what date. FDA's page does not describe what changed from the previous version, and we could not read the spreadsheet itself, so compare it with v11.0 directly.",
+   "why": "Worth a quick check before locking standards versions for a new study or submission. The catalog, not a pilot or a conference talk, decides which SDTM, ADaM and Define-XML versions FDA accepts.",
+   "context": "When a company applies for approval, it sends FDA the trial data as well as the report. To let reviewers use the same tools on every application, the data must follow common formats, most of them developed by the non-profit CDISC.\n\nSDTM organises the data as collected, for example one table for side effects and one for lab results. ADaM is the layer built on top for analysis, with derived variables such as change from baseline. Define-XML is the accompanying description of what each variable means and where it came from.\n\nEach standard has versions. The catalog shows when FDA starts to accept a version and when it becomes mandatory. Using an unsupported version can cause technical problems with a submission, so teams check it when planning a study.",
+   "source": "FDA",
+   "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/data-standards-catalog",
+   "when": "8 Dec"
+  },
+  {
+   "id": "fda-gcp-annex2",
+   "priority": 2,
+   "tags": [
+    "biometrics",
+    "regulatory"
+   ],
+   "title": "FDA finalises trial guidance for remote, pragmatic and real-world data studies",
+   "summary": "FDA issued the final E6(R3) Annex 2, completing the update of international Good Clinical Practice. It covers trials with decentralised or pragmatic elements and those using real-world data, with separate sections on real-world data and on remote data collection. The guidance is non-binding.",
+   "why": "External control arms and data from health records or wearables bring questions about provenance, traceability and fitness for purpose. Those are best answered in the data management and analysis plans, before programming starts.",
+   "context": "Good Clinical Practice (GCP) is the international standard for running trials ethically and producing reliable data. ICH, which brings together regulators and industry, writes it as guideline E6. The third revision has general principles, Annex 1 for conventional trials, and now Annex 2 for newer designs. FDA adopted the first parts in September 2025.\n\nA decentralised trial moves some activities away from the clinic, for example home visits or video calls. A pragmatic trial tests a treatment in conditions close to everyday care. Real-world data come from routine sources such as health records and insurance claims.\n\nSuch data were not collected for research, so they can be incomplete or recorded inconsistently. Provenance means knowing where each data point came from and what was done to it since.",
+   "source": "FDA",
+   "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2",
+   "when": "3 Dec"
+  }
+ ]
+}
