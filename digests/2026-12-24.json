@@ -1,0 +1,184 @@
+{
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T05:47:33Z",
+ "coverage": "Covers 23 December, plus a few items from 16 to 22 December not in previous digests",
+ "take": "Europe's new medicines law took effect on the day Italy ruled against Roche's Genentech over a delayed eye-drug copy, while a published FDA letter offered a hard lesson in trial statistics.",
+ "stories": [
+  {
+   "id": "eu-pharma-law-in-force",
+   "priority": 1,
+   "tags": [
+    "regulatory",
+    "policy"
+   ],
+   "title": "Europe's new medicines law takes effect, with most rules due in 2028",
+   "summary": "The EU's new pharmaceutical regulation and directive entered into force on 23 December. Regulatory sandboxes and a transferable exclusivity voucher for priority antibiotics start now; shortage rules follow in June 2027 and most other provisions on 24 December 2028. The standard review shrinks from 210 to 180 days. Data protection stays at eight years, but baseline market protection falls from two years to one, with extensions that must be earned.",
+   "why": "For Roche, drugs filed in the EU from late December 2028 face a different exclusivity calculation, which could influence filing plans. A shorter review also leaves less slack for answering regulators' data questions.",
+   "context": "When the EU approves a new medicine, two clocks start. During data protection, a generic or biosimilar maker cannot rely on the original company's trial data. During market protection, a copy may be approved but not sold. These clocks run separately from patents.\n\nUntil now the basic formula was eight years plus two. The new one is eight plus one. Companies can win extra time, for example for treating an unmet medical need or adding a new use with significant clinical benefit, up to a general ceiling of 11 years.\n\nA regulatory sandbox is a supervised setting for testing products that do not fit existing rules. The antibiotic voucher adds a year of data protection and can be transferred to another product. It is meant to reward antibiotics, which earn little because doctors use new ones sparingly.",
+   "source": "QbD Group",
+   "url": "https://qbdgroup.com/en/blog/new-eu-pharmaceutical-legislation-what-changes",
+   "when": "23 Dec"
+  },
+  {
+   "id": "italy-lucentis-pay-for-delay",
+   "priority": 1,
+   "tags": [
+    "roche",
+    "policy"
+   ],
+   "title": "Italy rules Roche's Genentech joined a 'pay-for-delay' deal on an eye drug",
+   "summary": "Italy's competition authority found that Samsung and Biogen, on one side, and Genentech and Novartis, on the other, split the US and European markets for ranibizumab, sold as Lucentis. Samsung got early permission to manufacture its biosimilar Byooviz in the EU if it sold only in the US. In return, launches elsewhere were delayed. Fines total a symbolic 100,000 euros because the case was novel and the law unsettled at the time.",
+   "why": "The fine is trivial for Roche, but the finding of a breach of EU competition law is not. It puts settlements that combine patents, licences and launch dates under closer scrutiny.",
+   "context": "Ranibizumab is an antibody fragment injected into the eye. It blocks VEGF, a protein that drives leaky, abnormal blood vessels in conditions such as wet age-related macular degeneration, a major cause of sight loss in older people. Genentech developed Lucentis, and Novartis sold it outside the US.\n\nA biosimilar is a close copy of a biological medicine, usually launched at a lower price once protection ends. Byooviz is Samsung Bioepis' version, and Biogen was its commercial partner.\n\nIn a pay-for-delay deal, the original company gives a potential rival something of value and the rival stays off the market for longer. The benefit need not be cash; here the authority pointed to a manufacturing licence. EU law bans agreements that restrict competition under Article 101 of the EU treaty.",
+   "source": "AGCM (Italian competition authority)",
+   "url": "https://www.agcm.it/media/comunicati-stampa/2026/12/I868-",
+   "when": "23 Dec"
+  },
+  {
+   "id": "340b-rebate-appeal",
+   "priority": 2,
+   "tags": [
+    "policy"
+   ],
+   "title": "Hospitals make a last push to stop the 340B rebate pilot before 1 January",
+   "summary": "The American Hospital Association filed its reply brief with a federal appeals court on 23 December, asking it to block the pilot during the appeal. From 1 January, hospitals would pay higher upfront prices for certain drugs and claim the discount back afterwards. A district judge refused to halt the plan on 4 December. The pilot has been reported to cover 21 drugs from 10 manufacturers.",
+   "why": "Drugmakers have long wanted rebates because claims data let them check who receives the discount. A late court order could still change how these drugs are sold in the US within days.",
+   "context": "340B is a US programme created in 1992. Drugmakers must sell outpatient medicines at a steep discount to certain hospitals and clinics, many of which serve poorer or uninsured patients.\n\nThe programme has grown very large, and drugmakers argue that discounts are sometimes claimed twice or do not reach patients. Hospitals say the savings pay for care that would otherwise lose money.\n\nToday the discount is applied when the hospital buys the drug. Under a rebate model, the hospital pays more first, submits data and is refunded later. That moves cash flow and paperwork to hospitals and gives manufacturers more visibility. The appeals court is being asked for a temporary block, not a final ruling on whether the pilot is legal.",
+   "source": "American Hospital Association",
+   "url": "https://www.einpresswire.com/article/964610911/aha-files-reply-brief-urging-appeals-court-to-halt-340b-rebate-model-before-jan-1-start",
+   "when": "23 Dec"
+  },
+  {
+   "id": "bitopertin-refiled",
+   "priority": 2,
+   "tags": [
+    "regulatory",
+    "clinical"
+   ],
+   "title": "Former Roche drug bitopertin goes back to the FDA with phase 3 data",
+   "summary": "Disc Medicine resubmitted bitopertin for EPP and XLP, rare diseases that make sunlight painful. In the 183-patient APOLLO trial, patients had 12.2 more pain-free hours in sunlight at month six than those on placebo, and 71% fewer phototoxic reactions. About half of treated patients reported dizziness. The FDA rejected an earlier filing based on a biomarker; Disc expects a decision by mid-2027.",
+   "why": "Roche licensed the drug to Disc in 2021. The case shows the limits of a biomarker-only filing: the company had to return with an outcome patients can feel.",
+   "context": "Erythropoietic protoporphyria (EPP) and X-linked protoporphyria (XLP) are inherited disorders of haem production, the iron-containing part of haemoglobin. A light-sensitive substance called PPIX builds up in red blood cells. Even brief sun exposure can cause severe burning pain, so many patients avoid daylight. Some also develop liver problems.\n\nBitopertin is a pill that blocks GlyT1, a transporter that brings the amino acid glycine into cells. Developing red cells need glycine to make haem, so limiting it lowers PPIX. Roche originally studied the drug in schizophrenia.\n\nA biomarker is a measurement such as a blood level. It can support faster approval if it reliably predicts benefit. APOLLO had two main goals: lowering PPIX and increasing time in sunlight without pain. The second directly measures daily life.",
+   "source": "Disc Medicine via BioSpace",
+   "url": "https://www.biospace.com/press-releases/disc-medicine-announces-resubmission-of-new-drug-application-to-fda-for-bitopertin-in-erythropoietic-protoporphyria-and-x-linked-protoporphyria",
+   "when": "23 Dec"
+  },
+  {
+   "id": "regeneron-cemdi-poze-pnh",
+   "priority": 2,
+   "tags": [
+    "clinical"
+   ],
+   "title": "Regeneron's PNH combination matches an older standard drug, with an infection question",
+   "summary": "Regeneron's cemdisiran plus pozelimab was non-inferior to eculizumab in the blood disease PNH. In the main comparison, with 77 patients per arm, 74.0% avoided transfusions versus 59.7%, and hemolysis was controlled in 90.0% versus 84.7%. Serious infections occurred in 6.5% versus 1.3%, and one patient on the combination died of a treatment-related meningococcal infection. Regeneron plans a US filing in 2027.",
+   "why": "This would compete with Roche's own PNH antibody, PiaSky. The transfusion gap looks attractive, but the trial was not powered to show superiority, so 'as good as' is the claim the data support.",
+   "context": "Paroxysmal nocturnal hemoglobinuria (PNH) is a rare acquired blood disease. Red cells lack a protective coating, so part of the immune system called complement destroys them. This is hemolysis. It causes anaemia, fatigue and dangerous blood clots.\n\nStandard drugs block a complement protein called C5. Eculizumab (Soliris) was the first and is given by infusion every two weeks. Regeneron combines an antibody that blocks C5 with a small interfering RNA that reduces how much C5 the liver makes. Both are injected under the skin monthly. Blocking C5 weakens defence against meningococcal bacteria, so vaccination and vigilance matter.\n\nNon-inferiority means a treatment is not worse than the comparator by more than a margin agreed in advance. It does not mean better, even if the raw percentages look higher.",
+   "source": "HCPLive",
+   "url": "https://www.hcplive.com/view/cemdi-poze-noninferior-eculizumab-transfusion-avoidance-hemolysis-pnh",
+   "when": "22 Dec"
+  },
+  {
+   "id": "claude-models-biology-limits",
+   "priority": 2,
+   "tags": [
+    "ai"
+   ],
+   "title": "Anthropic's new AI models come with tighter limits on biology questions",
+   "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on 21 December. Biology requests that its safety filters block are passed to older models, and the filters now cover the Sonnet line for the first time. Anthropic says they affect under 0.5% of sessions, but may catch some unrelated work. Organisations can apply for broader life-science access. In its own test, Sonnet 5.6 found 94% of errors planted in a 540-page document, up from 65%.",
+   "why": "In regulated work, the model that answers may not be the one you selected, which matters for validation and reproducibility. The error-finding result is relevant to document checks, but it is a vendor's own figure.",
+   "context": "Large language models are AI systems trained on huge amounts of text. Companies use them to write code, search literature and draft documents. Claude is Anthropic's family of models: Opus is the larger tier and Sonnet the lighter one.\n\nAI developers worry that capable models could help someone create biological weapons. They therefore add classifiers, which are separate filters that scan requests and answers. The difficulty is that legitimate drug research uses much of the same vocabulary, so filters can block harmless questions.\n\nIn pharma, computer systems that support regulated work must be validated, meaning shown to do their job reliably. That is harder if the underlying model changes. Vendor benchmarks give a first indication, but a team needs to test a tool on its own documents and code.",
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "when": "21 Dec"
+  },
+  {
+   "id": "servier-drops-menin",
+   "priority": 2,
+   "tags": [
+    "oncology",
+    "clinical"
+   ],
+   "title": "Servier drops a leukaemia drug after tumours appear in rats",
+   "summary": "Servier stopped developing vicrimenib, a menin inhibitor for advanced leukaemias. A 13-week rat study found benign and malignant tumours in breast, thyroid and pancreatic tissue at exposures that may overlap with planned human doses. Data from 70 patients in a Chinese trial had just been shown at the ASH meeting. No US patients had been dosed.",
+   "why": "It shows how a late animal finding can end a programme that already has patient data. Rival menin inhibitors will probably face questions about whether this is specific to one molecule.",
+   "context": "Acute leukaemias are fast-growing blood cancers that crowd out healthy blood cells, causing infections, bleeding and fatigue. Vicrimenib was aimed at acute myeloid and acute lymphoblastic leukaemia.\n\nMenin is a protein that some leukaemias need to keep cancer-driving genes switched on. This applies especially to those with KMT2A rearrangements or NPM1 mutations. Menin inhibitors are pills that break that link so the cells can mature. The FDA has already approved drugs of this type, including revumenib.\n\nBefore and during human trials, companies run toxicology studies in animals. What matters is not only whether harm appears, but at what drug level. If it occurs at exposures close to those planned for patients, there is little safety margin. Servier licensed the drug from China's BioNova in 2025.",
+   "source": "Fierce Biotech",
+   "url": "https://www.fiercebiotech.com/biotech/oncology-giant-servier-halts-development-menin-inhibitor-over-unresolved-safety-concerns",
+   "when": "22 Dec"
+  },
+  {
+   "id": "pfizer-hitgen-proximity",
+   "priority": 3,
+   "tags": [
+    "deals"
+   ],
+   "title": "Pfizer turns to China's HitGen for drugs that bring proteins together",
+   "summary": "Pfizer signed a research deal worth more than $250 million per programme in potential milestones; the upfront payment was not disclosed. HitGen will search for molecules that link proteins to trigger a new effect, going beyond protein degradation. Pfizer will handle clinical development, manufacturing and sales.",
+   "why": "It is another early-stage deal with a Chinese partner, even as US policy on such ties remains unsettled. Induced proximity is becoming a crowded field among large drugmakers.",
+   "context": "Most pills work by sitting in a protein's active site and blocking it. Many disease proteins have no suitable site, which is why they are called hard to drug.\n\nInduced-proximity drugs work differently. One end of the molecule grips the target and the other grips a second protein, bringing the two together. The best-known type, called a PROTAC, tags the target for destruction by the cell. Newer versions aim for other effects, such as switching a protein on or changing where it goes.\n\nHitGen specialises in DNA-encoded libraries. Each of a huge number of small molecules carries a DNA barcode, so scientists can test them together and read which ones stick to a target. Milestones are paid only if a programme reaches agreed goals, so headline deal values are rarely paid in full.",
+   "source": "Fierce Biotech",
+   "url": "https://www.fiercebiotech.com/biotech/pfizer-taps-hitgen-250m-program-induced-proximity-pact",
+   "when": "23 Dec"
+  },
+  {
+   "id": "ibudilast-als-miss",
+   "priority": 3,
+   "tags": [
+    "clinical"
+   ],
+   "title": "ALS drug ibudilast misses its main goal, and mean and median disagree",
+   "summary": "MediciNova's 234-patient COMBAT-ALS trial found no significant benefit on a combined score of function and survival at 12 months. The mean score favoured placebo (118.5 versus 112.6), while the median favoured ibudilast (119.0 versus 113.5). A prespecified exploratory subgroup whose disease began in the speech and swallowing muscles leaned towards the drug, also without significance.",
+   "why": "It is a neat reminder that a summary statistic can change the apparent direction of a null result. The subgroup is a hypothesis to test, not a rescue.",
+   "context": "Amyotrophic lateral sclerosis (ALS) destroys the nerve cells that control muscles. People gradually lose the ability to move, speak, swallow and breathe, and survival is often only a few years after symptoms begin. Existing drugs offer limited benefit for most patients.\n\nIbudilast is an oral anti-inflammatory drug long used in Japan for asthma and after stroke. The hope was that calming inflammation in the nervous system would slow the disease.\n\nThe trial used CAFS, a score that combines survival with change on a daily-function scale. Patients are ranked against each other, and those who die rank below those who survive. This avoids ignoring patients who die before the final visit. The mean averages all scores and the median is the middle one. They can differ when scores are unevenly spread.",
+   "source": "NeurologyLive",
+   "url": "https://www.neurologylive.com/view/ibudilast-misses-primary-end-point-phase-2b-3-combat-als-trial",
+   "when": "23 Dec"
+  },
+  {
+   "id": "praxis-embold-crl-statistics",
+   "priority": 1,
+   "tags": [
+    "biometrics",
+    "regulatory",
+    "clinical"
+   ],
+   "title": "FDA letter takes apart the statistics behind Praxis' epilepsy drug",
+   "summary": "The FDA's published rejection of relutrigine says the EMBOLD trial was not adequate and well controlled. The main analysis pooled treated patients from both arms and compared them with one arm's four-week placebo period. FDA's own as-randomised analysis was not significant under a range of models. The chosen model was added one week before the data monitoring committee met and fitted worst of those tested. Four of the committee's six listed members were Praxis employees.",
+   "why": "This is a useful checklist for anyone writing analysis plans or programming efficacy tables: keep the randomised comparison, lock and justify the model early, and keep interim decisions independent. The full letter is short and worth reading.",
+   "context": "Relutrigine is a drug for severe childhood epilepsies caused by changes in the SCN2A and SCN8A genes. These genes carry instructions for sodium channels, which control electrical signals in nerve cells. Affected children can have frequent seizures and serious developmental problems. Relutrigine aims to calm overactive sodium channels.\n\nRandomisation makes groups comparable. An intent-to-treat analysis keeps patients in the group they were assigned to. Pooling different periods from different arms breaks that protection, because time and patient differences can look like a drug effect.\n\nSeizures are counts that vary widely, so statisticians often use negative binomial models. NB1 and NB2 make different assumptions about how variability grows with the average. AIC is a score for comparing model fit. A data monitoring committee reviews interim results and can recommend stopping, so FDA wants its members free of financial ties to the sponsor.",
+   "source": "FDA",
+   "url": "https://download.open.fda.gov/crl/CRL_NDA221226_20261214.pdf",
+   "when": "18 Dec"
+  },
+  {
+   "id": "ai-r-package-validation",
+   "priority": 2,
+   "tags": [
+    "biometrics",
+    "ai"
+   ],
+   "title": "R developers want AI to help check packages, but not to make the decision",
+   "summary": "The R Validation Hub reported on a workshop of about 20 people, mostly pharma R developers and statisticians. Most do not yet use AI to assess packages and would trust an AI-written risk summary only as a first draft. Code review was seen as the best starting point. The main obstacle was how to validate the AI itself. No regulators or quality staff took part, and a community whitepaper is planned.",
+   "why": "The suggested pilot is practical: run AI-assisted reviews on packages you have already validated and compare them with the human reviews. That produces evidence before the method touches a submission.",
+   "context": "R is a free programming language widely used in statistics. Its functions come in packages, many written by volunteers. Pharma companies increasingly use R alongside SAS, the commercial software that has long dominated trial reporting.\n\nBefore using a package for regulated work, a company needs evidence that it gives correct results. A risk-based assessment looks at matters such as testing, documentation, maintenance and how widely the package is used. Riskier packages get more checking.\n\nThe R Validation Hub is a cross-industry group, supported by the R Consortium, that develops shared approaches to this. AI could speed up reading code and spotting changes between versions. But if the AI misses a flaw or invents one, the reviewer needs a way to notice, which is why human accountability was a central theme.",
+   "source": "R Consortium",
+   "url": "https://r-consortium.org/posts/ai-and-r-package-validation-at-rplusai-2026/index.html",
+   "when": "16 Dec"
+  },
+  {
+   "id": "opzelura-split-trials",
+   "priority": 3,
+   "tags": [
+    "biometrics",
+    "clinical"
+   ],
+   "title": "Two trials, one win: Incyte's skin cream tests how far pooling can go",
+   "summary": "Incyte's ruxolitinib cream met its main goal in one phase 3 trial in hidradenitis suppurativa (p=0.0001) but missed in the second. Incyte also reported a pooled result across both (p=0.0034). It gave no response rates in the release and says it will talk to regulators about next steps.",
+   "why": "A pooled p-value does not turn a missed trial into a positive one. When the full data appear, look at how the pooled analysis was prespecified and whether the placebo response differed between studies.",
+   "context": "Hidradenitis suppurativa is a long-term inflammatory skin disease. It causes painful lumps, abscesses and draining tunnels, often in the armpits and groin, and can leave scars. Treatment includes antibiotics, surgery and injected antibodies.\n\nRuxolitinib blocks JAK enzymes, which pass on inflammatory signals inside cells. Opzelura is the cream version, already used for eczema and vitiligo. The goal here was HiSCR75: at least a 75% drop in abscesses and inflamed lumps, without an increase in abscesses or draining tunnels.\n\nRegulators often want two positive trials because one success could be chance. Identical trials can still give different answers through random variation or a high response in the comparison group. Pooling adds patients and precision, but it is usually treated as supporting evidence when one study has missed its own goal.",
+   "source": "Incyte via BioSpace",
+   "url": "https://www.biospace.com/press-releases/incyte-reports-topline-results-from-phase-3-true-hs-program-evaluating-ruxolitinib-cream-opzelura-in-patients-with-hidradenitis-suppurativa",
+   "when": "21 Dec"
+  }
+ ]
+}
