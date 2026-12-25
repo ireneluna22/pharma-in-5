@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-25T05:48:24Z",
+ "coverage": "Covers 23 to 24 December, plus items from 11 to 22 December not in previous digests",
+ "take": "A quiet Christmas Eve, but a US bill that would make biosimilars easier to swap sits on the president's desk, and psilocybin for depression has an FDA decision date.",
+ "stories": [
+  {
+   "id": "biosimilar-default-interchangeable",
+   "priority": 1,
+   "tags": [
+    "policy",
+    "roche"
+   ],
+   "title": "A US bill awaiting signature would make every biosimilar swappable at the pharmacy",
+   "summary": "New detail on the health package Congress passed on 20 December: it would scrap the separate 'interchangeable' status that a biosimilar needs before a pharmacist can swap it for the original. Biosimilars already on the market would qualify 60 days after signing, and new ones at approval. State substitution rules and existing first-mover exclusivity would stay. As of 23 to 24 December, trade reports said it was still unsigned.",
+   "why": "Roche's older antibodies already face biosimilars in the US, so easier switching could add pressure, mainly for drugs dispensed by pharmacies. Related measures would limit when the FDA can require comparative clinical studies.",
+   "context": "Biologics are medicines made in living cells, such as antibodies. They are too complex to copy exactly, so a follow-on version is called a biosimilar: it must be highly similar to the original, with no clinically meaningful difference in safety or effect. Ordinary generics, by contrast, contain the same active ingredient.\n\nIn the US, being approved as a biosimilar has not been enough for a pharmacist to swap it in automatically. That took an extra FDA label, 'interchangeable', which could require additional switching studies. Critics say this slowed uptake and confused patients; defenders saw it as an added safeguard.\n\nSubstitution matters most for medicines collected at a pharmacy. Drugs infused in hospital, including many cancer antibodies, are chosen by the hospital or its formulary committee, so the direct effect there is smaller.",
+   "source": "Chain Drug Review",
+   "url": "https://chaindrugreview.com/congress-advances-major-biosimilar-interchangeability-reform",
+   "when": "23 Dec"
+  },
+  {
+   "id": "compass-comp360-priority-review",
+   "priority": 1,
+   "tags": [
+    "regulatory",
+    "clinical"
+   ],
+   "title": "FDA agrees to review psilocybin for depression, with a decision due by 4 July",
+   "summary": "The FDA accepted Compass Pathways' application for COMP360, a synthetic psilocybin, in treatment-resistant depression and gave it priority review. The filing rests on two phase 3 trials and a phase 2b study with more than 1,000 people in total. In one phase 3 trial, two 25 mg doses beat two 1 mg doses by 3.8 points on a depression scale at week 6 (p<0.001). Compass says no advisory committee is planned. US drug-control rules must also change before launch.",
+   "why": "This is a live test of how regulators handle trials where patients can often guess their treatment. That affects how endpoints, estimands and sensitivity analyses are planned.",
+   "context": "Treatment-resistant depression usually means depression that has not improved after at least two adequate courses of antidepressants. Existing options include adding other medicines, esketamine nasal spray and electroconvulsive therapy.\n\nPsilocybin is the compound found in 'magic mushrooms'. It acts mainly on a serotonin receptor called 5-HT2A and causes an altered state for several hours, so it is given under supervision. It is a tightly controlled substance in the US.\n\nThe scale used is the MADRS, scored from 0 to 60, where higher means more severe depression. A 3.8-point gap is an average difference between groups, not what each patient gains. The 1 mg dose serves as a comparator with little expected effect. Because a strong psychedelic experience reveals who got the high dose, expectations can influence scores. This is called functional unblinding.",
+   "source": "BioSpace",
+   "url": "https://www.biospace.com/fda/fda-accepts-merck-modernas-cancer-vaccine-compass-psilocybin-treatment",
+   "when": "23 Dec"
+  },
+  {
+   "id": "gazyvaro-chmp-membranous",
+   "priority": 1,
+   "tags": [
+    "roche",
+    "regulatory",
+    "clinical"
+   ],
+   "title": "Roche's Gazyvaro nears a second EU kidney use, after a December committee backing",
+   "summary": "Not in earlier briefings: on 11 December the European Medicines Agency's expert committee backed Gazyvaro for adults with primary membranous nephropathy at moderate to high risk of getting worse. In the 142-patient MAJESTY trial, 37% were in complete remission at two years versus 6% on tacrolimus (adjusted difference 31 points, 95% CI 18 to 44). The European Commission decides next. The same meeting backed ten new medicines and advised against Merck KGaA's pimicotinib.",
+   "why": "It would be the first medicine approved in the EU for this disease, following the US approval in November and Monday's EU lupus approval. The trial was open-label with a two-year responder endpoint, so handling of dropouts and rescue treatment matters a lot in the analysis.",
+   "context": "Primary membranous nephropathy is a rare autoimmune disease in which antibodies attack the kidney's filters. Protein leaks into the urine, causing swelling, fatigue and a higher risk of blood clots. Roche says up to 30% of untreated patients may reach kidney failure within 10 years. Doctors have relied on drugs used off-label, such as rituximab, tacrolimus or cyclophosphamide with steroids.\n\nGazyva, sold as Gazyvaro in Europe, is an antibody against CD20, a marker on B cells, the immune cells that give rise to antibody-producing cells. It was first developed for blood cancers.\n\nComplete remission broadly means protein leakage has fallen to near normal while kidney function holds steady. The confidence interval of 18 to 44 points shows the range of plausible true differences. Because it stays far from zero, chance is an unlikely explanation.",
+   "source": "European Medicines Agency",
+   "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026",
+   "when": "11 Dec"
+  },
+  {
+   "id": "trutakna-full-approval-review",
+   "priority": 2,
+   "tags": [
+    "clinical",
+    "regulatory",
+    "roche"
+   ],
+   "title": "Vera's kidney drug seeks full approval with striking two-year data",
+   "summary": "The FDA gave priority review to Vera Therapeutics' request to convert Trutakna's accelerated approval in IgA nephropathy into a full one, with a decision due by 3 May 2027. In the 428-patient ORIGIN 3 trial, kidney function fell by 0.6 units a year on the drug versus 5.6 on placebo over two years. Kidney disease progression events occurred in 5.1% versus 17.8% of patients (hazard ratio 0.24).",
+   "why": "Roche's sefaxersen is in phase 3 for the same disease. It cut urine protein by 43.1% versus placebo in October's interim data, and its own two-year kidney function result is still to come. Trutakna sets a demanding benchmark.",
+   "context": "IgA nephropathy is a kidney disease in which an antibody called IgA builds up in the kidney's filters and inflames them. It is often found in young adults and can lead, over decades, to dialysis or a transplant.\n\nTrutakna (atacicept) is a weekly injection that blocks BAFF and APRIL, two signals that keep antibody-producing immune cells alive. Sefaxersen works differently: it lowers complement factor B, part of the immune system's alarm cascade.\n\nAccelerated approval can rest on an early marker, here less protein in the urine. Full approval needs proof of real benefit. That proof is the slope of eGFR, an estimate of how well the kidneys filter blood: healthy kidneys lose little each year, so a slope near zero is good. A hazard ratio of 0.24 means the rate of progression events was about 76% lower than on placebo.",
+   "source": "HCPLive",
+   "url": "https://www.hcplive.com/view/fda-grants-priority-review-atacicept-sbla-full-approval-iga-nephropathy",
+   "when": "23 Dec"
+  },
+  {
+   "id": "hhs-peptide-policy",
+   "priority": 2,
+   "tags": [
+    "policy",
+    "regulatory"
+   ],
+   "title": "US finalises a policy letting pharmacies make six unapproved peptides",
+   "summary": "The US health department published its final policy on 23 December. It says it does not intend to act against state-licensed pharmacies that compound BPC-157, TB-500, MOTS-c, Epitalon, Semax or KPV, if they meet 11 conditions on testing, labelling and safety reporting. The final version drops physicians and federal facilities from an interim policy issued in October. It is not an FDA approval.",
+   "why": "It opens a legal grey zone in which medicines reach patients without the trial evidence that companies must provide. Serious side effects must be reported within 15 days, but that does not replace controlled data.",
+   "context": "Peptides are short chains of amino acids, the building blocks of proteins. Some, such as semaglutide, are thoroughly tested approved medicines. The six named here are sold largely for wellness, recovery or anti-ageing purposes, and none is FDA-approved.\n\nCompounding means a pharmacy prepares a medicine for an individual patient, for example without an ingredient that causes an allergy. Under Section 503A of US law, these products skip the normal approval process, but the ingredients that may be used are restricted.\n\n'Enforcement discretion' means an agency chooses not to act against something that may still break the rules. It can be reversed, and this policy lasts only until the FDA settles each ingredient's status through formal rulemaking.",
+   "source": "FDA Law Blog",
+   "url": "https://www.thefdalawblog.com/2026/12/hhs-finalizes-its-503a-peptide-policy-fewer-compounders-more-guardrails-and-still-not-the-finish-line/",
+   "when": "23 Dec"
+  },
+  {
+   "id": "nccn-ctdna-lymphoma",
+   "priority": 2,
+   "tags": [
+    "oncology",
+    "clinical"
+   ],
+   "title": "US cancer guidelines give blood-based tumour DNA tests a bigger role in lymphoma",
+   "summary": "Updated NCCN guidelines for diffuse large B-cell lymphoma say a very sensitive blood test for tumour DNA can help when an end-of-treatment scan is positive but a repeat biopsy is not feasible. A negative result can send the patient down the same path as a negative scan. The test should detect less than one part per million.",
+   "why": "This is the disease treated by Roche's Polivy and Columvi. If these tests spread into trials, they bring new data to standardise: detection limits, sampling times and results below the limit.",
+   "context": "Diffuse large B-cell lymphoma is the most common aggressive lymphoma, a cancer of immune cells. Many patients are cured by first treatment, so doctors need to know who still has disease. The usual check is a PET scan, but inflammation after treatment can light up like cancer.\n\nTumours shed fragments of DNA into the blood, called circulating tumour DNA or ctDNA. In a tumour-informed test, the lab first reads the patient's own cancer mutations, then searches the blood for them. Traces that remain after treatment are called minimal or measurable residual disease.\n\nNCCN is a network of US cancer centres whose guidelines strongly influence care and insurance coverage. In one analysis of 144 lymphoma patients, all 20 with detectable ctDNA after first treatment later had an event, versus 5 of 48 without it. That is promising but small and not randomised.",
+   "source": "Targeted Oncology",
+   "url": "https://www.targetedonc.com/view/nccn-ctdna-mrd-testing-dlbcl-pancreatic-cancer-guidelines",
+   "when": "22 Dec"
+  },
+  {
+   "id": "macrogenics-lorigerlimab",
+   "priority": 2,
+   "tags": [
+    "oncology",
+    "clinical"
+   ],
+   "title": "A second PD-1/CTLA-4 cancer drug falls within days, this time over safety",
+   "summary": "MacroGenics ended development of lorigerlimab in gynaecological cancer after serious side effects, including two Grade 4 immune-related events. It had treated 17 of 20 planned patients in the phase 2 group. The FDA had placed the study on a partial clinical hold, and Fierce Biotech reports that an earlier pause in February followed a patient death. Current patients may stay on the drug.",
+   "why": "AstraZeneca dropped volrustomig, which hits the same two targets, a day later. Together the two exits suggest that combining these brakes in one molecule is hard to get right.",
+   "context": "PD-1 and CTLA-4 are natural brakes on immune cells. Cancer drugs that release them help the immune system attack tumours. Blocking both can work better than blocking one, but it also raises the risk that the immune system attacks healthy organs.\n\nA bispecific antibody binds two targets with one molecule. The hope was to focus the double effect on tumour-fighting cells and limit harm elsewhere.\n\nSide effects in cancer trials are graded from 1 (mild) to 5 (death). Grade 4 means life-threatening and needing urgent care. Under a partial clinical hold, the FDA restricts part of a study: here, current patients could continue but no new ones could join.",
+   "source": "MacroGenics",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425655/0/en/macrogenics-discontinues-lorigerlimab-development-in-clear-cell-gynecologic-cancer.html",
+   "when": "21 Dec"
+  },
+  {
+   "id": "oak-hill-rugonersen",
+   "priority": 2,
+   "tags": [
+    "deals",
+    "roche",
+    "clinical"
+   ],
+   "title": "A brain drug Roche licensed out for $500,000 now anchors a listed company",
+   "summary": "Oak Hill Bio began trading on Nasdaq on 24 December after a merger that raised about $176 million before costs. Its lead drug, rugonersen for Angelman syndrome, came from Roche for $500,000 upfront and up to $158.5 million in milestones. A phase 3 trial started in July, with first results expected in early 2029. A similar drug from Ultragenyx failed in phase 3 in September.",
+   "why": "Roche keeps a financial interest through milestones without funding the trial. Roche's earlier study in children had no control group, while the new trial compares the drug with a sham procedure on a cognition scale at week 56.",
+   "context": "Angelman syndrome is a rare genetic condition that causes severe developmental delay, little or no speech, seizures and balance problems. It arises when the mother's copy of a gene called UBE3A is missing or faulty. The father's copy is normally silent in brain cells. No treatment addresses the cause.\n\nRugonersen is an antisense oligonucleotide, a short synthetic strand that sticks to a chosen RNA message. It blocks the RNA that keeps the father's gene silent, aiming to switch that copy on. It is injected into the spinal fluid.\n\nChildren with Angelman can progress slowly on their own, so improvement without a comparison group is hard to interpret. A sham procedure imitates the injection without giving the drug, helping to keep families and assessors blinded. Oak Hill listed by merging with a SPAC, a shell company created to take a business public.",
+   "source": "MedCity News",
+   "url": "https://medcitynews.com/2026/12/oak-hill-bio-spac-merger-angelman-syndrome-rugonersen-aso-racc-oakh/",
+   "when": "24 Dec"
+  },
+  {
+   "id": "anthropic-automation-checks",
+   "priority": 3,
+   "tags": [
+    "ai"
+   ],
+   "title": "Anthropic says AI agents write most of its code, but rarely ship it unchecked",
+   "summary": "In a study of its own work, Anthropic reports that AI agents wrote 96.4% of the code changes merged on 30 November. Yet agents could ship without human approval in only 19% of workstreams. The company calls its estimates approximate.",
+   "why": "The pattern may look familiar in regulated programming: writing code gets faster, while checking and sign-off become the bottleneck. These are a vendor's figures about itself, from software work rather than clinical reporting.",
+   "context": "An AI agent is a system that carries out multi-step tasks, such as writing code, running it, reading the errors and trying again, rather than just answering a question. Anthropic is the US company behind the Claude models.\n\n'Merged' means a code change was accepted into the shared codebase. A high share written by AI does not show that the work is correct, or that people did little: humans may still set the task, review the result and decide what goes live.\n\nClinical trial programming has long relied on independent checks, such as a second programmer recreating a dataset to see whether the results match. If AI writes both versions, they may share the same mistake, so the independence of the check matters more than the number of checks.",
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+   "when": "21 Dec"
+  },
+  {
+   "id": "procova-ai-credibility",
+   "priority": 2,
+   "tags": [
+    "biometrics",
+    "ai",
+    "regulatory"
+   ],
+   "title": "A worked example of FDA's AI framework, applied to trimming trial size",
+   "summary": "A paper published on 14 December applies the FDA's seven-step draft framework for AI credibility to PROCOVA, which uses an AI forecast of each patient's outcome as a covariate. In a hypothetical 1,000-patient Alzheimer's trial, planning for 10% fewer patients would cut power from 90% to about 86.8% if the AI added nothing at all. Three of the four authors work at Unlearn.AI, which sells the method.",
+   "why": "It is a practical template for documenting an AI model that feeds a pivotal analysis: the question, the risk, the validation and the fallback. For programmers, the forecast becomes one more baseline variable that needs traceability and must be locked before unblinding.",
+   "context": "Patients in a trial differ in how fast their disease would progress anyway, and that variation blurs the treatment effect. Covariate adjustment uses facts known before treatment, such as age or baseline score, to explain some of it. The standard method is called ANCOVA.\n\nPROCOVA adds one more baseline fact: a model's prediction of how the patient would do on the control treatment, sometimes called a digital twin. Because patients are still randomised, a poor prediction mostly costs precision and should not create a false positive.\n\nPower is the chance that a trial detects a real effect; 90% is a common target. The European Medicines Agency qualified the method in 2022 for continuous outcomes. The FDA said it is a special case of ANCOVA, already covered by its guidance, and may or may not improve precision.",
+   "source": "Clinical and Translational Science",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13865858",
+   "when": "14 Dec"
+  },
+  {
+   "id": "interpath-005-administrative-interim",
+   "priority": 2,
+   "tags": [
+    "biometrics",
+    "oncology",
+    "clinical"
+   ],
+   "title": "What an 'administrative interim' really tells us about a cancer vaccine",
+   "summary": "Merck and Moderna said on 17 December that their personalised vaccine plus Keytruda met a preset disease-free survival threshold in a 210-patient phase 2 bladder cancer group, enough to expand the programme. The check was an administrative interim analysis with no formal statistical testing. No hazard ratio, confidence interval or event count was given. Formal testing comes at the final analysis.",
+   "why": "The wording matters: this is a go-ahead to expand, not a declared trial win. It shows why interim looks, access to unblinded data and the later final test need clear wording in an analysis plan.",
+   "context": "About a quarter of bladder cancers grow into the muscle wall. Surgery to remove the bladder is common, but roughly half of patients relapse within five years. Treatment given after surgery to prevent that is called adjuvant therapy.\n\nIntismeran is an mRNA treatment made for each patient. It carries instructions for markers found on that person's tumour, to train immune cells to recognise it. Keytruda releases a brake on those cells.\n\nDisease-free survival is the time until the cancer returns or the patient dies. Looking at data early and testing for success raises the chance of a false positive, so trials set aside part of their allowed error, called alpha, for each look. An administrative interim is meant to guide planning without claiming efficacy, but who sees the results must be tightly controlled so the ongoing trial is not biased.",
+   "source": "BioPharm International",
+   "url": "https://www.biopharminternational.com/view/intismeran-pembrolizumab-bladder-cancer-merck-moderna",
+   "when": "17 Dec"
+  }
+ ]
+}
