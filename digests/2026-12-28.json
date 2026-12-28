@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T05:49:12Z",
+  "coverage": "Covers 24 to 28 December, plus a few items from earlier in December not in previous digests",
+  "take": "A quiet holiday weekend in which China set the pace, with a new eye drug aimed at Roche's Vabysmo market, while Moderna showed mRNA can treat a rare metabolic disease.",
+  "stories": [
+    {
+      "id": "innovent-efdamrofusp-china-filing",
+      "priority": 1,
+      "tags": [
+        "roche",
+        "regulatory",
+        "clinical"
+      ],
+      "title": "China accepts a new eye drug that takes aim at Roche's Vabysmo territory",
+      "summary": "China's regulator accepted Innovent's application for efdamrofusp alfa in wet macular degeneration. In the 600-patient phase 3 STAR trial, vision improved by 10.37 letters at one year versus 10.11 on aflibercept 2 mg, meeting the non-inferiority goal. About 73% of patients on the new drug reached 16 weeks between injections.",
+      "why": "Long dosing intervals are a key selling point for Roche's Vabysmo, so this adds a local rival in China. Read the interval claim with care: aflibercept was fixed at every eight weeks, so the trial does not compare how far each drug could stretch.",
+      "context": "Wet, or neovascular, age-related macular degeneration affects older adults. Abnormal, leaky blood vessels grow under the retina and damage central vision, which is needed for reading and recognising faces. Standard treatment is a drug injected into the eye that blocks VEGF, a signal that drives vessel growth. Aflibercept (Eylea) is one of the best known.\n\nFrequent injections are a burden, so companies compete on how long each dose lasts. Vabysmo blocks VEGF and a second signal, Ang-2. Efdamrofusp alfa blocks VEGF and also part of the complement system, a branch of immunity linked to retinal damage. Innovent is a large Chinese biotech.\n\nVision is counted in letters read on an eye chart. Non-inferior means not worse than the comparator by more than a preset margin; it does not mean better. New macular atrophy, a loss of retinal tissue, was 1.5% versus 2.9%. With roughly 300 patients per arm, that is only a handful of cases, so treat it as a hint.",
+      "source": "PR Newswire (Innovent)",
+      "url": "https://en.prnasia.com/releases/global/innovent-announces-nmpa-acceptance-of-a-new-drug-application-for-efdamrofusp-alfa-vegfr-cr1-a-first-in-class-bispecific-antibody-for-namd-561863.shtml",
+      "when": "28 Dec"
+    },
+    {
+      "id": "moderna-mrna-3927-propionic-acidemia",
+      "priority": 1,
+      "tags": [
+        "clinical"
+      ],
+      "title": "Moderna's mRNA therapy halves metabolic crises in a rare inherited disease",
+      "summary": "In a 24-person pivotal study, mRNA-3927 cut metabolic crises by 54% and related hospital stays by 52% over about a year in people with propionic acidemia. Moderna and partner Recordati call both results statistically significant, but gave no p-values or confidence intervals. They will now discuss filing with regulators.",
+      "why": "This would take mRNA beyond vaccines, into replacing a missing enzyme. There was no control group: each patient was compared with their own earlier period. That makes the pre-treatment data, and independent review of events, critical to the case.",
+      "context": "Propionic acidemia is an inherited disease in which the body lacks a working enzyme, propionyl-CoA carboxylase, needed to break down parts of protein. In most regions it affects roughly 1 in 100,000 to 1 in 250,000 people. Toxic acids build up, causing vomiting, lethargy, seizures and, over time, heart and brain damage. Care relies on a strict low-protein diet, emergency treatment and sometimes a liver transplant.\n\nmRNA-3927 is an infusion given every two weeks. It carries genetic instructions so the patient's own cells make the missing enzyme. The effect fades, which is why dosing is repeated.\n\nThe main measure was the yearly rate of metabolic decompensation events, meaning acute crises. Using patients as their own control suits very rare diseases, but has a known trap: people often join a trial after a bad spell, and would improve somewhat anyway. Statisticians call this regression to the mean.",
+      "source": "GlobeNewswire (Moderna, Recordati)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427316/0/en/moderna-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-acidemia.html",
+      "when": "24 Dec"
+    },
+    {
+      "id": "jupiter-02-six-year-survival",
+      "priority": 2,
+      "tags": [
+        "oncology",
+        "clinical"
+      ],
+      "title": "Six-year data: toripalimab nearly doubles survival in a throat cancer",
+      "summary": "Six-year follow-up of the JUPITER-02 trial (289 patients) shows median survival of 64.8 months with toripalimab plus chemotherapy, versus 33.7 months with chemotherapy alone, as first treatment for advanced nasopharyngeal cancer. The risk of death fell 38% (HR 0.62, 95% CI 0.45 to 0.85). At five years, 52.3% versus 33.9% were alive.",
+      "why": "A strong long-term result for a PD-1 drug from China. Two reading notes: the p-value is nominal, so it is descriptive. And patients whose tumour DNA cleared lived longer, but grouping people by something measured after treatment starts can flatter the result.",
+      "context": "Nasopharyngeal cancer starts at the top of the throat, behind the nose. It is rare in most of the world but common in southern China and Southeast Asia, and is strongly linked to the Epstein-Barr virus. When it has spread or come back, chemotherapy with gemcitabine and cisplatin has been the backbone of treatment.\n\nToripalimab, from Shanghai Junshi Biosciences, is a PD-1 antibody. It blocks a brake on immune cells so they can attack the tumour. Keytruda works the same way.\n\nA hazard ratio (HR) of 0.62 means the rate of death was 38% lower over the study. Median survival is the point at which half the patients have died. A nominal p-value is one that falls outside the formal plan controlling false positives across several tests. Epstein-Barr virus DNA in blood can act as a marker of how much tumour remains.",
+      "source": "GlobeNewswire (Junshi Biosciences)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/25/3427417/0/en/junshi-biosciences-announces-publication-of-six-year-jupiter-02-follow-up-results-in-the-journal-of-clinical-oncology.html",
+      "when": "25 Dec"
+    },
+    {
+      "id": "lunbotinib-ret-lung-cancer-china",
+      "priority": 2,
+      "tags": [
+        "oncology",
+        "regulatory"
+      ],
+      "title": "China approves Kelun's RET pill for a rare genetic type of lung cancer",
+      "summary": "Kelun-Biotech won approval for lunbotinib in lung cancer with a RET fusion. Tumours shrank in 81.3% of previously untreated patients and 87.1% of pre-treated ones. In the pre-treated group, median time before progression or death was 27.6 months. Ellipses Pharma holds rights outside Greater China and certain Asian countries.",
+      "why": "Roche once co-developed a rival RET drug, Gavreto, and gave up its rights, so this is a niche it has left. Approval rested on trial cohorts with no comparison arm described, which is common for rare mutations but limits cross-drug claims.",
+      "context": "Non-small cell lung cancer is the most common form of lung cancer. A small share of cases, about 1.4% to 2.5% in Chinese patients, are driven by a RET fusion: the RET gene joins with another gene and sends a constant growth signal. These cancers often spread to the brain.\n\nLunbotinib is a once-daily capsule that blocks RET. Lilly's Retevmo and Gavreto work the same way. Before such drugs, patients usually received chemotherapy, sometimes with immunotherapy.\n\nResponse rate is the share of patients whose tumours shrink by a set amount. Here, independent reviewers judged the scans, which reduces bias. Progression-free survival is the time until the cancer grows or the patient dies. Without a control group, it is hard to separate the drug's effect from the natural course of the disease, so response rate is usually the more reliable signal in such studies.",
+      "source": "BioSpace (Kelun-Biotech)",
+      "url": "https://www.biospace.com/press-releases/kelun-biotech-announces-nmpa-approval-of-lunbotinib-fumarate-capsules-for-the-treatment-of-ret-fusion-positive-nsclc",
+      "when": "24 Dec"
+    },
+    {
+      "id": "cablivi-without-plasma-exchange",
+      "priority": 2,
+      "tags": [
+        "regulatory",
+        "clinical"
+      ],
+      "title": "FDA lets adults with a deadly clotting disease skip plasma exchange",
+      "summary": "Sanofi's Cablivi can now be used in adults with immune-mediated TTP with or without plasma exchange, alongside immune-suppressing drugs. In the single-arm MAYARI trial, 43 of 46 patients (93.5%) reached remission without it. Serious adverse reactions occurred in 2 of 50 treated patients.",
+      "why": "The FDA accepted an uncontrolled trial to drop a burdensome standard procedure. Note the two denominators, 46 for efficacy and 50 for safety: in a study this small, how analysis populations are defined visibly moves the headline number.",
+      "context": "Immune-mediated TTP (thrombotic thrombocytopenic purpura) is a rare blood emergency. The immune system attacks ADAMTS13, an enzyme that trims a sticky clotting protein called von Willebrand factor. Tiny clots then form across the body, starving organs and using up platelets. Untreated, most patients die.\n\nTreatment has relied on daily plasma exchange: a machine removes the patient's plasma and replaces it with donor plasma. It works, but needs a large catheter and a specialist centre. Cablivi (caplacizumab) is a very small antibody fragment that stops von Willebrand factor from grabbing platelets, so it prevents new clots while other drugs calm the immune attack.\n\nSingle-arm means everyone received the treatment and there was no comparison group. Regulators can accept this when a disease is very rare and the outcome without treatment is well known. Bleeding is the main risk of the drug.",
+      "source": "PR Newswire (Sanofi)",
+      "url": "https://www.prnewswire.com/news-releases/sanofis-cablivi-approved-in-the-us-for-attpittp-with-or-without-plasma-exchange-in-adults-302973110.html",
+      "when": "22 Dec"
+    },
+    {
+      "id": "fda-expedited-ind-nine-pairs",
+      "priority": 2,
+      "tags": [
+        "regulatory",
+        "clinical"
+      ],
+      "title": "FDA picks nine teams to test a faster route to first-in-human trials",
+      "summary": "From more than 100 applications, the FDA chose nine pairs of drug developers and research institutions for its Expedited IND pilot. The agency will review parts of each application as they are finished, rather than waiting for the full package. Parexel, PPD, Medpace and Dana-Farber are among the institutions.",
+      "why": "This is the practical side of the trial-rule overhaul covered on 21 December. If rolling review spreads, teams would need to deliver clean, reviewable pieces earlier instead of one large package at the end.",
+      "context": "Before a new drug can be tested in people in the US, the developer files an Investigational New Drug application, or IND. It covers animal safety data, how the drug is made and the plan for the first trial. The FDA then has 30 days to raise objections. The long part is usually the preparation before filing.\n\nUS officials worry that early trials are moving to places such as Australia and China, where starting is often quicker. The pilot is part of a government programme called Operation TrialBlazer. It pairs small companies with experienced partners, such as hospitals and contract research organisations, which run studies for others.\n\nPhase 1, or first-in-human, trials are small and mainly test safety and dose. The pilot does not lower the FDA's standards for allowing a trial to begin, and companies left out can still use the normal routes.",
+      "source": "Cell & Gene Therapy Review",
+      "url": "https://www.cellgenetherapyreview.com/3972-News/630001-FDA-selects-nine-sponsor-QRI-pairs-for-expedited-IND-pilot/",
+      "when": "18 Dec"
+    },
+    {
+      "id": "innovent-buys-puhe",
+      "priority": 3,
+      "tags": [
+        "deals",
+        "oncology"
+      ],
+      "title": "Innovent buys Bayer's Chinese partner Puhe for $224 million",
+      "summary": "Innovent is paying 1.5 billion yuan for Puhe Biopharma, plus possible payments tied to future licensing income. It gains several early cancer pills, including a drug aimed at RAS, and a PRMT5 blocker that Bayer already licensed in 2025.",
+      "why": "Chinese biotechs are now buying each other, not only selling to Western companies. RAS is also a target for Roche, through divarasib.",
+      "context": "Innovent built its business on antibodies, large proteins given by infusion or injection. Puhe, founded in 2021, makes small molecules: chemical drugs that can usually be taken as pills and can reach targets inside cells.\n\nRAS genes are among the most commonly mutated in cancer, including many pancreatic, bowel and lung tumours. For decades they were called undruggable. The first approved drugs hit only one mutation, KRAS G12C, which is also the target of Roche's experimental divarasib. A pan-RAS drug aims to cover many RAS mutations at once.\n\nPRMT5 blockers use an idea called synthetic lethality. Some tumours have lost a gene called MTAP, which leaves them unusually dependent on PRMT5. Blocking it can kill those cancer cells while largely sparing healthy ones. Puhe's version is in phase 1, the earliest stage of human testing.",
+      "source": "Fierce Biotech",
+      "url": "https://www.fiercebiotech.com/biotech/innovent-buying-bayer-partnered-puhe-224m-add-small-molecule-capabilities",
+      "when": "21 Dec"
+    },
+    {
+      "id": "deepmind-cellgemma",
+      "priority": 3,
+      "tags": [
+        "ai",
+        "oncology"
+      ],
+      "title": "Google DeepMind's open model predicts how cells respond to drugs",
+      "summary": "Not in earlier briefings: CellGemma, released on 1 December, was trained on more than 564 million cell states. It ran over a million virtual experiments to look for drugs that expose thyroid cancer cells to immune attack. Several picks worked in lab cell lines. Google says it beat a simple average on all 32 benchmarks.",
+      "why": "The honest baseline is the useful part: Google says existing models have struggled to beat a plain average. It is open and small, but this is lab proof of concept, with nothing tested in patients.",
+      "context": "Drug hunters want to know how a cell will react before running the experiment. A virtual cell model tries to predict which genes switch on or off when a cell meets a drug, an immune signal or a gene edit. If it works, researchers can test millions of ideas on a computer and take only the best to the lab.\n\nCellGemma is built on Gemma, Google's family of open AI models, which anyone can download. The cancer project looked for drugs that raise GPNMB, a protein on the cell surface. More of it gives engineered immune cells, called CAR-T cells, something to recognise and attack.\n\nA baseline is the simple method a new model must beat to be worth using. Here it was the average response across cells. According to TechRepublic, CellGemma recovered about 49% of the measurable signal versus about 33% for the baseline, so much remains unexplained.",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "when": "1 Dec"
+    },
+    {
+      "id": "openai-cryoem-benchmark",
+      "priority": 3,
+      "tags": [
+        "ai"
+      ],
+      "title": "OpenAI says its model can work out protein structures from raw microscope data",
+      "summary": "Also not covered before: OpenAI and Ligo Biosciences built 100 tasks on cryo-EM, a way of imaging proteins. GPT-6.2 Astra approached or matched experts, mostly on easier samples. In over 80% of the protein complexes it modelled, the backbone closely matched the published structure.",
+      "why": "Protein structures guide drug design, so faster analysis could help early research. This is the company's own benchmark, and it says early mistakes sometimes spoiled the rest of an analysis. That is a familiar risk in any multi-step data pipeline.",
+      "context": "Drugs work by fitting onto proteins, so knowing a protein's shape helps chemists design them. In cryo-electron microscopy, or cryo-EM, samples are flash-frozen and photographed with electrons. Software combines huge numbers of faint images into a 3D map, and scientists then fit an atomic model into it.\n\nThat processing normally takes specialist software and experience. OpenAI tested whether a general AI agent could do it without the usual specialist software. Ligo Biosciences is its partner on the benchmark.\n\nResolution is measured in angstroms, one ten-billionth of a metre. Lower is sharper: around 1.5, individual atoms can be made out, while around 3, the chain and larger side groups are visible. A benchmark is a fixed set of tasks with known answers. Results on well-studied proteins may not carry over to new, messy samples.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "when": "10 Dec"
+    },
+    {
+      "id": "novartis-bayesian-pvalues",
+      "priority": 2,
+      "tags": [
+        "biometrics",
+        "clinical"
+      ],
+      "title": "Novartis statisticians show how to mix Bayesian and classical tests in one trial",
+      "summary": "A December preprint tackles a practical gap: when a trial borrows past placebo data for its main analysis, how do you still control false positives across secondary endpoints? The authors propose two calibrated p-values that fit standard gatekeeping. In simulations, power rose from about 75% to 87%, with false positives at 2.6% against a 2.5% target.",
+      "why": "Directly relevant if you programme hybrid-control trials, as the example extends a standard MMRM. The big caveat: the authors did not test what happens when past and current placebo data disagree, which is the main worry with borrowing.",
+      "context": "Most trials compare a drug with placebo using only the patients enrolled. A hybrid control trial also borrows information from earlier placebo patients, so fewer new people need to receive placebo. Bayesian statistics does this naturally: past data become a prior, a starting belief that the new data update.\n\nClassical statistics works with p-values and limits false positives, usually to 2.5% in one direction. When a trial has several endpoints, gatekeeping sets the order: the next test counts only if the previous one succeeds. That machinery expects p-values, which a Bayesian analysis does not normally give.\n\nMMRM, or mixed model for repeated measures, is a standard way to analyse results collected at several visits. Power is the chance of detecting a real effect. The false-positive control here holds only if the prior is right, which is why disagreement between old and new data matters. A preprint has not yet been peer reviewed.",
+      "source": "arXiv",
+      "url": "https://arxiv.org/html/2612.13241",
+      "when": "Dec 2026"
+    },
+    {
+      "id": "llm-registered-analyses-benchmark",
+      "priority": 3,
+      "tags": [
+        "biometrics",
+        "ai"
+      ],
+      "title": "Most AI models can't beat a simple baseline at predicting trial results",
+      "summary": "A December preprint asked language models to predict whether a registered trial analysis would be statistically significant, using only its ClinicalTrials.gov text. Just 3 of 25 models beat a basic word-counting model after correction for multiple testing. Mostly, they missed results that were in fact significant.",
+      "why": "A useful check on claims that AI can forecast readouts. The lesson carries over to AI tools for programming: ask what simple baseline they were compared with. We read a summary of this paper, not the full text.",
+      "context": "ClinicalTrials.gov is the US public registry where sponsors describe their trials and later post results. Each posted analysis usually comes with a p-value or a confidence interval, so researchers can label it as significant or not and test whether a model could have guessed it.\n\nThe baseline used TF-IDF, a decades-old method that scores how distinctive each word is in a text, feeding a standard prediction algorithm. It has no understanding of medicine. If a large language model cannot beat it, the model is probably picking up similar surface clues rather than reasoning about the science.\n\nCorrection for multiple testing matters because comparing 25 models gives 25 chances for a lucky win. Leakage is another common concern: a model may have seen results during training. The test used results submitted in 2026, and the authors describe the scores as retrospective, not true forecasts.",
+      "source": "arXiv TLDR",
+      "url": "https://arxivtldr.org/abs/2612.18692",
+      "when": "Dec 2026"
+    }
+  ]
+}
