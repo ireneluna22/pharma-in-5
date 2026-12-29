@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T05:48:51Z",
+  "coverage": "Covers 28 December, plus items from 8 to 25 December not in previous digests",
+  "take": "Japan handed the Roche group two approvals and cleared an obesity pill it invented, while the FDA closed a record year and US Medicare price cuts arrive on Friday.",
+  "stories": [
+    {
+      "id": "enspryng-mogad-japan",
+      "priority": 1,
+      "tags": [
+        "roche",
+        "regulatory",
+        "clinical"
+      ],
+      "title": "Japan is first to approve Roche's Enspryng for a rare nerve disease",
+      "summary": "Japan approved Enspryng (satralizumab) on 24 December to prevent relapses in MOGAD, for patients aged 12 and over. In the phase 3 METEOROID trial it cut the risk of relapse by 68% versus placebo (p=0.0025). At 48 weeks, 87% were relapse-free versus 67%. The FDA has the same use under priority review, and Europe is reviewing it too.",
+      "why": "This is a new use for a home-grown Roche group drug, with US and EU decisions still to come. For trial teams it is a clear event-driven example: the blinded period ended after 28 confirmed relapses, so each relapse and its date carried a lot of weight.",
+      "context": "MOGAD is a rare autoimmune disease. The immune system attacks MOG, a protein on the coating of nerve fibres. It mostly inflames the optic nerves, but can also hit the spinal cord and brain. It affects children and adults, and can cause vision loss, weakness and bladder problems. Some people have one attack; others relapse, and damage can build up. Doctors have used steroids for attacks and borrowed other immune drugs to prevent them.\n\nEnspryng is an antibody injected under the skin. It blocks the receptor for IL-6, a signal that drives inflammation. Chugai, Roche's majority-owned Japanese company, invented it. It is already approved for a related disease, NMOSD.\n\nThe main measure was time to first relapse. In an event-driven trial, the analysis happens after a set number of events rather than on a fixed date. A p-value of 0.0025 means a result this strong would be unlikely if the drug did nothing.",
+      "source": "Chugai",
+      "url": "https://www.chugai-pharm.co.jp/english/news/detail/20261224153000_1322.html",
+      "when": "24 Dec"
+    },
+    {
+      "id": "fda-record-61-novel-drugs",
+      "priority": 1,
+      "tags": [
+        "regulatory"
+      ],
+      "title": "FDA's drug centre sets a record with 61 new medicines in 2026",
+      "summary": "The FDA's drug centre approved 61 novel drugs in 2026, beating the previous high of 59 from 2018. The count runs to 18 December. Approvals had fallen from 55 in 2023 to 50 in 2024 and 46 in 2025. Vaccines, gene therapies and cell therapies are counted separately.",
+      "why": "The agency kept output high in a year of major rule changes. More approvals also mean more competition at launch, and more public FDA reviews showing which trial designs and analyses the agency accepted.",
+      "context": "The FDA has two main centres for medicines. CDER handles most drugs, including pills and antibodies. CBER handles vaccines, blood products, and cell and gene therapies. The headline number covers only CDER, so this year's first mRNA flu vaccine and new CAR-T therapy are not in it.\n\nA 'novel' drug contains an active ingredient the FDA has not approved before. New uses for existing drugs, new doses and generics do not count. That makes the tally a common yardstick for how productive the industry is.\n\nRead it with care. Yearly totals bounce around, partly because of when companies file. A drug approved in 2026 usually reflects a decade or more of research, so the figure says little about work starting now. It also treats a drug for a tiny patient group the same as one for millions.",
+      "source": "Becker's Hospital Review",
+      "url": "https://www.beckershospitalreview.com/pharmacy/fda-approves-record-number-of-new-drugs-in-2026/",
+      "when": "28 Dec"
+    },
+    {
+      "id": "medicare-negotiated-prices-january",
+      "priority": 1,
+      "tags": [
+        "policy",
+        "oncology"
+      ],
+      "title": "Medicare's negotiated prices for 15 more drugs start on Friday",
+      "summary": "From 1 January, lower Medicare prices apply to 15 more drugs, bringing the total to 25. A 30-day supply of Ozempic or Wegovy falls 71% to $274, compared with the 2024 list price. Cancer drugs are included: Ibrance drops 50% to $7,871, Xtandi 48% to $7,004 and Calquence 40% to $8,600.",
+      "why": "None of the 15 is a Roche medicine, but cancer pricing is now firmly in scope. AJMC reports that Genentech's Xolair escaped the 2028 list only because an interchangeable biosimilar reached the market, which shows how the rules reward competition.",
+      "context": "Medicare is the US public insurance for people aged 65 and over and some disabled people. For years it was barred from negotiating drug prices. The Inflation Reduction Act of 2022 changed that, starting with ten drugs whose prices took effect in January 2026.\n\nEach year the government picks high-spending drugs that have been on the market for years without generic or biosimilar competition. The final figure is called the maximum fair price. A biosimilar is a near-copy of a biological medicine; if a real competitor is on sale, the drug can drop off the list.\n\nThe percentages compare with list prices, before the confidential rebates companies already gave insurers, so true savings are smaller. The government estimated 44% net savings, about $12 billion, for this group. Patients who pay a flat fee may notice no change.",
+      "source": "Quartz",
+      "url": "https://qz.com/15-drugs-getting-medicare-price-cuts-2027",
+      "when": "1 Jan 2027"
+    },
+    {
+      "id": "foundayo-japan-approval",
+      "priority": 2,
+      "tags": [
+        "regulatory",
+        "roche",
+        "clinical"
+      ],
+      "title": "Japan clears Lilly's obesity pill, a drug invented at Roche's Chugai",
+      "summary": "Japan approved Lilly's daily pill Foundayo (orforglipron) for adults with obesity on 24 December. Patients must have tried diet and exercise, have a listed related illness, and meet a BMI cut-off of 35, or 27 with at least two weight-related problems. The EU cleared it on 14 December.",
+      "why": "Chugai discovered the molecule and licensed it exclusively to Lilly, so a leading rival to Roche's own obesity pipeline came from inside the Roche group. Lilly had $184 million in third-quarter sales from the pill, according to Motley Fool.",
+      "context": "Obesity is a long-term disease that raises the risk of diabetes, heart disease and some cancers. The best-known new treatments copy GLP-1, a gut hormone that reduces appetite and slows the stomach. Most, such as Wegovy and Zepbound, are weekly injections.\n\nFoundayo acts on the same GLP-1 receptor but is a small chemical molecule rather than a peptide, which is a short protein. Peptides are easily digested, which makes them hard to turn into pills. A small molecule can be swallowed without strict food rules and made with ordinary drug chemistry.\n\nBMI, or body mass index, is weight in kilograms divided by height in metres squared. Japan often uses lower cut-offs than Western countries because health problems can appear at lower weights there. Chugai is a listed Japanese company in which Roche holds the majority.",
+      "source": "Europe Pharma Today",
+      "url": "https://europepharmatoday.com/news/lilly-foundayo-orforglipron-japan-approval-december-2026",
+      "when": "24 Dec"
+    },
+    {
+      "id": "tecentriq-ctdna-bladder-japan",
+      "priority": 2,
+      "tags": [
+        "roche",
+        "oncology",
+        "regulatory"
+      ],
+      "title": "Tecentriq wins Japan nod guided by a blood test for hidden cancer",
+      "summary": "Not in earlier briefings: on 18 December Japan approved Tecentriq after bladder cancer surgery, only for patients whose blood still shows tumour DNA. In the 250-patient IMvigor011 trial, median disease-free survival was 9.9 months versus 4.8 on placebo (HR 0.64, 95% CI 0.47 to 0.87). The risk of death fell 41%. The Signatera test was not yet covered by public insurance.",
+      "why": "It backs the idea of treating only patients who test positive, a design that could spread. For data teams, repeated blood tests decide who gets randomised, so sample dates and results become critical trial data.",
+      "context": "Muscle-invasive bladder cancer has grown into the bladder's muscle wall. Surgeons often remove the bladder, yet the cancer returns in many patients. Treating everyone afterwards exposes some already-cured people to side effects.\n\nTumours shed fragments of DNA into the blood, called circulating tumour DNA or ctDNA. A very sensitive test can find them before a scan shows anything. A positive result suggests leftover cancer, known as molecular residual disease. In this trial, patients were tested for up to a year after surgery. Those who stayed negative were watched without drug treatment.\n\nTecentriq is an antibody that blocks PD-L1, a protein tumours use to hide from immune cells. Disease-free survival means time alive without the cancer returning. A hazard ratio (HR) of 0.64 means a 36% lower risk at any given time. The confidence interval stays below 1, so the benefit is unlikely to be chance.",
+      "source": "Chugai",
+      "url": "https://www.chugai-pharm.co.jp/english/news/detail/20261218153000_1316.html",
+      "when": "18 Dec"
+    },
+    {
+      "id": "insilico-drops-claude",
+      "priority": 2,
+      "tags": [
+        "ai"
+      ],
+      "title": "Drug discoverers debate whether AI labs are suppliers or rivals",
+      "summary": "Insilico Medicine's co-chief Alex Zhavoronkov said on 22 December that it will stop using Anthropic's Claude, calling the AI lab a competitor. Its shares fell more than 10% to a record low on 24 December. Anthropic has begun its own drug discovery and recently published hundreds of AI-generated biology ideas. Reactions among scientists are split, BiopharmaTrend reports.",
+      "why": "Many pharma teams now rely on a few general AI models. The dispute puts practical questions on the table for any company: who owns the outputs, how easily you can switch model, and what happens to validated workflows if a supplier changes its rules.",
+      "context": "Insilico is a Hong Kong-listed company that uses AI to find drug targets and design molecules. Its lead drug, rentosertib, is in a phase 3 trial for idiopathic pulmonary fibrosis, a disease that scars the lungs. Anthropic makes the Claude family of large language models, which are general AI systems that read and write text and code.\n\nIn October Anthropic said it had started its own drug discovery work and bought a company called Mithril Medicine. In December it released Claude Conjectures, a catalogue of ideas that are mostly untested, with up to $100 million in grants for labs to check them.\n\nInsilico also said it could no longer properly test Claude on drug discovery tasks. Press reports link this to Anthropic's plan to block some AI-building research on its next top model. Anthropic's notice does not mention biology. One company leaving is not proof of a wider trend.",
+      "source": "BigGo Finance",
+      "url": "https://finance.biggo.com/news/5de4624a-ffd2-4019-8d29-5eec5109738a",
+      "when": "22 to 25 Dec"
+    },
+    {
+      "id": "leqembi-home-injection-china",
+      "priority": 2,
+      "tags": [
+        "clinical"
+      ],
+      "title": "Alzheimer's drug Leqembi can now be started at home in China",
+      "summary": "Eisai launched an under-the-skin version of Leqembi in China on 28 December for people starting treatment. Patients inject 500 mg once a week with an autoinjector, instead of having a hospital infusion every two weeks. Brain scans for side effects are still required. Eisai estimates 17 million people in China had early Alzheimer's in 2026.",
+      "why": "Convenience is becoming the battleground in this drug class. It raises the bar for Roche's trontinemab, an Alzheimer's antibody still in development, which will be judged on ease of use and safety as well as effect.",
+      "context": "Alzheimer's disease slowly destroys memory and thinking, mostly in older people. One hallmark is the build-up of a sticky protein called amyloid in the brain. Older drugs eased symptoms for a while but did not slow the disease.\n\nLeqembi (lecanemab), from Eisai and Biogen, is an antibody that binds amyloid and helps clear it. It is meant for early disease, and it slows decline rather than stopping or reversing it. Lilly's Kisunla is the main rival; South Korea approved it on 23 December.\n\nThe key safety issue is ARIA, short for amyloid-related imaging abnormalities. These are areas of brain swelling or small bleeds seen on MRI. Many cause no symptoms, but some are serious, which is why scans continue even when the drug is taken at home. Roche's trontinemab is built to cross into the brain more easily, with the aim of clearing amyloid faster.",
+      "source": "PR Newswire (BioArctic)",
+      "url": "https://finance.yahoo.com/healthcare/articles/subcutaneous-leqembi-launched-china-initiation-072800628.html",
+      "when": "28 Dec"
+    },
+    {
+      "id": "jpm-2027-ai-keynotes",
+      "priority": 3,
+      "tags": [
+        "ai",
+        "deals"
+      ],
+      "title": "AI companies take centre stage at pharma's biggest deal meeting",
+      "summary": "The J.P. Morgan Healthcare Conference runs from 11 to 14 January in San Francisco. OpenAI and Microsoft will give two of its three keynotes, South Korea's MoneyToday reports, with separate sessions from Nvidia, Google and Oracle. Korean biotech shares rose on Monday as investors bet on new deals.",
+      "why": "Expect a burst of deal and AI announcements in two weeks. Look for evidence behind the claims, such as trial results or time saved in regulated work, rather than partnership headlines.",
+      "context": "The J.P. Morgan Healthcare Conference is held in San Francisco each January. Companies present their plans to investors, while executives hold private meetings on partnerships and takeovers. Many firms save big announcements for that week, so it often sets the tone for the year.\n\nA keynote is a headline talk for the whole audience. Giving most of them to technology firms rather than drugmakers shows how central AI has become to the industry's story. These companies sell computing power, models and software to pharma, and some are moving into drug research themselves.\n\nShare price moves ahead of the meeting reflect hope, not news. Deals announced there often quote a large total value, but most of that depends on future milestones. The upfront payment is the better sign of commitment.",
+      "source": "MoneyToday",
+      "url": "https://www.mt.co.kr/en/stock/2026/12/28/2026122815583267456",
+      "when": "28 Dec"
+    },
+    {
+      "id": "remibetadex-missed-endpoint-priority-review",
+      "priority": 1,
+      "tags": [
+        "biometrics",
+        "regulatory",
+        "clinical"
+      ],
+      "title": "FDA speeds up review of a drug whose main trial missed its goal",
+      "summary": "The FDA accepted Rafael Holdings' remibetadex for Niemann-Pick type C, with priority review and a decision due by 28 June 2027. The 94-patient phase 3 trial missed its main goal: a difference of 0.81 points (95% CI -2.04 to 0.41, p=0.19). A prespecified subgroup of 78 patients gave p=0.046. Serious adverse events were 35.9% versus 16.7% on placebo.",
+      "why": "A good case study in multiplicity. Once the main test fails, a subgroup p-value just under 0.05 is usually only exploratory. The company's '64% slowing' also sounds far firmer than its confidence interval, which includes no effect.",
+      "context": "Niemann-Pick disease type C is a rare inherited disorder. Cells cannot move cholesterol properly, so it builds up in the brain, liver and other organs. It often starts in childhood, causes problems with movement, speech and swallowing, and is fatal. Remibetadex is a sugar-based molecule meant to pull trapped cholesterol out of cells.\n\nThe main measure was a severity score over 96 weeks, where a smaller rise is better. Scores rose 0.46 points on the drug and 1.28 on placebo. The company turns that into a 64% slowing, but in a small trial such ratios are unstable.\n\nMultiplicity means that the more tests you run, the more likely one looks positive by chance. The filing also cites longer survival than matched patients from a registry (p=0.044). Such external controls can differ in hidden ways. Priority review means a faster timetable, not a hint of approval.",
+      "source": "GlobeNewswire (Rafael Holdings)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427660/0/en/rafael-holdings-announces-fda-acceptance-for-filing-and-granted-priority-review-of-new-drug-application-for-remibetadex-for-the-treatment-of-niemann-pick-disease-type-c.html",
+      "when": "28 Dec"
+    },
+    {
+      "id": "leave-one-out-covariate-adjustment",
+      "priority": 2,
+      "tags": [
+        "biometrics",
+        "clinical"
+      ],
+      "title": "Too many covariates can break a survival analysis, and an R fix exists",
+      "summary": "A preprint from academic and Pfizer statisticians shows the danger of adjusting small survival trials for many baseline factors. With 100 patients and 25 covariates, a standard adjusted log-rank test gave false positives 11.7% of the time against a 2.5% target. Their leave-one-out version brought that to 2.56%. It is in the R package HOIFCar on CRAN.",
+      "why": "Directly relevant to time-to-event analyses in small studies. The lesson for analysis plans is to limit covariates to those that matter, and to be wary when adjustment alone turns a result positive.",
+      "context": "Covariates are patient characteristics measured before treatment, such as age or disease stage. Adjusting for the ones that predict outcome can make a trial more precise without adding patients. Regulators accept this when it is planned in advance.\n\nThe log-rank test compares how quickly events, such as relapse or death, occur in two groups. The hazard ratio sums up the difference. When there are many covariates and few patients, the model starts fitting noise. It then looks more certain than it should, so false positives rise.\n\nLeave-one-out means each patient's adjustment is calculated without using that patient's own data, which removes much of the bias. The simulations covered set scenarios, with 70 events among 100 patients. The team also re-analysed 115 women from an older HIV trial. This is a preprint, so it has not been peer reviewed.",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.09270",
+      "when": "8 Dec"
+    },
+    {
+      "id": "biostatllm-r-markdown-test",
+      "priority": 3,
+      "tags": [
+        "biometrics",
+        "ai"
+      ],
+      "title": "Better prompts improve AI-written R analyses but make them less reproducible",
+      "summary": "Researchers tested a structured prompt, BioStatLLM, on 20 statistical questions from hospital data, each needing a full R Markdown file. Scored by hand, it averaged 119 of 130 points versus 105 for a basic prompt on the same model, Claude Opus 5. Reproducibility went the other way, falling by about 3 points out of 20.",
+      "why": "The AI explained its methods better, yet its code ran less cleanly. For programming teams that supports keeping automated re-runs and independent checks, however convincing the write-up looks.",
+      "context": "R Markdown mixes text, code and results in one file. 'Knitting' runs the code and produces the finished report. If it does not knit on another computer, nobody can confirm the result, which is why reproducibility matters so much in regulated work.\n\nA prompt is the instruction given to an AI model. BioStatLLM tells the model to choose a method, check its assumptions, estimate the effect, show the uncertainty and explain the finding. Most of the gain came from explaining why a method was chosen.\n\nThe questions came from MIMIC-IV, a widely used research database of hospital records. The test was small: 20 questions, one model, and summary figures rather than raw patient data. It did not cover data cleaning or clinical trial standards such as SDTM and ADaM. This is a preprint and has not been peer reviewed.",
+      "source": "medRxiv",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370269v1",
+      "when": "15 Dec"
+    }
+  ]
+}
