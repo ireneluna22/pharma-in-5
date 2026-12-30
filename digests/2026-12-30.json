@@ -1,0 +1,191 @@
+{
+  "coverage": "Covers 28 to 29 December, plus a few items from 1 to 23 December not in previous digests",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T05:48:14Z",
+  "stories": [
+    {
+      "context": "A biosimilar is a near-copy of a biological medicine, such as an antibody. Because these are made in living cells, a copy can never be exactly identical, so makers must show there is no meaningful difference in quality, safety or effect.\n\nUntil now, US law had a second, higher label called 'interchangeable'. Only biosimilars with that label could be swapped for the original by a pharmacist without a new prescription, subject to state law. Critics said this extra step slowed uptake and suggested, wrongly, that other biosimilars were of lower quality.\n\nPBMs, or pharmacy benefit managers, are middlemen that run drug benefits for insurers. Spread pricing means charging the health plan more than they pay the pharmacy and keeping the difference. 340B is a programme that gives hospitals serving many low-income patients large discounts on medicines.",
+      "id": "us-health-law-signed-biosimilars",
+      "priority": 1,
+      "source": "Political.org",
+      "summary": "The White House confirmed on 29 December that President Trump has signed the Health Care Extenders and Improvement Act. According to trade reports on the bill, biosimilars already approved would generally count as interchangeable 60 days after enactment, and new ones at approval. State rules and existing first-mover exclusivity stay. The law also ends PBM spread pricing in Medicaid. It does not delay the 340B rebate pilot, due to start in January.",
+      "tags": [
+        "policy",
+        "roche"
+      ],
+      "title": "Trump signs the US health law that makes biosimilars easier to swap",
+      "url": "https://political.org/2026/12/29/trump-signs-bipartisan-health-care-extenders-package-into-law/",
+      "when": "29 Dec",
+      "why": "This was still unsigned in our 25 December briefing, so the 60-day clock now matters. Roche's older antibodies already face US biosimilars, and easier switching could add pressure, mainly for medicines dispensed by pharmacies rather than given in clinics."
+    },
+    {
+      "context": "Diabetic macular edema and wet age-related macular degeneration (wet AMD) are leading causes of sight loss. In both, blood vessels at the back of the eye leak fluid into the macula, the part used for reading and recognising faces. Standard treatment is regular injections into the eye.\n\nOlder drugs such as aflibercept block VEGF, a signal that makes vessels grow and leak. Vabysmo (faricimab) also blocks Ang-2, a second signal that makes vessels unstable. OLN324 aims at the same pair, using a smaller molecule and stronger Ang-2 blocking.\n\nDoctors measure swelling with a scan called OCT, which gives the thickness of the central retina in micrometres. A thinner, drier retina is encouraging, but it does not always mean better sight. That is why large trials usually use letters read on an eye chart as the main goal.",
+      "id": "jnj-ollin-vabysmo-rival",
+      "priority": 1,
+      "source": "Johnson & Johnson",
+      "summary": "Johnson & Johnson closed its takeover of Ollin Biosciences on 28 December for $2.2 billion upfront, plus possible milestones. The prize is OLN324, a phase 3 eye drug that blocks the same two targets as Vabysmo. In the 164-patient phase 1b JADE trial, nearly 90% of diabetic macular edema patients on the higher dose had no remaining swelling at week 12, versus 57% on Vabysmo. In wet macular degeneration, retinal results were similar.",
+      "tags": [
+        "roche",
+        "deals",
+        "clinical"
+      ],
+      "title": "J&J completes purchase of a direct challenger to Roche's Vabysmo",
+      "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-completes-acquisition-of-ollin-biosciences-strengthening-ophthalmology-pipeline",
+      "when": "28 Dec",
+      "why": "A rival with J&J's resources now stands behind a drug tested head to head against Vabysmo. The early data are small and short, though, and a registered phase 3 trial in diabetic macular edema compares with aflibercept, not Vabysmo, so it won't directly settle which is better."
+    },
+    {
+      "context": "Keytruda (pembrolizumab) is an antibody that blocks PD-1, a brake on immune cells. Releasing it helps the immune system attack tumours. It is used in many cancers and is among the world's best-selling medicines. Merck's patent protection starts to expire in 2028, so copies are being prepared now.\n\nA biosimilar trial does not ask whether the copy is better. It asks whether any difference is small enough not to matter. The team sets a margin in advance, here a ratio between 0.712 and 1.405, where 1 means identical response rates. The whole confidence interval must sit inside it.\n\nResponse rate, the share of patients whose tumours shrink by a set amount, is often used because it reads out earlier and is more sensitive to small drug differences than survival. Acceptance means the FDA will review the file. It is not an approval.",
+      "id": "keytruda-biosimilar-sb27-fda",
+      "priority": 1,
+      "source": "BioSpace (Samsung Bioepis release)",
+      "summary": "The FDA accepted Samsung Bioepis' application for SB27, a proposed biosimilar of Merck's Keytruda, the company said on 29 December. In a 555-patient lung cancer trial, tumours shrank in 34.6% of patients on SB27 and 37.9% on Keytruda by week 24. The 90% confidence interval for the ratio was 0.737 to 1.071, inside the agreed range of 0.712 to 1.405.",
+      "tags": [
+        "oncology",
+        "regulatory",
+        "clinical"
+      ],
+      "title": "FDA starts reviewing Samsung Bioepis' copy of Keytruda",
+      "url": "https://www.biospace.com/press-releases/u-s-fda-accepts-for-review-bla-for-sb27-samsung-bioepis-proposed-biosimilar-to-keytruda-pembrolizumab",
+      "when": "29 Dec",
+      "why": "Cheaper copies of the leading PD-1 drug would change prices across the class that includes Roche's Tecentriq. For statisticians it is a neat equivalence example: the lower limit cleared the margin by only 0.025, so response dates and assessment windows had to be right."
+    },
+    {
+      "context": "In a licensing deal, a company buys the right to develop and sell another firm's drug, usually outside the inventor's home market. The headline figure is mostly 'up to' money, paid only if the drug hits targets. The upfront payment is the certain part and is usually far smaller.\n\nChinese biotechs have grown quickly because they can start trials faster and at lower cost, and many now work on new targets rather than copies. Western companies are shopping there because large patents expire around the end of the decade.\n\nWashington worries about depending on China for medicines and about sharing sensitive technology. Outbound investment rules limit where Americans can put money abroad. They differ from licensing rules, which would affect buying drug rights directly.",
+      "id": "china-licensing-162-billion",
+      "priority": 2,
+      "source": "24/7 Wall St.",
+      "summary": "Licensing deals with Chinese biotechs were worth up to $162 billion this year, up 42% on 2025, according to Evaluate data reported by the Financial Times. A US Treasury proposal would extend investment limits to biotech, with final rules due by 13 March 2027. Plain licensing deals are outside it, but a House committee wants them covered too.",
+      "tags": [
+        "deals",
+        "policy"
+      ],
+      "title": "Western drugmakers signed up to $162 billion of Chinese drug deals in 2026",
+      "url": "https://247wallst.com/investing/2026/12/29/big-pharma-is-making-a-162-billion-bet-on-china-washington-may-be-about-to-pull-the-plug/",
+      "when": "29 Dec",
+      "why": "China has become a main source of new drugs for Roche and its rivals, so the March rules are a date to watch. If the flow continues, more early trial data will arrive from Chinese sites and need checking and conversion for Western filings."
+    },
+    {
+      "context": "New drugs pass through three main stages. Phase 1 checks safety and dose in a small group. Phase 2 asks whether the drug seems to work. Phase 3 confirms that in a large trial, usually against a placebo or standard treatment.\n\nPhase 2 is where most drugs fail, whether AI was involved or not. An industry analysis of 2011 to 2020 put average success at about 52% in phase 1 and 29% in phase 2. Comparing those with the new figures is only a rough guide, because the drugs, diseases and counting methods differ.\n\n'AI-enabled' can mean many things, from choosing the biological target to designing the molecule or finding a new use for an old drug. A well-designed molecule can be safe and behave as planned in the body, yet still fail because the target does not drive the disease.",
+      "id": "ai-drugs-phase-2-success",
+      "priority": 2,
+      "source": "Cancer Treatment Reviews",
+      "summary": "Not in earlier briefings: a study in the December issue of Cancer Treatment Reviews counted 129 AI-enabled drugs from 69 companies that had reached human trials by 1 March 2026. Observed success was 77.8% in phase 1 but 19.5% in phase 2. Only five had entered or completed phase 3. Cancer accounted for 57% of the drugs.",
+      "tags": [
+        "ai",
+        "clinical",
+        "oncology"
+      ],
+      "title": "AI-enabled drugs do well in phase 1, but few get through phase 2",
+      "url": "https://sciencedirect.com/science/article/abs/pii/S0305737226001374",
+      "when": "Dec 2026 issue",
+      "why": "This is a useful check on big AI promises. AI may help design cleaner molecules, but this gives no sign yet that it picks better disease targets. The numbers are small, and what counts as 'AI-enabled' is a judgement call."
+    },
+    {
+      "context": "US drugmakers traditionally change prices in early January. The list price, also called WAC, is the official starting price. Insurers and middlemen then negotiate discounts, so the amount a company actually receives is often much lower. Patients can still be hit by the list price, because some co-payments are based on it.\n\nMedian means the middle value: half of the changes were bigger and half smaller. It covers only drugs whose changes were already reported, so it is an early snapshot, not a full count.\n\nSeparately, Medicare, the public insurance for older Americans, now negotiates prices for some widely used medicines. The first 10 prices began in January 2026 and the next 15 start on 1 January 2027. A company may lower its list price for commercial reasons as well.",
+      "id": "us-2027-list-price-changes",
+      "priority": 2,
+      "source": "EIN Presswire (DMD America)",
+      "summary": "By 22 December, manufacturers had reported 2027 price changes for 216 single-source brand drugs in the US, with a median increase of 4.0%, according to consultancy DMD America. List prices are being cut for a few, including Pfizer's cancer drug Ibrance, Tradjenta and Otezla. More changes are expected after New Year.",
+      "tags": [
+        "policy"
+      ],
+      "title": "Early 2027 US price changes show a median 4% rise",
+      "url": "https://einpresswire.com/article/965287359/2027-drug-price-changes-amid-the-next-round-of-medicare-s-negotiated-prices-taking-effect",
+      "when": "28 Dec",
+      "why": "List prices keep creeping up even as Medicare's negotiated prices for 15 more drugs begin on Friday. Expect fresh political attention in January, which affects every company selling in the US, Roche included."
+    },
+    {
+      "context": "Diffuse large B-cell lymphoma is a fast-growing cancer of B cells, a type of white blood cell. It often shows up as quickly growing lumps, sometimes with fever or weight loss. For years, first treatment was R-CHOP, a mix of the antibody rituximab, chemotherapy and a steroid. It cures many patients, but not all.\n\nEpkinly (epcoritamab) is a bispecific antibody. One arm grabs the cancer cell and the other grabs a T cell, bringing the immune system to the tumour.\n\nThe trial's main goal is progression-free survival, the time until the cancer grows or the patient dies. In an open-label trial, doctors know who gets which drug, which can colour their judgement. An independent review, by experts who don't know the treatment, is one way to check for that.",
+      "id": "epkinly-first-line-filing-delay",
+      "priority": 2,
+      "source": "AbbVie",
+      "summary": "Not in earlier briefings: AbbVie and Genmab said on 4 December that US filing of Epkinly plus R-CHOP for newly diagnosed diffuse large B-cell lymphoma will be delayed. After FDA feedback, they will commission another independent assessment of existing data from the open-label phase 3 trial to confirm the topline results. They gave no new date and did not explain the FDA's concern.",
+      "tags": [
+        "roche",
+        "oncology",
+        "regulatory"
+      ],
+      "title": "A rival to Roche in first-line lymphoma hits an FDA delay",
+      "url": "https://news.abbvie.com/2026-12-04-AbbVie-and-Genmab-Provide-Update-on-Epcoritamab-Regulatory-Timeline",
+      "when": "4 Dec",
+      "why": "Roche's Polivy combination competes in this same setting, so a slower rival helps. It also shows that a positive topline may not be enough: in an open-label trial, how progression was assessed and recorded must stand up to a second look."
+    },
+    {
+      "context": "The parathyroid glands in the neck control calcium levels. When kidneys fail, calcium and phosphate drift out of balance and the glands make too much hormone. This is secondary hyperparathyroidism, common in people on dialysis. Over time it can weaken bones and harden blood vessels.\n\nCinacalcet is a pill that makes the glands more sensitive to calcium, so they release less hormone. Nausea is common and calcium can fall too low. MT1013 is described as a dual-target peptide, a short protein-like drug meant to lower the hormone and also act on bone.\n\nThe trial was double-dummy: every patient received both forms of treatment, one real and one fake, so nobody could tell which drug was active. Non-inferior means not meaningfully worse. Superior means shown to be better.",
+      "id": "mt1013-dialysis-phase-3",
+      "priority": 3,
+      "source": "JCN Newswire (Micot release)",
+      "summary": "Micot said on 29 December that MT1013 beat the standard pill cinacalcet in a 435-patient, double-blind phase 3 trial in China. More patients had their parathyroid hormone fall by over 50%, and by over 30%. The company also reports a gain in bone density at 26 weeks. It gave no response rates or p-values, and full data are due in 2027.",
+      "tags": [
+        "clinical"
+      ],
+      "title": "Chinese dual-action peptide beats cinacalcet in dialysis patients",
+      "url": "https://www.jcnnewswire.com/pressrelease/112567/2/Dual-Primary-Endpoint-Superiority!-Micots(02335HK)-First-in-Class-Dual-Target-Peptide-Drug-MT1013-Ac",
+      "when": "29 Dec",
+      "why": "Beating an active drug is a stronger test than beating placebo. But without numbers, the size of the benefit is unknown, so treat this as a headline for now. The 30% endpoint tested non-inferiority first and then superiority, a common way to do both without inflating false positives."
+    },
+    {
+      "context": "Tuberculosis is a bacterial infection, mostly of the lungs, that causes a long-lasting cough, fever and weight loss. More than 10 million people fall ill each year. It can be cured, but treatment means several antibiotics for months, often six or longer, and stopping early risks relapse and resistance.\n\nThe bacteria hide in damaged pockets of the lung that drugs struggle to reach. Models of how a drug moves through the body, called pharmacokinetic models, can estimate how much gets there and which combinations are worth testing.\n\nThe same researcher's earlier reanalysis of three failed trials found that patients with more antibiotic in the lungs were likelier to recover. That supported a later trial of over 2,500 patients, which showed a four-month course could work as well as six months.",
+      "id": "openai-foundation-tb-modelling",
+      "priority": 3,
+      "source": "UCSF",
+      "summary": "Not in earlier briefings: the OpenAI Foundation gave the University of California, San Francisco $23.4 million for a three-year project to link chemistry, lab, animal and clinical trial data in one model. The team has gathered over 1 million data points from about 20 drug programmes and more than 70,000 patients. One aim is to replace some early human testing with computer predictions.",
+      "tags": [
+        "ai",
+        "clinical"
+      ],
+      "title": "OpenAI Foundation funds an AI model for tuberculosis drug development",
+      "url": "https://www.ucsf.edu/news/2026/12/433106/tb-treatment-has-been-stuck-time-can-ai-finally-make-progress",
+      "when": "15 Dec",
+      "why": "The raw material here is pooled patient-level data from many old trials. That kind of reuse depends on consistent data standards and good documentation, which is where statistical programming earns its keep."
+    },
+    {
+      "context": "Wainua (eplontersen) treats transthyretin amyloidosis. A liver protein called transthyretin loses its shape and builds up as sticky deposits. In nerves this causes pain, numbness and weakness. In the heart it makes the muscle stiff, leading to breathlessness and heart failure. Wainua is approved for the inherited nerve form in adults.\n\nIt is an antisense drug: a short piece of genetic material that stops the liver making the protein. Other medicines, called stabilisers, hold the protein in its proper shape instead. About 57% of patients in the heart trial were already taking one, which made it harder to show an added benefit.\n\nA hazard ratio of 0.71 means events happened at about a 29% lower rate. Once the main test fails, though, later results are called 'nominal', because the protection against chance findings has been used up.",
+      "id": "astrazeneca-ionis-wainua",
+      "priority": 3,
+      "source": "Ionis (SEC filing)",
+      "summary": "Under a contract change signed on 23 December, AstraZeneca will pay Ionis' subsidiary Akcea $374 million in two instalments, after Ionis opted out of shared work on Wainua. A further $50 million is due if the drug wins US approval for a heart condition. In July, its 1,432-patient phase 3 heart trial missed the main goal.",
+      "tags": [
+        "deals",
+        "clinical"
+      ],
+      "title": "AstraZeneca pays Ionis $374 million and takes over Wainua alone",
+      "url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126049478/ef20088499_8k.htm",
+      "when": "23 Dec",
+      "why": "AstraZeneca is taking sole charge of a drug whose main growth trial failed. A subgroup not taking another protein-stabilising drug looked better (hazard ratio 0.71), but after a missed main goal that result can only suggest, not prove."
+    },
+    {
+      "context": "MASH is a liver disease in which fat builds up and causes inflammation and scarring. It is linked to obesity and type 2 diabetes, and often has no symptoms until the damage is serious. Inventiva, a French company, is testing lanifibranor, a pill that switches on proteins called PPARs, which regulate fat, sugar handling and inflammation.\n\nIn MASH trials the key endpoint usually comes from a biopsy: a tiny piece of liver is scored under a microscope before and after treatment. Experts often disagree on the scores. That adds noise, which can hide a real effect.\n\nTo reduce this, some trials use several readers and a consensus. In March 2025 the European Medicines Agency accepted an AI tool, AIM-NASH, that helps one pathologist score slides more consistently. It was the agency's first such decision for an AI tool.",
+      "id": "inventiva-unreliable-biopsy-reads",
+      "priority": 2,
+      "source": "HCPLive",
+      "summary": "Inventiva said on 8 December that the liver biopsy readings in its phase 3 NATiV3 trial 'cannot be reliably interpreted', so it can't publish the results planned for this quarter. The trial's main group has 1,009 patients. The company gave no reason, will ask the FDA about re-reading the slides, and plans a timeline update in early 2027. On 29 December a US law firm announced an investigation on behalf of investors.",
+      "tags": [
+        "biometrics",
+        "clinical",
+        "regulatory"
+      ],
+      "title": "A phase 3 liver trial can't report because its biopsy readings aren't reliable",
+      "url": "https://www.hcplive.com/view/lanifibranor-nativ3-topline-results-delayed-over-unreliable-biopsy-reads",
+      "when": "8 Dec, investigation 29 Dec",
+      "why": "The patients and visits exist, but the endpoint doesn't yet. It is a strong case for tracking reader agreement during a trial, not at the end. A re-read also needs clear rules on blinding, which reading counts, and how the datasets keep both versions traceable."
+    },
+    {
+      "context": "In clinical trials, important results are often programmed twice by different people and then compared. If both versions match, a mistake is unlikely. Some teams now ask whether two AI models could play the same role.\n\nThe weak point is independence. Models from one company are trained in similar ways, so they can be wrong together. A high level of agreement then looks reassuring without meaning much.\n\nKappa measures how far two raters agree beyond what chance would give. Zero means no better than chance and 1 means perfect; values around 0.4 are usually seen as fair to moderate. Finding 0 of 6 is a sensitivity of zero, but with only six cases the true figure is very uncertain. This is also a preprint, so other experts have not yet formally reviewed it, and it looked at trial registrations, not patient data.",
+      "id": "two-llms-agree-still-miss",
+      "priority": 3,
+      "source": "medRxiv",
+      "summary": "A preprint posted on 8 December tested a common shortcut: trust an AI label when two models agree. Researchers used two OpenAI models to classify registered drug trials on ageing. The rule found 0 of 6 cases that human reviewers had confirmed as positive. Humans struggled as well, agreeing on the outcome label only 54% of the time (kappa 0.435) before the process was refined.",
+      "tags": [
+        "biometrics",
+        "ai"
+      ],
+      "title": "Two AI models agreeing with each other still missed every key case",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.05.26369752v1",
+      "when": "8 Dec",
+      "why": "Double programming works because two people make independent mistakes. Two similar AI models may share the same blind spot, so their agreement isn't real validation. Any AI check on trial data needs a human-confirmed reference set, especially for rare categories."
+    }
+  ],
+  "take": "Competition for big antibodies got closer: a US law making biosimilars easier to swap was signed, a Keytruda copy reached the FDA, and J&J closed its purchase of a challenger to Roche's Vabysmo."
+}
