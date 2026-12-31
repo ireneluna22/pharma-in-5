@@ -1,0 +1,175 @@
+{
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-31T05:47:42Z",
+ "coverage": "Covers 28 to 30 December, plus a few items from 14 to 23 December not in previous digests",
+ "take": "US pricing rules shift again tomorrow as a court clears the 340B rebate pilot, while the FDA delays a rare-disease drug over liver safety and another Keytruda copy heads for Europe.",
+ "stories": [
+  {
+   "id": "340b-rebate-pilot-cleared",
+   "priority": 1,
+   "tags": [
+    "policy"
+   ],
+   "title": "US court lets the 340B drug rebate pilot start on 1 January",
+   "summary": "A US appeals court refused on 28 December to pause the government's 340B rebate pilot while hospitals appeal. From 1 January, hospitals pay more upfront for selected drugs from 10 manufacturers, then claim the discount back as a rebate. Hospital groups say this could add more than $1 billion a year in administration. The appeal itself is still undecided.",
+   "why": "This closes the question left open in our 24 December briefing. The coverage we read doesn't name the 10 companies, so we can't say whether Roche is one of them.",
+   "context": "340B is a US programme from 1992. Drugmakers that want their medicines covered by Medicaid, the public insurance for people on low incomes, must sell outpatient drugs at a large discount to hospitals and clinics that serve many vulnerable patients.\n\nUntil now the discount came off the price at purchase. Drugmakers argue that some discounts are claimed twice, or for patients who don't qualify. Hospitals answer that paying full price first ties up cash and creates paperwork.\n\nThe court only decided whether to freeze the pilot during the appeal. Judges grant such a freeze only when strict conditions are met, so a refusal is not a final ruling on whether the pilot is legal. A similar pilot was blocked by a court a year ago.",
+   "source": "Becker's Hospital Review",
+   "url": "https://www.beckershospitalreview.com/legal-regulatory-issues/hospitals-lose-emergency-bid-to-stop-340b-rebate-pilot/",
+   "when": "28 Dec, reported 30 Dec"
+  },
+  {
+   "id": "cogent-bezuclastinib-delay",
+   "priority": 1,
+   "tags": [
+    "regulatory",
+    "clinical"
+   ],
+   "title": "FDA delays Cogent's rare-disease drug by three months to add safety controls",
+   "summary": "The FDA moved its decision on bezuclastinib for nonadvanced systemic mastocytosis from 30 December to 30 March 2027. The extra time is for a mandatory safety programme covering possible severe liver injury. In the SUMMIT trial, symptom scores fell 24.3 points on the drug against 15.4 on placebo (p=0.0002). Liver enzyme rises led 5.9% of patients to stop treatment, and all recovered.",
+   "why": "The delay is about managing risk, not about whether the drug works. It shows how much weight liver lab data carry when patients can expect to live a near-normal lifespan. Clean lab datasets and well-prepared liver safety outputs can shape the label, not only the safety section.",
+   "context": "Systemic mastocytosis is a rare disease in which mast cells, a type of immune cell, build up in the body. They release chemicals that cause flushing, itching, stomach problems, bone pain and severe allergic reactions. Most cases are driven by a mutation in a protein called KIT. In the nonadvanced form, people live close to a normal lifespan but can feel very unwell.\n\nBezuclastinib is a pill that blocks the mutated KIT protein. Avapritinib, an older drug with a similar target, is already available. Cogent Biosciences is a US biotech company.\n\nA REMS is a safety programme the FDA can require, for example special training or mandatory tests. Liver enzymes such as ALT and AST leak into the blood when liver cells are damaged. 'Hy's law' describes a more worrying pattern, in which enzymes and bilirubin rise together. Cogent says it has seen no such case in these patients.",
+   "source": "America Pharma Today",
+   "url": "https://americapharmatoday.com/news/fda-extends-cogent-bezuclastinib-pdufa-rems",
+   "when": "30 Dec"
+  },
+  {
+   "id": "zydus-formycon-keytruda-europe",
+   "priority": 1,
+   "tags": [
+    "oncology",
+    "deals"
+   ],
+   "title": "Another Keytruda copy lines up for Europe",
+   "summary": "India's Zydus licensed European rights to FYB206, Formycon's proposed biosimilar of Merck's Keytruda, on 30 December. The deal covers 21 markets, including Germany, the UK and Switzerland, where Keytruda sells about $10.6 billion a year. EU filings are planned from the first quarter of 2027, and an FDA decision is expected in the third quarter. Financial terms were not disclosed.",
+   "why": "This comes a day after Samsung Bioepis' own Keytruda copy entered FDA review. Cheaper versions of the leading PD-1 drug would put price pressure on the whole class, including Roche's Tecentriq.",
+   "context": "Keytruda (pembrolizumab) is an antibody that blocks PD-1, a brake on immune cells. Releasing it helps the immune system attack cancer. It is used in many tumour types and is one of the world's best-selling medicines, with $31.7 billion in sales in 2025.\n\nA biosimilar is a close copy of a biological medicine. Makers must show there is no meaningful difference in quality, safety and effect. They can only launch once the original's patents and other protections have expired or been settled.\n\nFormycon is a German developer of biosimilars, and Zydus is a large Indian drugmaker. Under the agreement Formycon develops and supplies the product and Zydus sells it. No regulator has approved FYB206 yet.",
+   "source": "Zydus and Formycon (PR Newswire)",
+   "url": "https://www.prnewswire.com/news-releases/zydus-and-formycon-sign-exclusive-licensing-agreement-for-pembrolizumab-biosimilar-fyb206-for-european-market-302976464.html",
+   "when": "30 Dec"
+  },
+  {
+   "id": "globe-model-starts",
+   "priority": 2,
+   "tags": [
+    "policy",
+    "roche"
+   ],
+   "title": "Medicare's foreign-price test begins on 1 January, much smaller than planned",
+   "summary": "The GLOBE model links rebates on some clinic-given Medicare drugs to prices in 19 other countries. Voluntary data submission opens on 1 January and rebates count from 1 April. Expected savings were cut from $11.9 billion to $440 million, partly because companies with their own pricing deals can get a waiver. The industry group PhRMA has sued, and the parties asked for a ruling by 1 March.",
+   "why": "Cancer, immunology and eye drugs are all in scope, which are core Roche areas, and Switzerland is a reference country. The immediate money is small. The precedent matters more, because a low Swiss or European price could one day affect US revenue.",
+   "context": "Medicare is the US public insurance for people aged 65 and over. Its Part B pays for medicines given in clinics, such as infusions. 'Most favoured nation' pricing is the idea that the US should pay no more than other wealthy countries do.\n\nUnder GLOBE, the drugmaker pays Medicare a rebate if the US price is above an international benchmark. Only drugs with one supplier and more than $100 million in yearly Part B spending are included. Biosimilars, drugs used only for rare diseases, and cell and gene therapies are left out.\n\nCMS is the agency that runs Medicare. It is allowed to test new payment models. PhRMA argues that this one goes beyond a test, which is the central legal question.",
+   "source": "DLA Piper",
+   "url": "https://www.dlapiper.com/en/insights/publications/2026/12/globe-finalized-key-considerations",
+   "when": "Starts 1 Jan 2027"
+  },
+  {
+   "id": "chugai-frontier-covalent",
+   "priority": 2,
+   "tags": [
+    "roche",
+    "ai",
+    "oncology",
+    "deals"
+   ],
+   "title": "Roche's Chugai signs an AI-supported cancer drug deal worth up to $1 billion",
+   "summary": "Chugai, the Japanese member of the Roche Group, licensed drug discovery work from US-based Frontier Medicines on 14 December. It pays $20 million upfront and up to $1.026 billion in total if all milestones are met, plus royalties. Frontier's platform combines protein chemistry with AI to find starting molecules. Chugai then takes over development and has worldwide rights.",
+   "why": "Upfront cash is about 2% of the headline figure, so most of the value depends on results. Chugai has a strong record of inventing drugs the wider Roche Group later sells.",
+   "context": "Most pills bind to their target protein loosely and come off again. A covalent drug forms a strong chemical bond and stays attached. This can make it possible to block proteins with only shallow pockets, once considered 'undruggable'. Known examples include ibrutinib for blood cancers and sotorasib for KRAS-mutated lung cancer.\n\nThe difficulty is selectivity: a molecule that binds permanently must not stick to the wrong proteins. Frontier maps places across human proteins where such a bond could form and uses AI to help pick and improve molecules.\n\nIn licensing deals, the upfront payment is guaranteed. Milestones are paid only if a drug passes set steps, such as entering trials, being approved or reaching sales targets. Most early projects never get that far.",
+   "source": "Chugai and Frontier Medicines (Business Wire)",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-12-14-chugai-and-frontier-medicines-enter-into-a-license-agreement-for-covalent-drug-discovery-in-oncology",
+   "when": "14 Dec"
+  },
+  {
+   "id": "foundationone-augtyro",
+   "priority": 2,
+   "tags": [
+    "roche",
+    "oncology",
+    "regulatory"
+   ],
+   "title": "Roche's Foundation Medicine wins FDA nod for a test that guides a rival's drug",
+   "summary": "The FDA approved FoundationOne CDx as a companion diagnostic for Bristol Myers Squibb's Augtyro in ROS1-positive lung cancer. It is the first approved US test for choosing patients for this drug, which itself was approved in 2023. Augtyro competes with Pfizer's Xalkori and Roche's own Rozlytrek.",
+   "why": "Roche earns from testing even when a competitor's medicine is chosen. For trial teams, it is a reminder that biomarker data often keep working after a drug is approved, because the test needs its own evidence that it finds the right patients.",
+   "context": "ROS1-positive cancer is a rare form of non-small cell lung cancer, making up roughly 1 to 2% of cases. A gene called ROS1 joins with another gene, and the fusion tells cells to keep growing. Pills that block ROS1 can work well, so finding the fusion matters.\n\nA companion diagnostic is a test approved for use with a specific medicine, to show who is likely to benefit. FoundationOne CDx reads the DNA of a tumour sample and looks at many cancer genes at once, instead of testing them one by one.\n\nFoundation Medicine is a US company owned by Roche. Augtyro (repotrectinib) is a newer ROS1 blocker, designed to work against some tumours that have become resistant to older drugs.",
+   "source": "Fierce Biotech",
+   "url": "https://www.fiercebiotech.com/medtech/fda-approves-foundationone-cdx-bristol-myers-squibbs-augtyro-companion-diagnostic",
+   "when": "Reported 23 Dec"
+  },
+  {
+   "id": "gsk-adc-sepsis-pause",
+   "priority": 2,
+   "tags": [
+    "oncology",
+    "clinical"
+   ],
+   "title": "GSK pauses enrolment in a key cancer drug after fatal sepsis cases",
+   "summary": "GSK stopped adding patients to all trials of mo-rez, an antibody-drug conjugate in five phase 3 studies for ovarian and endometrial cancer. It is reviewing the dose and safety data after deaths from sepsis; the number is not public. In an earlier trial, 71% of patients had severe treatment-related side effects, mostly in the blood. Patients already on treatment may continue.",
+   "why": "Roche also sells and develops antibody-drug conjugates, so dose choice across the class matters. For trial teams, a pause like this brings urgent safety cuts, death narratives and pooled analyses across studies, where consistent adverse event coding saves time.",
+   "context": "An antibody-drug conjugate, or ADC, is an antibody carrying a strong chemotherapy drug. The antibody finds a protein on cancer cells and delivers the drug there. Mo-rez (mocertatug rezetecan) targets B7-H4, a protein found on many gynaecological tumours. GSK licensed it from China's Hansoh Pharma.\n\nSome chemotherapy still reaches healthy tissue. If it harms the bone marrow, white blood cells fall and infections become dangerous. Sepsis is the body's extreme reaction to an infection, and it can cause organ failure and death.\n\nSide effects are graded from 1 (mild) to 5 (death), and grade 3 or higher is severe. GSK says most of the patients who died already had risk factors, such as recent infections. It is talking to regulators about restarting.",
+   "source": "Fierce Biotech",
+   "url": "https://www.fiercebiotech.com/biotech/gsk-pauses-enrollment-much-hyped-adc-investigate-cases-fatal-sepsis",
+   "when": "21 Dec"
+  },
+  {
+   "id": "menlo-pharma-ai-spend",
+   "priority": 2,
+   "tags": [
+    "ai"
+   ],
+   "title": "Survey: half of pharma companies say they now run AI at scale",
+   "summary": "A Menlo Ventures report puts life sciences AI spending at $700 million in 2026, up from $30 million. In its survey, 51% of pharma companies said they run AI at scale, against 15% a year ago. Some 84% of research leaders expect it to cut at least a year from new programmes. Only 28% expect an AI-discovered drug to be approved within two years.",
+   "why": "Read it with care: Menlo invests in AI companies, including Anthropic, and these are opinions, not measured results. It also contrasts with the 18% reporting revenue gains in our 18 December briefing. Clinical development is expected to become a top AI priority within three years.",
+   "context": "Menlo Ventures is a US venture capital firm, meaning it invests in young technology companies. Its report is based on a September survey of 550 executives, 300 of them from pharma and biotech.\n\n'At scale' usually means that a tool is part of normal work and not only a pilot. In a survey, each company decides for itself what counts, so the figure can be generous. Spending grew from a very small base, which makes the multiple look dramatic.\n\nMost of the spending goes to discovery, where AI suggests targets or designs molecules. Those drugs still need years of human trials. That explains the gap between high confidence in faster timelines and low expectations of an approval soon.",
+   "source": "Menlo Ventures",
+   "url": "https://menlovc.com/perspective/2026-the-state-of-ai-in-healthcare/",
+   "when": "Report 16 Nov, coverage 30 Dec"
+  },
+  {
+   "id": "fda-year-leadership-data-ai",
+   "priority": 3,
+   "tags": [
+    "regulatory",
+    "ai"
+   ],
+   "title": "The FDA ends 2026 with an acting chief and a single data platform",
+   "summary": "A year-end review lists big changes at the FDA. Sara Brenner has been acting commissioner since 30 November, after Marty Makary left in May and a nominee withdrew. More than 40 application and submission systems were merged into one platform, HALO. The internal AI tool Elsa reached version 4.0.",
+   "why": "Leadership is unsettled, but the move towards shared data and AI-assisted review continues. If reviewers can search across submissions more easily, inconsistent datasets or metadata may be noticed sooner.",
+   "context": "The FDA is the US agency that approves medicines. Its commissioner is chosen by the president and confirmed by the Senate. An acting commissioner fills the gap for a limited time, which can make long-term policy harder to settle.\n\nWhen a company asks for approval, it sends the FDA study reports, patient-level datasets and programs. Reviewers check them and often rerun analyses. Keeping these files in separate systems made it slow to compare one product with another.\n\nElsa is an AI assistant for FDA staff, used for tasks such as summarising long documents. The FDA says it isn't trained on data that companies submit. Final decisions remain with human reviewers.",
+   "source": "Pharmaceutical Technology",
+   "url": "https://www.pharmtech.com/view/regulatory-roundup-december-2026-the-year-in-review",
+   "when": "30 Dec"
+  },
+  {
+   "id": "small-trials-external-longitudinal",
+   "priority": 2,
+   "tags": [
+    "biometrics",
+    "clinical"
+   ],
+   "title": "New method helps very small trials borrow data from untreated patients",
+   "summary": "A preprint dated 28 December shows how a small randomised trial with repeated measurements can borrow from natural history data. The authors, from Iowa and Michigan universities, use mixed models and let some effects differ between the two sources. In simulations with only 20 trial patients, 95% confidence intervals covered the truth about 91 to 95% of the time, but as little as 83% in some cases.",
+   "why": "It builds on familiar tools: R, lme4 and mixed models. The weak coverage at 20 patients is the key warning, since intervals can look more certain than they are. In practice, aligning visits and baseline definitions across sources may be the harder job.",
+   "context": "In rare diseases there may be too few patients for a normal trial. One option is to add information from a natural history study, which follows patients without the new treatment. The risk is that those patients differ in age, care or how they were measured, which creates bias.\n\nThe example here is Duchenne muscular dystrophy, a genetic disease that mainly affects boys and slowly weakens their muscles. Ability is scored with the North Star Ambulatory Assessment, which rates movements such as standing and running.\n\nA mixed model handles repeated measurements by combining an average trend with each person's own pattern. Coverage says how often a 95% interval really contains the true value; it should be close to 95%. This is a preprint, so it has not been formally reviewed.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/pdf/2612.45549",
+   "when": "28 Dec"
+  },
+  {
+   "id": "ai-agents-miss-vague-sap",
+   "priority": 2,
+   "tags": [
+    "biometrics",
+    "ai",
+    "oncology"
+   ],
+   "title": "AI models run clear analyses well but often miss a vague analysis plan",
+   "summary": "US cancer centre researchers tested ten AI models on 205 questions using data from 7,397 patients. When a question was fully specified, eight models scored 88.7% or higher. Spotting that a question was unclear was harder, with scores from 54.1% to 90.2%. For every model, gaps in the statistical analysis plan were the problem they missed most often.",
+   "why": "This is close to daily programming work. The risk is not only wrong code, but correct code for a question nobody fully defined. A clear specification for population, outcome, covariates and method is the best protection, and a missing detail should trigger a question, not a guess.",
+   "context": "A statistical analysis plan sets out, before results are seen, how a trial will be analysed: which patients count, which outcome is used, which factors are adjusted for and how missing data are handled. Small differences in these choices can change a result.\n\nThe study used AACR Project GENIE, a shared collection that links tumour genetics with patients' treatment history. In one task the models had to say whether a question was clear enough. In the other, an AI agent wrote and ran code on the data, and its answers were checked.\n\nA benchmark is a fixed set of test questions used to compare models. This one covers observational cancer data, not regulated trial submissions, and only 53 questions were in the coding task. It is a preprint and has not been formally peer reviewed.",
+   "source": "medRxiv",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370761v1",
+   "when": "21 Dec"
+  }
+ ]
+}
