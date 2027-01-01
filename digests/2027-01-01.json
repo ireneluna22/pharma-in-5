@@ -1,0 +1,176 @@
+{
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T05:48:36Z",
+ "coverage": "Covers 29 December to 1 January, plus a few earlier items not in previous digests",
+ "take": "New US and Chinese payment rules start today, Moderna escaped a $1.3 billion patent bill, and Roche has two FDA decisions due within six weeks.",
+ "stories": [
+  {
+   "id": "roche-january-fda-decisions",
+   "priority": 1,
+   "tags": [
+    "roche",
+    "regulatory",
+    "clinical"
+   ],
+   "title": "Two US decisions for Roche are close: Enspryng by 10 January, Lunsumio by 9 February",
+   "summary": "The FDA is due to rule by 10 January on Roche's Enspryng for MOGAD, a rare nerve disease with no approved US treatment. In the METEOROID trial it cut relapse risk by 68% against placebo (p=0.0025), and 87% of patients were relapse-free at 48 weeks against 67%. By 9 February the FDA should also decide on Lunsumio plus Polivy in relapsed large B-cell lymphoma, where median time without progression was 11.6 months against 3.8.",
+   "why": "These are Roche's first big regulatory tests of 2027. METEOROID is also a neat event-driven design: the blinded period ended after just 28 relapses confirmed by an independent committee, so each adjudicated event carried a lot of weight in the data.",
+   "context": "MOGAD is a disease in which the immune system attacks a protein called MOG on the coating of nerves. Attacks can cause sudden vision loss, weakness or paralysis, in children as well as adults. Doctors have relied on steroids and other immune drugs used without formal approval. Enspryng blocks the receptor for IL-6, an inflammation signal. Japan approved it for MOGAD in December.\n\nLarge B-cell lymphoma is a fast-growing blood cancer. Lunsumio is a bispecific antibody: one arm grips CD20 on the cancer cell, the other grips CD3 on a T cell, bringing the killer cell to its target. Polivy is an antibody that carries a toxin into the cancer cell.\n\nIn the SUNMO trial the hazard ratio for progression or death was 0.41, which means a 59% lower risk at any given time than with the comparison treatment. The target dates are deadlines the FDA aims for, and it can act earlier or later.",
+   "source": "Genentech (Business Wire)",
+   "url": "https://www.businesswire.com/news/home/20260909654496/en/U.S.-FDA-Grants-Priority-Review-for-Genentechs-Enspryng-for-MOGAD-an-Autoimmune-Disease-With-No-Approved-Treatments",
+   "when": "Due 10 Jan and 9 Feb"
+  },
+  {
+   "id": "moderna-arbutus-appeal",
+   "priority": 1,
+   "tags": [
+    "policy",
+    "deals"
+   ],
+   "title": "Moderna wins a US appeal and avoids a $1.3 billion patent payment",
+   "summary": "A US appeals court ruled on 29 December that a law protecting government contractors covers the Covid vaccine doses Moderna sold to the US government. That spares Moderna up to $1.3 billion it would have owed Arbutus and Genevant over the fat particles that carry its mRNA. The $950 million it already paid is not affected. Arbutus may ask the full court, then the Supreme Court, to look again.",
+   "why": "The ruling suggests that companies supplying the US government in an emergency may be shielded from some patent claims, with the bill passing to the government.",
+   "context": "mRNA is fragile and can't enter cells alone, so vaccines wrap it in tiny fat bubbles called lipid nanoparticles. Arbutus and Genevant say they invented key parts of that technology and sued Moderna in 2022.\n\nThe two sides settled in March 2026. Moderna agreed to pay $950 million, with up to $1.3 billion more depending on one legal question: does a law known as Section 1498 apply? It says that when a contractor uses a patent for the US government, the patent owner must seek money from the government in a special court, not from the contractor.\n\nThe appeals court said the law does apply, reversing a lower court. Arbutus and Genevant have a separate claim against the government, and their case against Pfizer and BioNTech continues.",
+   "source": "Fierce Pharma",
+   "url": "https://www.fiercepharma.com/pharma/moderna-dodges-13b-arbutus-payment-us-appeal-win",
+   "when": "29 Dec"
+  },
+  {
+   "id": "medicare-340b-payment-cut",
+   "priority": 1,
+   "tags": [
+    "policy",
+    "oncology"
+   ],
+   "title": "Medicare cuts what it pays many hospitals for discounted drugs, starting today",
+   "summary": "From 1 January, Medicare pays hospitals in the 340B discount scheme the average sales price minus 28% for those drugs, down from the average price plus 6%. The agency behind Medicare estimates this lowers payments to these hospitals by about $5.45 billion in 2027, including $1.1 billion less paid by patients. Eleven specialist cancer hospitals are exempt.",
+   "why": "Infused cancer and immune drugs, important for Roche in the US, are often given in hospital clinics. Lower margins there could affect where patients are treated and which drugs hospitals favour, though that is our reading, not a reported result.",
+   "context": "340B is a US programme that makes drugmakers sell outpatient drugs at a large discount to hospitals and clinics serving many vulnerable patients. Hospitals have been able to buy at the low price and be paid by Medicare at the normal rate, using the difference to fund other care. Critics say the gap rewards use of expensive drugs.\n\nAverage sales price, or ASP, is the average price a manufacturer actually receives after most discounts. Medicare uses it to set payment for drugs given by infusion or injection in clinics. 'ASP plus 6%' is the usual formula.\n\nMedicare tried a similar cut in 2018, but the Supreme Court struck it down in 2022 because the government had not surveyed hospitals' real purchase costs first. This time the agency ran a survey, in early 2026. Patients usually pay 20% of the approved amount, so a lower rate also cuts their share.",
+   "source": "Becker's Hospital Review",
+   "url": "https://www.beckershospitalreview.com/pharmacy/the-changes-coming-to-pharmacy-jan-1",
+   "when": "Starts 1 Jan"
+  },
+  {
+   "id": "china-reimbursement-list-2027",
+   "priority": 2,
+   "tags": [
+    "policy",
+    "roche"
+   ],
+   "title": "China's new national insurance list takes effect with 107 more medicines",
+   "summary": "China's updated reimbursement list applies from today. It adds 107 drugs, a record 51 of them classed as new innovative medicines, and removes 34. An industry analysis says Roche's haemophilia drug Hemlibra is among the additions. The authorities have not published an average price cut, but reported individual cuts run from 12% to almost 78%.",
+   "why": "Getting on this list usually means far more patients at a much lower price, so it shapes the China sales of Roche and its rivals.",
+   "context": "Most people in China have public health insurance. The National Reimbursement Drug List decides which medicines it helps pay for. It is updated every year, and companies with patented drugs normally have to negotiate a price cut to get on it. The 2026 update was announced in November.\n\nChina also runs a newer, separate list of costly innovative drugs recommended for private insurance. It now has 28 drugs, after 12 were added.\n\nHaemophilia A is an inherited disease in which blood doesn't clot properly because a protein called factor VIII is missing. People can bleed into joints and muscles. Hemlibra, known scientifically as emicizumab, is a bispecific antibody invented at Roche's Chugai. It does the missing protein's job by holding two other clotting proteins together, and it is given as an injection under the skin.",
+   "source": "BioPharma APAC",
+   "url": "https://biopharmaapac.com/analysis/23/8839/chinas-2026-nrdl-every-new-drug-added-the-average-price-cut-and-what-missed-out.html",
+   "when": "Starts 1 Jan"
+  },
+  {
+   "id": "junshi-fosun-js203",
+   "priority": 2,
+   "tags": [
+    "oncology",
+    "deals",
+    "roche"
+   ],
+   "title": "A Chinese rival to Roche's lymphoma antibodies finds a partner",
+   "summary": "Junshi licensed the Chinese rights to JS203 to Fosun Wanbang on 31 December. It gets 218 million yuan upfront, a 53 million yuan near-term milestone, up to about 1.64 billion yuan in later milestones, and double-digit royalties. JS203 is in phase 3 with chemotherapy for relapsed large B-cell lymphoma. In an early trial, tumours shrank in 69.7% of 33 patients and disappeared on scans in 39.4%.",
+   "why": "JS203 hits the same two targets, CD20 and CD3, as Roche's Lunsumio and Columvi. The early data come from a small group with no comparison arm, so they can't be lined up against Roche's phase 3 results.",
+   "context": "Diffuse large B-cell lymphoma is the most common aggressive lymphoma, a cancer of immune cells called B cells. Many patients are cured by first treatment, but those whose disease returns need other options, such as cell therapy or bispecific antibodies.\n\nJS203 is a bispecific antibody. It holds CD20 on the lymphoma cell and CD3 on a T cell so the T cell attacks. The main risk is cytokine release syndrome, a surge of inflammation with fever and low blood pressure. Junshi reports it in 27.3% of 66 patients. It also plans to test the drug in a kidney disease driven by B cells.\n\nResponse rate is the share of patients whose tumours shrink by a set amount. With 33 patients, the true rate could be quite a bit higher or lower. Fosun Wanbang belongs to Fosun Pharma, a large Chinese group.",
+   "source": "Junshi Biosciences (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/31/3428817/0/en/junshi-biosciences-enters-into-license-agreement-for-js203-cd20-cd3-bsab-with-fosun-wanbang.html",
+   "when": "31 Dec"
+  },
+  {
+   "id": "us-drug-ad-rule",
+   "priority": 2,
+   "tags": [
+    "policy",
+    "regulatory"
+   ],
+   "title": "Patient groups fight a US plan to make TV drug ads impractical",
+   "summary": "The FDA is expected to propose a rule any day that would make drug ads list every side effect and contraindication on the label. The government says ads would become 'prohibitively long and expensive'. Twenty-nine patient groups have asked for it to be withdrawn, though several of them have received pharma funding. The ten biggest drug advertisers on TV spent $2.67 billion in 2025.",
+   "why": "A strict rule would mostly hit mass-market drugs such as those for obesity and immune diseases. If every listed side effect has to be read out, the safety tables behind a drug label would matter even more commercially.",
+   "context": "The US is one of very few countries, along with New Zealand, that let companies advertise prescription drugs directly to the public. Supporters say the ads help people recognise symptoms and talk to a doctor. Critics say they push up demand for expensive drugs.\n\nSince 1997, TV ads have been able to mention only the main risks if they also point viewers to the full details, for example on a website. This is often called the 'adequate provision' approach. Ending it would make a 60-second ad very hard to produce.\n\nA proposed rule is not yet law. The agency publishes the text, the public comments, and a final version can take a year or more. Companies may also go to court, because US law protects commercial speech.",
+   "source": "Fierce Pharma",
+   "url": "https://www.fiercepharma.com/marketing/patient-groups-hit-back-federal-attempts-shut-accurate-information-new-drug-ad-rules",
+   "when": "30 Dec"
+  },
+  {
+   "id": "zasocitinib-ai-label",
+   "priority": 2,
+   "tags": [
+    "ai",
+    "regulatory",
+    "clinical"
+   ],
+   "title": "Was Takeda's psoriasis pill really 'designed by AI'? Mostly not",
+   "summary": "The FDA is due to decide on zasocitinib by the end of March, and it is often called the first AI-designed drug. A review of the record says physics simulation was the core method and machine learning only helped sort candidates. The 2023 discovery paper doesn't mention AI in its summary. In phase 3, 71% and 69% of patients had clear or almost clear skin at week 16, against 11% and 13% on placebo.",
+   "why": "Expect 'first AI drug' headlines if it is approved. It is worth asking what the software did at each step. That habit also helps when judging AI claims for programming and reporting tools.",
+   "context": "Psoriasis is an immune disease that causes thick, scaly, itchy patches of skin. Strong injected drugs exist, but effective pills are fewer. Zasocitinib blocks TYK2, an enzyme that passes on inflammation signals inside immune cells. Bristol Myers Squibb's Sotyktu works on the same target.\n\nNimbus Therapeutics discovered the molecule using software from Schrödinger, and Takeda later bought the programme. Physics simulation calculates how tightly a molecule should stick to its target from the laws of physics. Machine learning instead finds patterns in existing data. Both save lab work, but they are not the same thing.\n\n'Clear or almost clear' refers to a doctor's rating called sPGA, scored from 0 to 4, where 0 or 1 counts as success. The trials also compared the drug with apremilast, an older pill, which reached about 30%.",
+   "source": "NewScience",
+   "url": "https://newscience.ac/blog/did-ai-design-zasocitinib",
+   "when": "27 Dec"
+  },
+  {
+   "id": "enliven-cml-phase3",
+   "priority": 2,
+   "tags": [
+    "oncology",
+    "clinical"
+   ],
+   "title": "Enliven starts a phase 3 trial of a new leukaemia pill",
+   "summary": "Enliven treated the first patient in ENABLE-2, a global trial of relcobatinib in about 450 adults with previously treated chronic myeloid leukaemia. Patients are randomly given the new pill or one of three older ones chosen by their doctor. A major molecular response, a blood test measure, at week 24 could support early approval, and the same measure at week 96 could support full approval. First results are expected in the first half of 2029.",
+   "why": "One trial is meant to serve two approval steps, using one lab measure at two time points. Designs like this need the week-24 and week-96 analyses, the data cuts and the handling of missing samples planned from day one.",
+   "context": "Chronic myeloid leukaemia is a slow-growing blood cancer caused by a gene fusion called BCR-ABL, which makes blood cells multiply without control. Pills that block it, starting with Novartis' Glivec in 2001, turned a deadly disease into one most people live with for decades. Some patients still need to switch because the drug stops working or the side effects are too much.\n\nRelcobatinib is a newer pill against the same target, designed to be more selective. The comparison drugs are dasatinib, nilotinib and bosutinib.\n\nMajor molecular response means a blood test finds very little of the faulty gene, 0.1% or less on an international scale. Accelerated approval is an FDA route that lets a drug reach patients on an early measure, as long as longer-term benefit is confirmed later.",
+   "source": "Enliven Therapeutics (BioSpace)",
+   "url": "https://www.biospace.com/press-releases/enliven-therapeutics-announces-first-patient-dosed-in-the-enable-2-pivotal-phase-3-trial-of-relcobatinib-elvn-001-in-patients-with-previously-treated-chronic-myeloid-leukemia",
+   "when": "30 Dec"
+  },
+  {
+   "id": "lilly-zepbound-new-year-offer",
+   "priority": 3,
+   "tags": [
+    "policy",
+    "deals"
+   ],
+   "title": "Lilly opens the year with cheaper starter doses of Zepbound",
+   "summary": "Lilly will take $100 off each of the first two monthly fills of Zepbound's two lowest doses for new US patients paying for themselves, until 31 March. The normal cash prices are $299 and $399 a month. Its pill, Foundayo, starts at $149 a month.",
+   "why": "Obesity is turning into a consumer market where price matters as much as trial data. Roche's own obesity drugs are still in development and would launch into these lower prices.",
+   "context": "Zepbound, known scientifically as tirzepatide, is a weekly injection that copies two gut hormones, GLP-1 and GIP. They reduce appetite and slow digestion. Foundayo is a daily pill that acts on GLP-1 alone, and it was first discovered at Roche's Chugai.\n\nMany US health plans don't cover weight-loss drugs, so companies now sell directly to patients at a cash price. This is well below the official list price. Novo Nordisk, Lilly's main rival, does the same.\n\nPatients start on a low dose to limit nausea and then move up step by step. A discount on the first two fills therefore lowers the barrier to starting, but not the long-term cost. People often regain weight when they stop, so how long they stay on treatment matters a lot for sales.",
+   "source": "Eli Lilly (BioSpace)",
+   "url": "https://www.biospace.com/press-releases/this-new-year-lilly-introduces-new-zepbound-tirzepatide-savings-offer-to-support-healthy-weight-resolutions",
+   "when": "31 Dec"
+  },
+  {
+   "id": "average-hazard-group-sequential",
+   "priority": 2,
+   "tags": [
+    "biometrics",
+    "clinical"
+   ],
+   "title": "New method lets trials stop early without relying on the hazard ratio",
+   "summary": "Statisticians Hajime Uno and Lu Tian show how to run interim analyses using 'average hazard', the expected number of events per unit of patient time over a fixed period. If every analysis uses the same time window, standard software for interim analyses can be used. Simulations held up well in realistic sample sizes. They illustrate it with a simulated trial modelled on CheckMate 057 in lung cancer.",
+   "why": "Hazard ratios are hard to interpret when survival curves cross or separate late, which is common in cancer immunotherapy. If sponsors adopt this measure, time-to-event datasets would stay familiar, but tables and interim boundaries would need new, validated code.",
+   "context": "In many cancer trials the main result is a hazard ratio, which compares the risk of an event between two groups. One number is a fair summary only if that ratio stays roughly constant over time, the 'proportional hazards' assumption. Immunotherapies often break it, because their benefit appears late.\n\nAverage hazard avoids the assumption. It resembles the familiar rate of events per 100 patient-years, but is defined so that it doesn't depend on when patients drop out. You can report both a difference and a ratio.\n\nA group sequential design lets a trial look at its data at planned points and stop early if the result is clear. Each look adds a chance of a false positive, so the bar for success is raised using pre-set boundaries. This is a preprint, so it has not been formally peer reviewed.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.46934",
+   "when": "29 Dec"
+  },
+  {
+   "id": "llm-causal-reports-overclaim",
+   "priority": 2,
+   "tags": [
+    "biometrics",
+    "ai"
+   ],
+   "title": "AI-written analyses can pass the main checks and still overclaim",
+   "summary": "Researchers in China gave 23 AI model versions pairs of simulated medical studies. Each pair had the same request and data but different assumptions about cause and effect. In 37 of 49 usable pairs (75.5%), both reports met the main criteria. But 19 of the pairs that met all the required criteria also made extra claims, and 5 of those were flagged for major errors.",
+   "why": "Checking that an AI got the main number right is not enough. Its surrounding text needs its own review, which matters for anyone trying AI on clinical report drafts. Note that another AI did the grading, and its accuracy wasn't independently confirmed.",
+   "context": "Data alone can show that two things go together, not that one causes the other. To claim cause, an analyst needs assumptions, for example that every important difference between the groups has been measured. Two studies with identical data can justify different conclusions if their assumptions differ.\n\nThe paired design tests exactly this. A model that ignores the assumptions would write the same conclusion both times. A good one would change its conclusion, or say that the effect can't be determined.\n\nOf the 49 usable pairs, 35 met all the required criteria. The data were simulated, so the right answer was known in advance. That is a strength, but real studies are messier. Only three scenarios were used, and the requests were in Chinese. The study is a preprint posted on 31 December and has not been formally peer reviewed.",
+   "source": "medRxiv",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.30.26371557v1",
+   "when": "31 Dec"
+  }
+ ]
+}
